@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29098,
-      "last_read_time": "2026-11-28 20:08:14 UTC"
+      "last_read_id": 29102,
+      "last_read_time": "2026-11-28 21:09:10 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9168,
-      "last_read_time": "2026-11-28 20:37:47 UTC"
+      "last_read_id": 9171,
+      "last_read_time": "2026-11-28 21:17:14 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79283,
@@ -26,45 +26,11 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1795898283.6664035,
+    "@DidebanJang": 1795899567.2796872,
     "@DidehbanEghtesad": 1795674758.290145,
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9167": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1279,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 بار دیگر موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک می‌شود.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9167\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1279,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 بار دیگر موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک می‌شود.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9167\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9167,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "بار دیگر موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک می‌شود.\n\nMissiles launched again toward noncompliant vessels in the Strait of Hormuz.",
-          "output_text": "بار دیگر موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک می‌شود.",
-          "last_edit_timestamp": 1795896315.5292416
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9167",
-      "sent_timestamp": 1795896315.9976227,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9167,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "بار دیگر موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک می‌شود.\n\nMissiles launched again toward noncompliant vessels in the Strait of Hormuz.",
-      "output_text": "بار دیگر موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک می‌شود.",
-      "is_seismic": false
-    },
     "Ali_bk_8_9168": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1280,
@@ -99,8 +65,77 @@
       "output_text": "فعال شدن پدافند هوایی در جزیره قشم ایران.",
       "is_seismic": false,
       "last_edit_timestamp": 1795898277.0
+    },
+    "withyashar_29099": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1281,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 صدای جنگنده و شلیک پدافند در آسمان قشم 🚨🚨🚨\n\n🎥 <a href=\"https://t.me/withyashar/29099\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1281,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 صدای جنگنده و شلیک پدافند در آسمان قشم 🚨🚨🚨\n\n🎥 <a href=\"https://t.me/withyashar/29099\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 29099,
+          "media_icons": "🎥",
+          "grouped_id": 14367189168638108,
+          "raw_text": "صدای جنگنده و شلیک پدافند در آسمان قشم\n@WarRoom 🚨🚨🚨",
+          "output_text": "صدای جنگنده و شلیک پدافند در آسمان قشم\n@WarRoom 🚨🚨🚨",
+          "last_edit_timestamp": 1795899567.279685
+        }
+      ],
+      "active_text_source": "withyashar_29099",
+      "sent_timestamp": 1795899567.9334283,
+      "source_node": "withyashar",
+      "msg_id": 29099,
+      "media_icons": "🎥",
+      "grouped_id": 14367189168638108,
+      "raw_text": "صدای جنگنده و شلیک پدافند در آسمان قشم\n@WarRoom 🚨🚨🚨",
+      "output_text": "صدای جنگنده و شلیک پدافند در آسمان قشم\n@WarRoom 🚨🚨🚨",
+      "is_seismic": false
+    },
+    "Ali_bk_8_9171": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1282,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 ارتش ایران اعلام کرد یک نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شده و دو نفتکش دیگر مسیر خود را تغییر داده‌اند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9171\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1282,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 ارتش ایران اعلام کرد یک نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شده و دو نفتکش دیگر مسیر خود را تغییر داده‌اند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9171\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9171,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "ارتش ایران اعلام کرد یک نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شده و دو نفتکش دیگر مسیر خود را تغییر داده‌اند.\n\nThe Iranian army announces that a noncompliant oil tanker caught fire east of the Strait of Hormuz, while two other tankers changed course.",
+          "output_text": "ارتش ایران اعلام کرد یک نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شده و دو نفتکش دیگر مسیر خود را تغییر داده‌اند.",
+          "last_edit_timestamp": 1795900757.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9171",
+      "sent_timestamp": 1795900666.0388298,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9171,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "ارتش ایران اعلام کرد یک نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شده و دو نفتکش دیگر مسیر خود را تغییر داده‌اند.\n\nThe Iranian army announces that a noncompliant oil tanker caught fire east of the Strait of Hormuz, while two other tankers changed course.",
+      "output_text": "ارتش ایران اعلام کرد یک نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شده و دو نفتکش دیگر مسیر خود را تغییر داده‌اند.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1795900757.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-11-28T20:59:02.476443+00:00"
+  "updated_at": "2026-11-28T21:25:24.801174+00:00"
 }
