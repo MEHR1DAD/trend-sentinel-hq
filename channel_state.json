@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29073,
-      "last_read_time": "2026-11-28 14:00:48 UTC"
+      "last_read_id": 29074,
+      "last_read_time": "2026-11-28 14:34:30 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9153,
-      "last_read_time": "2026-11-28 13:58:57 UTC"
+      "last_read_id": 9154,
+      "last_read_time": "2026-11-28 14:21:57 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79276,
@@ -30,78 +30,7 @@
     "@DidehbanEghtesad": 1795674758.290145,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {
-    "withyashar_29070": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1274,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 گزارش انفجار شدید و ستون دود در دماوند 🚨🚨🚨🚨\n\n📷 <a href=\"https://t.me/withyashar/29070\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1274,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 گزارش انفجار شدید و ستون دود در دماوند 🚨🚨🚨🚨\n\n📷 <a href=\"https://t.me/withyashar/29070\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29070,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "گزارش انفجار شدید و ستون دود در دماوند\n@WarRoom 🚨🚨🚨🚨",
-          "output_text": "گزارش انفجار شدید و ستون دود در دماوند\n@WarRoom 🚨🚨🚨🚨",
-          "last_edit_timestamp": 1795872555.2442873
-        }
-      ],
-      "active_text_source": "withyashar_29070",
-      "sent_timestamp": 1795872555.7324681,
-      "source_node": "withyashar",
-      "msg_id": 29070,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "گزارش انفجار شدید و ستون دود در دماوند\n@WarRoom 🚨🚨🚨🚨",
-      "output_text": "گزارش انفجار شدید و ستون دود در دماوند\n@WarRoom 🚨🚨🚨🚨",
-      "is_seismic": false,
-      "last_edit_timestamp": 1795872547.0
-    },
-    "withyashar_29071": {
-      "target_channel": "@DidebanEterazat",
-      "bot_msg_id": 79,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 هم‌اکنون کسبه خیابون جمهوری درحال شعار دادن و نیرو های سرکوب هم حاضر هستند\n\n🎥 <a href=\"https://t.me/withyashar/29071\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanEterazat",
-          "bot_msg_id": 79,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 هم‌اکنون کسبه خیابون جمهوری درحال شعار دادن و نیرو های سرکوب هم حاضر هستند\n\n🎥 <a href=\"https://t.me/withyashar/29071\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29071,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "هم‌اکنون کسبه خیابون جمهوری درحال شعار دادن و نیرو های سرکوب هم حاضر هستند\n@WarRoom",
-          "output_text": "هم‌اکنون کسبه خیابون جمهوری درحال شعار دادن و نیرو های سرکوب هم حاضر هستند\n@WarRoom",
-          "last_edit_timestamp": 1795873126.0
-        }
-      ],
-      "active_text_source": "withyashar_29071",
-      "sent_timestamp": 1795873104.4003158,
-      "source_node": "withyashar",
-      "msg_id": 29071,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "هم‌اکنون کسبه خیابون جمهوری درحال شعار دادن و نیرو های سرکوب هم حاضر هستند\n@WarRoom",
-      "output_text": "هم‌اکنون کسبه خیابون جمهوری درحال شعار دادن و نیرو های سرکوب هم حاضر هستند\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1795873126.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-11-28T14:08:39.002015+00:00"
+  "updated_at": "2026-11-28T14:35:03.271158+00:00"
 }
