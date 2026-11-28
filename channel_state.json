@@ -5,8 +5,8 @@
       "last_read_time": "2026-11-28 16:15:40 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9158,
-      "last_read_time": "2026-11-28 16:14:40 UTC"
+      "last_read_id": 9160,
+      "last_read_time": "2026-11-28 16:33:48 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79282,
@@ -31,42 +31,42 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9157": {
+    "Ali_bk_8_9160": {
       "target_channel": "@DidebanJang",
-      "bot_msg_id": 1275,
+      "bot_msg_id": 1276,
       "status_icon": "🔕",
-      "last_formatted_text": "🔕 ارتش ایران از سرنگونی یک پهپاد شناسایی دشمن بر فراز تنگه هرمز خبر داد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9157\">@Ali_bk_8</a>",
+      "last_formatted_text": "🔕 سخنگوی نیروهای مسلح یمن، سرتیپ یحیی سریع:\n\nنیروهای مسلح ما به لطف خداوند، یک پهپاد شناسایی از نوع Scan Eagle متعلق به دشمن سعودی را هنگام انجام اقدامات خصمانه در نزدیکی جیزان، با استفاده از سلاحی مناسب سرنگون کردند.\n\nاین هشتمین پهپاد از این نوع است که از زمان آغاز تنش‌ها سرنگون می‌شود.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9160\">@Ali_bk_8</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
-          "bot_msg_id": 1275,
+          "bot_msg_id": 1276,
           "status_icon": "🔕",
-          "last_formatted_text": "🔕 ارتش ایران از سرنگونی یک پهپاد شناسایی دشمن بر فراز تنگه هرمز خبر داد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9157\">@Ali_bk_8</a>"
+          "last_formatted_text": "🔕 سخنگوی نیروهای مسلح یمن، سرتیپ یحیی سریع:\n\nنیروهای مسلح ما به لطف خداوند، یک پهپاد شناسایی از نوع Scan Eagle متعلق به دشمن سعودی را هنگام انجام اقدامات خصمانه در نزدیکی جیزان، با استفاده از سلاحی مناسب سرنگون کردند.\n\nاین هشتمین پهپاد از این نوع است که از زمان آغاز تنش‌ها سرنگون می‌شود.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9160\">@Ali_bk_8</a>"
         }
       ],
       "sources": [
         {
           "source_node": "Ali_bk_8",
-          "msg_id": 9157,
+          "msg_id": 9160,
           "media_icons": "📷",
           "grouped_id": null,
-          "raw_text": "ارتش ایران از سرنگونی یک پهپاد شناسایی دشمن بر فراز تنگه هرمز خبر داد.\n\nThe Iranian army announces that it shot down an enemy reconnaissance drone over the Strait of Hormuz.",
-          "output_text": "ارتش ایران از سرنگونی یک پهپاد شناسایی دشمن بر فراز تنگه هرمز خبر داد.",
-          "last_edit_timestamp": 1795879688.0
+          "raw_text": "سخنگوی نیروهای مسلح یمن، سرتیپ یحیی سریع:\n\nنیروهای مسلح ما به لطف خداوند، یک پهپاد شناسایی از نوع Scan Eagle متعلق به دشمن سعودی را هنگام انجام اقدامات خصمانه در نزدیکی جیزان، با استفاده از سلاحی مناسب سرنگون کردند.\n\nاین هشتمین پهپاد از این نوع است که از زمان آغاز تنش‌ها سرنگون می‌شود.\n\nYemeni Armed Forces spokesman Brigadier General Yahya Saree:\n\nThanks to God, our armed forces have shot down a Saudi enemy ScanEagle reconnaissance drone while it was carrying out hostile activities off Jizan, using an appropriate weapon.\n\nThis is the eighth drone of this type to have been shot down since the escalation began.",
+          "output_text": "سخنگوی نیروهای مسلح یمن، سرتیپ یحیی سریع:\n\nنیروهای مسلح ما به لطف خداوند، یک پهپاد شناسایی از نوع Scan Eagle متعلق به دشمن سعودی را هنگام انجام اقدامات خصمانه در نزدیکی جیزان، با استفاده از سلاحی مناسب سرنگون کردند.\n\nاین هشتمین پهپاد از این نوع است که از زمان آغاز تنش‌ها سرنگون می‌شود.",
+          "last_edit_timestamp": 1795883653.0
         }
       ],
-      "active_text_source": "Ali_bk_8_9157",
-      "sent_timestamp": 1795879593.8716884,
+      "active_text_source": "Ali_bk_8_9160",
+      "sent_timestamp": 1795883649.8558676,
       "source_node": "Ali_bk_8",
-      "msg_id": 9157,
+      "msg_id": 9160,
       "media_icons": "📷",
       "grouped_id": null,
-      "raw_text": "ارتش ایران از سرنگونی یک پهپاد شناسایی دشمن بر فراز تنگه هرمز خبر داد.\n\nThe Iranian army announces that it shot down an enemy reconnaissance drone over the Strait of Hormuz.",
-      "output_text": "ارتش ایران از سرنگونی یک پهپاد شناسایی دشمن بر فراز تنگه هرمز خبر داد.",
+      "raw_text": "سخنگوی نیروهای مسلح یمن، سرتیپ یحیی سریع:\n\nنیروهای مسلح ما به لطف خداوند، یک پهپاد شناسایی از نوع Scan Eagle متعلق به دشمن سعودی را هنگام انجام اقدامات خصمانه در نزدیکی جیزان، با استفاده از سلاحی مناسب سرنگون کردند.\n\nاین هشتمین پهپاد از این نوع است که از زمان آغاز تنش‌ها سرنگون می‌شود.\n\nYemeni Armed Forces spokesman Brigadier General Yahya Saree:\n\nThanks to God, our armed forces have shot down a Saudi enemy ScanEagle reconnaissance drone while it was carrying out hostile activities off Jizan, using an appropriate weapon.\n\nThis is the eighth drone of this type to have been shot down since the escalation began.",
+      "output_text": "سخنگوی نیروهای مسلح یمن، سرتیپ یحیی سریع:\n\nنیروهای مسلح ما به لطف خداوند، یک پهپاد شناسایی از نوع Scan Eagle متعلق به دشمن سعودی را هنگام انجام اقدامات خصمانه در نزدیکی جیزان، با استفاده از سلاحی مناسب سرنگون کردند.\n\nاین هشتمین پهپاد از این نوع است که از زمان آغاز تنش‌ها سرنگون می‌شود.",
       "is_seismic": false,
-      "last_edit_timestamp": 1795879688.0
+      "last_edit_timestamp": 1795883653.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-11-28T16:20:44.219011+00:00"
+  "updated_at": "2026-11-28T16:47:08.936810+00:00"
 }
