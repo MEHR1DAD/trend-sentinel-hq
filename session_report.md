@@ -2,25 +2,25 @@
 
 - **Uptime:** 26 minutes
 - **Messages Processed:** 3
-- **Alerts Dispatched:** 1
-- **Alerts Edited:** 0
+- **Alerts Dispatched:** 0
+- **Alerts Edited:** 3
 - **Alerts Deleted:** 0
 - **Active VIP Nodes:** 6 channels
-- **Last Message Text:** گزارش صدای انفجار از قشم ، صدا مانند پرتاب بود @WarRoom 🚨
-- **Last Message Time:** 2026-11-28 18:46:45 UTC
+- **Last Message Text:** ائتلاف لیکود : نتانیاهو و ایزنکوت گفتگو کردند و فردا ساعت 10:00 با یکدیگر دیدار خواهند کرد. @WarRoom
+- **Last Message Time:** 2026-11-28 19:11:53 UTC
 
 ### 📌 حافظه وضعیت کانال‌ها (Channel Last Read Memory):
-- `@withyashar`: #29090 (2026-11-28 18:46:45 UTC)
-- `@Ali_bk_8`: #9162 (2026-11-28 17:43:40 UTC)
+- `@withyashar`: #29091 (2026-11-28 19:11:53 UTC)
+- `@Ali_bk_8`: #9164 (2026-11-28 19:00:34 UTC)
 - `@VahidOnline`: #79283 (2026-11-28 17:42:35 UTC)
 - `@iliaen`: #4760 (2026-11-24 14:12:55 UTC)
 - `@netblocks`: #1589 (2026-11-23 18:32:25 UTC)
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 0m ago
-- `@DidehbanEghtesad`: Last loud alert 3614m ago
-- `@DidebanEterazat`: Last loud alert 29165m ago
+- `@DidebanJang`: Last loud alert 26m ago
+- `@DidehbanEghtesad`: Last loud alert 3640m ago
+- `@DidebanEterazat`: Last loud alert 29192m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
-- `withyashar_29090` -> @DidebanJang (#1278) (📝, 0m ago)
+- `withyashar_29090` -> @DidebanJang (#1278) (📝 @withyashar | 📝 @Ali_bk_8, 26m ago)
