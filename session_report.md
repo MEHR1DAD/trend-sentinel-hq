@@ -1,26 +1,26 @@
 # Sentinel Session Report (v7.3.0 Zero-Race Engine)
 
 - **Uptime:** 26 minutes
-- **Messages Processed:** 1
+- **Messages Processed:** 2
 - **Alerts Dispatched:** 0
 - **Alerts Edited:** 0
 - **Alerts Deleted:** 0
 - **Active VIP Nodes:** 6 channels
-- **Last Message Text:** دلار ۳۰۴،۰۰۰ تومان (سقف تاریخی) @WarRoom 🚨🚨🚨🚨
-- **Last Message Time:** 2026-11-29 09:05:39 UTC
+- **Last Message Text:** استوری اینستاگرام ، که خیلی درخواست زیاد بود ، اینو رژیم سرنگون شد دوباره میزارم  instagram.com/yashar
+- **Last Message Time:** 2026-11-29 09:32:12 UTC
 
 ### 📌 حافظه وضعیت کانال‌ها (Channel Last Read Memory):
-- `@withyashar`: #29118 (2026-11-29 09:05:39 UTC)
-- `@Ali_bk_8`: #9184 (2026-11-29 09:05:28 UTC)
+- `@withyashar`: #29121 (2026-11-29 09:32:12 UTC)
+- `@Ali_bk_8`: #9188 (2026-11-29 09:17:30 UTC)
 - `@VahidOnline`: #79283 (2026-11-28 17:42:35 UTC)
 - `@iliaen`: #4760 (2026-11-24 14:12:55 UTC)
 - `@netblocks`: #1589 (2026-11-23 18:32:25 UTC)
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 155m ago
-- `@DidehbanEghtesad`: Last loud alert 4475m ago
-- `@DidebanEterazat`: Last loud alert 30026m ago
+- `@DidebanJang`: Last loud alert 181m ago
+- `@DidehbanEghtesad`: Last loud alert 4501m ago
+- `@DidebanEterazat`: Last loud alert 30052m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
 - *(No active posts in 60m edit/delete window)*
