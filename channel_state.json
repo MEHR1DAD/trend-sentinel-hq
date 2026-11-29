@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29149,
-      "last_read_time": "2026-11-29 18:40:57 UTC"
+      "last_read_id": 29150,
+      "last_read_time": "2026-11-29 18:57:14 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9202,
-      "last_read_time": "2026-11-29 18:55:38 UTC"
+      "last_read_id": 9205,
+      "last_read_time": "2026-11-29 19:04:21 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79292,
@@ -87,7 +87,7 @@
           "grouped_id": null,
           "raw_text": "شلیک مجدد موشک از جاسک ایران به سمت کشتی‌های متخلف در تنگه هرمز.\n\nMissiles launched again from Iran's Jask towards noncompliant vessels in the Strait of Hormuz.",
           "output_text": "شلیک مجدد موشک از جاسک ایران به سمت کشتی‌های متخلف در تنگه هرمز.",
-          "last_edit_timestamp": 1795978543.0
+          "last_edit_timestamp": 1795978550.0
         }
       ],
       "active_text_source": "Ali_bk_8_9202",
@@ -99,9 +99,22 @@
       "raw_text": "شلیک مجدد موشک از جاسک ایران به سمت کشتی‌های متخلف در تنگه هرمز.\n\nMissiles launched again from Iran's Jask towards noncompliant vessels in the Strait of Hormuz.",
       "output_text": "شلیک مجدد موشک از جاسک ایران به سمت کشتی‌های متخلف در تنگه هرمز.",
       "is_seismic": false,
-      "last_edit_timestamp": 1795978543.0
+      "last_edit_timestamp": 1795978550.0
     }
   },
-  "pending_translations": {},
-  "updated_at": "2026-11-29T18:55:59.270502+00:00"
+  "pending_translations": {
+    "Ali_bk_8_9203": {
+      "source_node": "Ali_bk_8",
+      "msg_id": 9203,
+      "timestamp": 1795979061.3052592,
+      "grouped_id": null
+    },
+    "Ali_bk_8_9204": {
+      "source_node": "Ali_bk_8",
+      "msg_id": 9204,
+      "timestamp": 1795979065.2971842,
+      "grouped_id": null
+    }
+  },
+  "updated_at": "2026-11-29T19:22:21.626257+00:00"
 }
