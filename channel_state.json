@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29111,
-      "last_read_time": "2026-11-29 07:28:39 UTC"
+      "last_read_id": 29113,
+      "last_read_time": "2026-11-29 07:55:57 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9179,
-      "last_read_time": "2026-11-29 06:56:05 UTC"
+      "last_read_id": 9180,
+      "last_read_time": "2026-11-29 08:04:17 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79283,
@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1795674758.290145,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {
-    "withyashar_29111": {
-      "target_channel": "@DidehbanEghtesad",
-      "bot_msg_id": 134,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 دلار در صرافی ها رسمأ ۳۰۰،۰۰۰ تومان شد 🚨🚨🚨\n\n📷 <a href=\"https://t.me/withyashar/29111\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidehbanEghtesad",
-          "bot_msg_id": 134,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 دلار در صرافی ها رسمأ ۳۰۰،۰۰۰ تومان شد 🚨🚨🚨\n\n📷 <a href=\"https://t.me/withyashar/29111\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29111,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "دلار در صرافی ها رسمأ ۳۰۰،۰۰۰ تومان شد\n@WarRoom 🚨🚨🚨",
-          "output_text": "دلار در صرافی ها رسمأ ۳۰۰،۰۰۰ تومان شد\n@WarRoom 🚨🚨🚨",
-          "last_edit_timestamp": 1795937339.2537968
-        }
-      ],
-      "active_text_source": "withyashar_29111",
-      "sent_timestamp": 1795937339.761135,
-      "source_node": "withyashar",
-      "msg_id": 29111,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "دلار در صرافی ها رسمأ ۳۰۰،۰۰۰ تومان شد\n@WarRoom 🚨🚨🚨",
-      "output_text": "دلار در صرافی ها رسمأ ۳۰۰،۰۰۰ تومان شد\n@WarRoom 🚨🚨🚨",
-      "is_seismic": false,
-      "last_edit_timestamp": 1795937331.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-11-29T07:48:25.389641+00:00"
+  "updated_at": "2026-11-29T08:14:48.607171+00:00"
 }
