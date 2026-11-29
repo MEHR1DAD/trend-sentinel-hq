@@ -5,8 +5,8 @@
       "last_read_time": "2026-11-28 23:18:45 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9175,
-      "last_read_time": "2026-11-28 23:40:43 UTC"
+      "last_read_id": 9177,
+      "last_read_time": "2026-11-29 05:59:24 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79283,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1795674758.290145,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_9176": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1284,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 تصاویری از آتش‌سوزی یک کشتی متخلف در تنگه هرمز.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9176\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1284,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 تصاویری از آتش‌سوزی یک کشتی متخلف در تنگه هرمز.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9176\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9176,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "تصاویری از آتش‌سوزی یک کشتی متخلف در تنگه هرمز.\n\nFootage shows a noncompliant vessel on fire in the Strait of Hormuz.",
+          "output_text": "تصاویری از آتش‌سوزی یک کشتی متخلف در تنگه هرمز.",
+          "last_edit_timestamp": 1795931132.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9176",
+      "sent_timestamp": 1795931082.4509413,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9176,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "تصاویری از آتش‌سوزی یک کشتی متخلف در تنگه هرمز.\n\nFootage shows a noncompliant vessel on fire in the Strait of Hormuz.",
+      "output_text": "تصاویری از آتش‌سوزی یک کشتی متخلف در تنگه هرمز.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1795931132.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-11-29T05:42:11.109900+00:00"
+  "updated_at": "2026-11-29T06:08:41.681842+00:00"
 }
