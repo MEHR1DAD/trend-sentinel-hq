@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29153,
-      "last_read_time": "2026-11-29 19:45:37 UTC"
+      "last_read_id": 29154,
+      "last_read_time": "2026-11-29 20:09:24 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 9207,
@@ -30,56 +30,7 @@
     "@DidehbanEghtesad": 1795956915.1125169,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_9202": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1293,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 شلیک مجدد موشک از جاسک ایران به سمت کشتی‌های متخلف در تنگه هرمز.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9202\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1293,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 شلیک مجدد موشک از جاسک ایران به سمت کشتی‌های متخلف در تنگه هرمز.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9202\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9202,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "شلیک مجدد موشک از جاسک ایران به سمت کشتی‌های متخلف در تنگه هرمز.\n\nMissiles launched again from Iran's Jask towards noncompliant vessels in the Strait of Hormuz.",
-          "output_text": "شلیک مجدد موشک از جاسک ایران به سمت کشتی‌های متخلف در تنگه هرمز.",
-          "last_edit_timestamp": 1795978550.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9202",
-      "sent_timestamp": 1795978540.9822664,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9202,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "شلیک مجدد موشک از جاسک ایران به سمت کشتی‌های متخلف در تنگه هرمز.\n\nMissiles launched again from Iran's Jask towards noncompliant vessels in the Strait of Hormuz.",
-      "output_text": "شلیک مجدد موشک از جاسک ایران به سمت کشتی‌های متخلف در تنگه هرمز.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1795978550.0
-    }
-  },
-  "pending_translations": {
-    "Ali_bk_8_9203": {
-      "source_node": "Ali_bk_8",
-      "msg_id": 9203,
-      "timestamp": 1795979061.3052592,
-      "grouped_id": null
-    },
-    "Ali_bk_8_9204": {
-      "source_node": "Ali_bk_8",
-      "msg_id": 9204,
-      "timestamp": 1795979065.2971842,
-      "grouped_id": null
-    }
-  },
-  "updated_at": "2026-11-29T19:48:47.044848+00:00"
+  "sent_alerts_map": {},
+  "pending_translations": {},
+  "updated_at": "2026-11-29T20:15:09.988528+00:00"
 }
