@@ -31,74 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "withyashar_29127": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1289,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 دود غلیظ و صدای انفجار از سمت کوه های جاده سمنان پشت دانشگاه ایوانکی\n\n📷 <a href=\"https://t.me/withyashar/29127\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1289,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 دود غلیظ و صدای انفجار از سمت کوه های جاده سمنان پشت دانشگاه ایوانکی\n\n📷 <a href=\"https://t.me/withyashar/29127\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29127,
-          "media_icons": "📷",
-          "grouped_id": 14367630841083660,
-          "raw_text": "دود غلیظ و صدای انفجار از سمت کوه های جاده سمنان پشت دانشگاه ایوانکی\n@WarRoom",
-          "output_text": "دود غلیظ و صدای انفجار از سمت کوه های جاده سمنان پشت دانشگاه ایوانکی\n@WarRoom",
-          "last_edit_timestamp": 1795954090.653198
-        }
-      ],
-      "active_text_source": "withyashar_29127",
-      "sent_timestamp": 1795954091.141764,
-      "source_node": "withyashar",
-      "msg_id": 29127,
-      "media_icons": "📷",
-      "grouped_id": 14367630841083660,
-      "raw_text": "دود غلیظ و صدای انفجار از سمت کوه های جاده سمنان پشت دانشگاه ایوانکی\n@WarRoom",
-      "output_text": "دود غلیظ و صدای انفجار از سمت کوه های جاده سمنان پشت دانشگاه ایوانکی\n@WarRoom",
-      "is_seismic": false
-    },
-    "Ali_bk_8_9191": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1290,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را در همین لحظه ثبت کرده‌اند؛ به نظر می‌رسد یک کشتی دیگر هدف قرار گرفته است.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9191\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1290,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را در همین لحظه ثبت کرده‌اند؛ به نظر می‌رسد یک کشتی دیگر هدف قرار گرفته است.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9191\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9191,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را در همین لحظه ثبت کرده‌اند؛ به نظر می‌رسد یک کشتی دیگر هدف قرار گرفته است.\n\nSatellite images show a fire in the Strait of Hormuz now; a new vessel appears to have been targeted.",
-          "output_text": "تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را در همین لحظه ثبت کرده‌اند؛ به نظر می‌رسد یک کشتی دیگر هدف قرار گرفته است.",
-          "last_edit_timestamp": 1795954092.8132155
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9191",
-      "sent_timestamp": 1795954093.2155879,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9191,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را در همین لحظه ثبت کرده‌اند؛ به نظر می‌رسد یک کشتی دیگر هدف قرار گرفته است.\n\nSatellite images show a fire in the Strait of Hormuz now; a new vessel appears to have been targeted.",
-      "output_text": "تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را در همین لحظه ثبت کرده‌اند؛ به نظر می‌رسد یک کشتی دیگر هدف قرار گرفته است.",
-      "is_seismic": false
-    },
     "VahidOnline_79287": {
       "target_channel": "@DidehbanEghtesad",
       "bot_msg_id": 135,
@@ -135,5 +67,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-11-29T13:00:30.512390+00:00"
+  "updated_at": "2026-11-29T13:26:53.931943+00:00"
 }
