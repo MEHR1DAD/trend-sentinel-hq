@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29187,
-      "last_read_time": "2026-11-30 12:03:51 UTC"
+      "last_read_id": 29188,
+      "last_read_time": "2026-11-30 12:11:24 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9226,
-      "last_read_time": "2026-11-30 11:01:28 UTC"
+      "last_read_id": 9229,
+      "last_read_time": "2026-11-30 12:25:53 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79295,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1795956915.1125169,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_9227": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1300,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 شلیک موشک به سمت کشتی‌های متخلف در تنگه هرمز.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9227\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1300,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 شلیک موشک به سمت کشتی‌های متخلف در تنگه هرمز.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9227\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9227,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "شلیک موشک به سمت کشتی‌های متخلف در تنگه هرمز.\n\nMissiles fired at non-compliant ships in the Strait of Hormuz.",
+          "output_text": "شلیک موشک به سمت کشتی‌های متخلف در تنگه هرمز.",
+          "last_edit_timestamp": 1796041399.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9227",
+      "sent_timestamp": 1796041356.2709026,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9227,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "شلیک موشک به سمت کشتی‌های متخلف در تنگه هرمز.\n\nMissiles fired at non-compliant ships in the Strait of Hormuz.",
+      "output_text": "شلیک موشک به سمت کشتی‌های متخلف در تنگه هرمز.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796041399.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-11-30T12:05:39.581167+00:00"
+  "updated_at": "2026-11-30T12:32:03.031621+00:00"
 }
