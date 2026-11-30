@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29218,
-      "last_read_time": "2026-11-30 20:47:25 UTC"
+      "last_read_id": 29219,
+      "last_read_time": "2026-11-30 21:26:27 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9266,
-      "last_read_time": "2026-11-30 21:01:10 UTC"
+      "last_read_id": 9269,
+      "last_read_time": "2026-11-30 21:51:45 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79320,
@@ -30,7 +30,111 @@
     "@DidehbanEghtesad": 1795956915.1125169,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "withyashar_29219": {
+      "target_channel": "@DidehbanEghtesad",
+      "bot_msg_id": 142,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 اسکات بسنت، وزیر خزانه‌داری آمریکا: ارزش دلار به ۳ میلیون ریال رسیده است. به سپاه پاسداران و سیاستمدارانی که با تصمیم‌هایشان ریال را به پایین‌ترین سطح تاریخی رساندند، تبریک می‌گویم! چه دستاورد بزرگی!\n\n📷 <a href=\"https://t.me/withyashar/29219\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidehbanEghtesad",
+          "bot_msg_id": 142,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 اسکات بسنت، وزیر خزانه‌داری آمریکا: ارزش دلار به ۳ میلیون ریال رسیده است. به سپاه پاسداران و سیاستمدارانی که با تصمیم‌هایشان ریال را به پایین‌ترین سطح تاریخی رساندند، تبریک می‌گویم! چه دستاورد بزرگی!\n\n📷 <a href=\"https://t.me/withyashar/29219\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 29219,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "اسکات بسنت، وزیر خزانه‌داری آمریکا: ارزش دلار به ۳ میلیون ریال رسیده است. به سپاه پاسداران و سیاستمدارانی که با تصمیم‌هایشان ریال را به پایین‌ترین سطح تاریخی رساندند، تبریک می‌گویم! چه دستاورد بزرگی!\n@WarRoom",
+          "output_text": "اسکات بسنت، وزیر خزانه‌داری آمریکا: ارزش دلار به ۳ میلیون ریال رسیده است. به سپاه پاسداران و سیاستمدارانی که با تصمیم‌هایشان ریال را به پایین‌ترین سطح تاریخی رساندند، تبریک می‌گویم! چه دستاورد بزرگی!\n@WarRoom",
+          "last_edit_timestamp": 1796074015.734533
+        }
+      ],
+      "active_text_source": "withyashar_29219",
+      "sent_timestamp": 1796074016.2754855,
+      "source_node": "withyashar",
+      "msg_id": 29219,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "اسکات بسنت، وزیر خزانه‌داری آمریکا: ارزش دلار به ۳ میلیون ریال رسیده است. به سپاه پاسداران و سیاستمدارانی که با تصمیم‌هایشان ریال را به پایین‌ترین سطح تاریخی رساندند، تبریک می‌گویم! چه دستاورد بزرگی!\n@WarRoom",
+      "output_text": "اسکات بسنت، وزیر خزانه‌داری آمریکا: ارزش دلار به ۳ میلیون ریال رسیده است. به سپاه پاسداران و سیاستمدارانی که با تصمیم‌هایشان ریال را به پایین‌ترین سطح تاریخی رساندند، تبریک می‌گویم! چه دستاورد بزرگی!\n@WarRoom",
+      "is_seismic": false
+    },
+    "Ali_bk_8_9268": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1318,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 فعال شدن پدافند هوایی برای مقابله با پهپادهای متخاصم در صنعا، پایتخت یمن.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9268\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1318,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 فعال شدن پدافند هوایی برای مقابله با پهپادهای متخاصم در صنعا، پایتخت یمن.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9268\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9268,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "فعال شدن پدافند هوایی برای مقابله با پهپادهای متخاصم در صنعا، پایتخت یمن.\n\nAir defenses activated to intercept hostile drones in the Yemeni capital, Sanaa.",
+          "output_text": "فعال شدن پدافند هوایی برای مقابله با پهپادهای متخاصم در صنعا، پایتخت یمن.",
+          "last_edit_timestamp": 1796075446.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9268",
+      "sent_timestamp": 1796075334.5554729,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9268,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "فعال شدن پدافند هوایی برای مقابله با پهپادهای متخاصم در صنعا، پایتخت یمن.\n\nAir defenses activated to intercept hostile drones in the Yemeni capital, Sanaa.",
+      "output_text": "فعال شدن پدافند هوایی برای مقابله با پهپادهای متخاصم در صنعا، پایتخت یمن.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796075446.0
+    },
+    "Ali_bk_8_9269": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1319,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 تصاویری از رهگیری پهپادهای متخاصم در صنعا، پایتخت یمن.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9269\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1319,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 تصاویری از رهگیری پهپادهای متخاصم در صنعا، پایتخت یمن.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9269\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9269,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "تصاویری از رهگیری پهپادهای متخاصم در صنعا، پایتخت یمن.\n\nFootage shows the interception of hostile drones in the Yemeni capital, Sanaa.",
+          "output_text": "تصاویری از رهگیری پهپادهای متخاصم در صنعا، پایتخت یمن.",
+          "last_edit_timestamp": 1796075531.6627626
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9269",
+      "sent_timestamp": 1796075532.2331288,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9269,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "تصاویری از رهگیری پهپادهای متخاصم در صنعا، پایتخت یمن.\n\nFootage shows the interception of hostile drones in the Yemeni capital, Sanaa.",
+      "output_text": "تصاویری از رهگیری پهپادهای متخاصم در صنعا، پایتخت یمن.",
+      "is_seismic": false
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-11-30T21:26:23.520186+00:00"
+  "updated_at": "2026-11-30T21:52:52.834873+00:00"
 }
