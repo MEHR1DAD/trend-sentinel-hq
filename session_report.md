@@ -6,11 +6,11 @@
 - **Alerts Edited:** 0
 - **Alerts Deleted:** 0
 - **Active VIP Nodes:** 6 channels
-- **Last Message Text:** پس از شکست در انتخابات: نخست‌وزیر اسپانیا، سانچز، از ریاست حزب خود استعفا داد. @WarRoom
-- **Last Message Time:** 2026-11-30 11:32:41 UTC
+- **Last Message Text:** ‏دفتر نخست‌وزیر اسرائیل گزارش‌های منتشرشده درباره محتوای گفت‌وگوی نتانیاهو و آیزنکوت درباره ایران را تکذیب کرد.  وای‌نت:
+- **Last Message Time:** 2026-11-30 12:03:51 UTC
 
 ### 📌 حافظه وضعیت کانال‌ها (Channel Last Read Memory):
-- `@withyashar`: #29185 (2026-11-30 11:32:41 UTC)
+- `@withyashar`: #29187 (2026-11-30 12:03:51 UTC)
 - `@Ali_bk_8`: #9226 (2026-11-30 11:01:28 UTC)
 - `@VahidOnline`: #79295 (2026-11-30 02:23:04 UTC)
 - `@iliaen`: #4760 (2026-11-24 14:12:55 UTC)
@@ -18,9 +18,9 @@
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 1411m ago
-- `@DidehbanEghtesad`: Last loud alert 1363m ago
-- `@DidebanEterazat`: Last loud alert 31618m ago
+- `@DidebanJang`: Last loud alert 1437m ago
+- `@DidehbanEghtesad`: Last loud alert 1390m ago
+- `@DidebanEterazat`: Last loud alert 31644m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
-- `Ali_bk_8_9225` -> @DidebanJang (#1299) (📷, 47m ago)
+- *(No active posts in 60m edit/delete window)*
