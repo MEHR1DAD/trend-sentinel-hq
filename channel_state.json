@@ -1,16 +1,16 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29198,
-      "last_read_time": "2026-11-30 16:48:09 UTC"
+      "last_read_id": 29200,
+      "last_read_time": "2026-11-30 17:21:18 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9244,
-      "last_read_time": "2026-11-30 17:00:48 UTC"
+      "last_read_id": 9248,
+      "last_read_time": "2026-11-30 17:27:38 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79318,
-      "last_read_time": "2026-11-30 14:36:11 UTC"
+      "last_read_id": 79319,
+      "last_read_time": "2026-11-30 17:23:07 UTC"
     },
     "iliaen": {
       "last_read_id": 4760,
@@ -31,76 +31,42 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9240": {
+    "withyashar_29199": {
       "target_channel": "@DidebanJang",
-      "bot_msg_id": 1304,
+      "bot_msg_id": 1306,
       "status_icon": "🔕",
-      "last_formatted_text": "🔕 هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9240\">@Ali_bk_8</a>",
+      "last_formatted_text": "🔕 پهپاد شناسایی آسمان جاسک\n\n🎥 <a href=\"https://t.me/withyashar/29199\">@withyashar</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
-          "bot_msg_id": 1304,
+          "bot_msg_id": 1306,
           "status_icon": "🔕",
-          "last_formatted_text": "🔕 هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9240\">@Ali_bk_8</a>"
+          "last_formatted_text": "🔕 پهپاد شناسایی آسمان جاسک\n\n🎥 <a href=\"https://t.me/withyashar/29199\">@withyashar</a>"
         }
       ],
       "sources": [
         {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9240,
-          "media_icons": "📝",
+          "source_node": "withyashar",
+          "msg_id": 29199,
+          "media_icons": "🎥",
           "grouped_id": null,
-          "raw_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\nMissiles launched toward noncompliant vessels in the Strait of Hormuz now.",
-          "output_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.",
-          "last_edit_timestamp": 1796055107.694808
+          "raw_text": "پهپاد شناسایی آسمان جاسک\n@WarRoom",
+          "output_text": "پهپاد شناسایی آسمان جاسک\n@WarRoom",
+          "last_edit_timestamp": 1796059237.7088156
         }
       ],
-      "active_text_source": "Ali_bk_8_9240",
-      "sent_timestamp": 1796055108.1174757,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9240,
-      "media_icons": "📝",
+      "active_text_source": "withyashar_29199",
+      "sent_timestamp": 1796059238.2814481,
+      "source_node": "withyashar",
+      "msg_id": 29199,
+      "media_icons": "🎥",
       "grouped_id": null,
-      "raw_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\nMissiles launched toward noncompliant vessels in the Strait of Hormuz now.",
-      "output_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.",
-      "is_seismic": false
-    },
-    "Ali_bk_8_9242": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1305,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 بار دیگر دو موشک دیگر به سمت تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9242\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1305,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 بار دیگر دو موشک دیگر به سمت تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9242\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9242,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "بار دیگر دو موشک دیگر به سمت تنگه هرمز شلیک شدند.\n\nTwo more missiles launched toward the Strait of Hormuz again.",
-          "output_text": "بار دیگر دو موشک دیگر به سمت تنگه هرمز شلیک شدند.",
-          "last_edit_timestamp": 1796055928.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9242",
-      "sent_timestamp": 1796055833.4422252,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9242,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "بار دیگر دو موشک دیگر به سمت تنگه هرمز شلیک شدند.\n\nTwo more missiles launched toward the Strait of Hormuz again.",
-      "output_text": "بار دیگر دو موشک دیگر به سمت تنگه هرمز شلیک شدند.",
+      "raw_text": "پهپاد شناسایی آسمان جاسک\n@WarRoom",
+      "output_text": "پهپاد شناسایی آسمان جاسک\n@WarRoom",
       "is_seismic": false,
-      "last_edit_timestamp": 1796055928.0
+      "last_edit_timestamp": 1796059231.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-11-30T17:02:10.269416+00:00"
+  "updated_at": "2026-11-30T17:28:37.087179+00:00"
 }
