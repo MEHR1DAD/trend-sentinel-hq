@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29214,
-      "last_read_time": "2026-11-30 19:50:45 UTC"
+      "last_read_id": 29217,
+      "last_read_time": "2026-11-30 20:17:38 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 9264,
@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9260": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1316,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 تلویزیون ایران اعلام کرد که انفجار ناشی از یک بمب در شهر چابهار ایران بوده و هیچ‌یک از شهروندان زخمی نشده‌اند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9260\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1316,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 تلویزیون ایران اعلام کرد که انفجار ناشی از یک بمب در شهر چابهار ایران بوده و هیچ‌یک از شهروندان زخمی نشده‌اند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9260\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9260,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "تلویزیون ایران اعلام کرد که انفجار ناشی از یک بمب در شهر چابهار ایران بوده و هیچ‌یک از شهروندان زخمی نشده‌اند.\n\nIranian state television announces that the explosion was caused by an explosive device in the Iranian city of Chabahar, with no civilian injuries.",
-          "output_text": "تلویزیون ایران اعلام کرد که انفجار ناشی از یک بمب در شهر چابهار ایران بوده و هیچ‌یک از شهروندان زخمی نشده‌اند.",
-          "last_edit_timestamp": 1796066331.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9260",
-      "sent_timestamp": 1796065898.6442473,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9260,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "تلویزیون ایران اعلام کرد که انفجار ناشی از یک بمب در شهر چابهار ایران بوده و هیچ‌یک از شهروندان زخمی نشده‌اند.\n\nIranian state television announces that the explosion was caused by an explosive device in the Iranian city of Chabahar, with no civilian injuries.",
-      "output_text": "تلویزیون ایران اعلام کرد که انفجار ناشی از یک بمب در شهر چابهار ایران بوده و هیچ‌یک از شهروندان زخمی نشده‌اند.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796066331.0
-    },
     "Ali_bk_8_9262": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1317,
@@ -103,5 +68,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-11-30T20:07:02.455372+00:00"
+  "updated_at": "2026-11-30T20:33:25.014293+00:00"
 }
