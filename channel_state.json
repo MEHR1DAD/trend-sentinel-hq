@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29242,
-      "last_read_time": "2026-12-01 10:57:33 UTC"
+      "last_read_id": 29244,
+      "last_read_time": "2026-12-01 11:30:27 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9280,
-      "last_read_time": "2026-12-01 10:46:14 UTC"
+      "last_read_id": 9281,
+      "last_read_time": "2026-12-01 11:13:00 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79321,
@@ -26,47 +26,46 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1796119974.1429188,
+    "@DidebanJang": 1796123653.282404,
     "@DidehbanEghtesad": 1795956915.1125169,
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "withyashar_29240": {
+    "Ali_bk_8_9281": {
       "target_channel": "@DidebanJang",
-      "bot_msg_id": 1322,
+      "bot_msg_id": 1323,
       "status_icon": "🚨",
-      "last_formatted_text": "🚨 زلزله ایلام و قسمتی از کرمانشاه ، ۵.۱ ریشتر اعلام شده ، هم زمان شدن طوفان رعد و برق و زلزله فضا رو بسیار ترسناک کرد ، خدا رو شکر اتفاق خاص کزارش نشده و دو روز پیش هم  بیست‌وهشتمین مانور سراسری زلزله و ایمنی مدارس ایلام برگزار شده بود\n\n📝 <a href=\"https://t.me/withyashar/29240\">@withyashar</a>",
+      "last_formatted_text": "🚨 آسوشیتدپرس به نقل از منابع:\n\nترامپ پیشنهاد نتانیاهو برای ازسرگیری حمله به ایران در این هفته را رد کرد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9281\">@Ali_bk_8</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
-          "bot_msg_id": 1322,
+          "bot_msg_id": 1323,
           "status_icon": "🚨",
-          "last_formatted_text": "🚨 زلزله ایلام و قسمتی از کرمانشاه ، ۵.۱ ریشتر اعلام شده ، هم زمان شدن طوفان رعد و برق و زلزله فضا رو بسیار ترسناک کرد ، خدا رو شکر اتفاق خاص کزارش نشده و دو روز پیش هم  بیست‌وهشتمین مانور سراسری زلزله و ایمنی مدارس ایلام برگزار شده بود\n\n📝 <a href=\"https://t.me/withyashar/29240\">@withyashar</a>"
+          "last_formatted_text": "🚨 آسوشیتدپرس به نقل از منابع:\n\nترامپ پیشنهاد نتانیاهو برای ازسرگیری حمله به ایران در این هفته را رد کرد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9281\">@Ali_bk_8</a>"
         }
       ],
       "sources": [
         {
-          "source_node": "withyashar",
-          "msg_id": 29240,
+          "source_node": "Ali_bk_8",
+          "msg_id": 9281,
           "media_icons": "📝",
           "grouped_id": null,
-          "raw_text": "زلزله ایلام و قسمتی از کرمانشاه ، ۵.۱ ریشتر اعلام شده ، هم زمان شدن طوفان رعد و برق و زلزله فضا رو بسیار ترسناک کرد ، خدا رو شکر اتفاق خاص کزارش نشده و دو روز پیش هم  بیست‌وهشتمین مانور سراسری زلزله و ایمنی مدارس ایلام برگزار شده بود\n@WarRoom",
-          "output_text": "زلزله ایلام و قسمتی از کرمانشاه ، ۵.۱ ریشتر اعلام شده ، هم زمان شدن طوفان رعد و برق و زلزله فضا رو بسیار ترسناک کرد ، خدا رو شکر اتفاق خاص کزارش نشده و دو روز پیش هم  بیست‌وهشتمین مانور سراسری زلزله و ایمنی مدارس ایلام برگزار شده بود\n@WarRoom",
-          "last_edit_timestamp": 1796122386.0
+          "raw_text": "آسوشیتدپرس به نقل از منابع:\n\nترامپ پیشنهاد نتانیاهو برای ازسرگیری حمله به ایران در این هفته را رد کرد.\n\nThe Associated Press, citing sources:\n\nTrump rejected Netanyahu's proposal to launch another attack on Iran this week.",
+          "output_text": "آسوشیتدپرس به نقل از منابع:\n\nترامپ پیشنهاد نتانیاهو برای ازسرگیری حمله به ایران در این هفته را رد کرد.",
+          "last_edit_timestamp": 1796123653.2824006
         }
       ],
-      "active_text_source": "withyashar_29240",
-      "sent_timestamp": 1796119974.5761557,
-      "source_node": "withyashar",
-      "msg_id": 29240,
+      "active_text_source": "Ali_bk_8_9281",
+      "sent_timestamp": 1796123653.8842175,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9281,
       "media_icons": "📝",
       "grouped_id": null,
-      "raw_text": "زلزله ایلام و قسمتی از کرمانشاه ، ۵.۱ ریشتر اعلام شده ، هم زمان شدن طوفان رعد و برق و زلزله فضا رو بسیار ترسناک کرد ، خدا رو شکر اتفاق خاص کزارش نشده و دو روز پیش هم  بیست‌وهشتمین مانور سراسری زلزله و ایمنی مدارس ایلام برگزار شده بود\n@WarRoom",
-      "output_text": "زلزله ایلام و قسمتی از کرمانشاه ، ۵.۱ ریشتر اعلام شده ، هم زمان شدن طوفان رعد و برق و زلزله فضا رو بسیار ترسناک کرد ، خدا رو شکر اتفاق خاص کزارش نشده و دو روز پیش هم  بیست‌وهشتمین مانور سراسری زلزله و ایمنی مدارس ایلام برگزار شده بود\n@WarRoom",
-      "is_seismic": true,
-      "last_edit_timestamp": 1796122386.0
+      "raw_text": "آسوشیتدپرس به نقل از منابع:\n\nترامپ پیشنهاد نتانیاهو برای ازسرگیری حمله به ایران در این هفته را رد کرد.\n\nThe Associated Press, citing sources:\n\nTrump rejected Netanyahu's proposal to launch another attack on Iran this week.",
+      "output_text": "آسوشیتدپرس به نقل از منابع:\n\nترامپ پیشنهاد نتانیاهو برای ازسرگیری حمله به ایران در این هفته را رد کرد.",
+      "is_seismic": false
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-01T11:04:45.368141+00:00"
+  "updated_at": "2026-12-01T11:31:13.566248+00:00"
 }
