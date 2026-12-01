@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-01 13:06:58 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9290,
-      "last_read_time": "2026-12-01 12:32:21 UTC"
+      "last_read_id": 9293,
+      "last_read_time": "2026-12-01 13:35:37 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79321,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1795956915.1125169,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_9292": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1324,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 موشک‌های ایرانی به سمت اهداف دشمن در دریا و در نزدیکی تنگه هرمز شلیک شدند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9292\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1324,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 موشک‌های ایرانی به سمت اهداف دشمن در دریا و در نزدیکی تنگه هرمز شلیک شدند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9292\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9292,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "موشک‌های ایرانی به سمت اهداف دشمن در دریا و در نزدیکی تنگه هرمز شلیک شدند.\n\nIranian missiles launched towards enemy targets at sea near the Strait of Hormuz.",
+          "output_text": "موشک‌های ایرانی به سمت اهداف دشمن در دریا و در نزدیکی تنگه هرمز شلیک شدند.",
+          "last_edit_timestamp": 1796131953.5462096
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9292",
+      "sent_timestamp": 1796131954.1637743,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9292,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "موشک‌های ایرانی به سمت اهداف دشمن در دریا و در نزدیکی تنگه هرمز شلیک شدند.\n\nIranian missiles launched towards enemy targets at sea near the Strait of Hormuz.",
+      "output_text": "موشک‌های ایرانی به سمت اهداف دشمن در دریا و در نزدیکی تنگه هرمز شلیک شدند.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796131931.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-01T13:17:00.471318+00:00"
+  "updated_at": "2026-12-01T13:43:31.177028+00:00"
 }
