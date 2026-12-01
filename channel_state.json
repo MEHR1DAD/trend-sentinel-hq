@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29275,
-      "last_read_time": "2026-12-01 18:26:51 UTC"
+      "last_read_id": 29280,
+      "last_read_time": "2026-12-01 19:02:45 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9318,
-      "last_read_time": "2026-12-01 18:31:13 UTC"
+      "last_read_id": 9320,
+      "last_read_time": "2026-12-01 18:59:14 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79330,
@@ -31,52 +31,17 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9315": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1327,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9315\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1327,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9315\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9315,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شد.\n\nMissiles launched toward noncompliant vessels in the Strait of Hormuz now.",
-          "output_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شد.",
-          "last_edit_timestamp": 1796148111.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9315",
-      "sent_timestamp": 1796148100.7102168,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9315,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شد.\n\nMissiles launched toward noncompliant vessels in the Strait of Hormuz now.",
-      "output_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796148111.0
-    },
     "VahidOnline_79330": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1328,
       "status_icon": "🚨",
-      "last_formatted_text": "🚨 پیام‌های دریافتی: #قشم دهم آذر 22:05 صدای بلند و واضح پرتاب موشک از قشم به سمت تنگه هرمز\n\nسلام آقا وحید دوباره پدافند قشم موشک شلیک کرد ساعت 22:06\n\nالان صدای پرتاب موشک یا جنگنده از قشم\n\n۲۲:۰۵ صدای پرتاب موشک از قشم\n\nقشم ساعت ۲۲:۰۵  موشک فرستادن به طرف تنگه هرمز\n\n📝 <a href=\"https://t.me/VahidOnline/79330\">@VahidOnline</a>",
+      "last_formatted_text": "🚨 پیام‌های دریافتی: #قشم دهم آذر 22:05 صدای بلند و واضح پرتاب موشک از قشم به سمت تنگه هرمز\n\nدوباره پدافند قشم موشک شلیک کرد ساعت 22:06\n\nالان صدای پرتاب موشک یا جنگنده از قشم\n\n۲۲:۰۵ صدای پرتاب موشک از قشم\n\nقشم ساعت ۲۲:۰۵  موشک فرستادن به طرف تنگه هرمز\n\n📝 <a href=\"https://t.me/VahidOnline/79330\">@VahidOnline</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
           "bot_msg_id": 1328,
           "status_icon": "🚨",
-          "last_formatted_text": "🚨 پیام‌های دریافتی: #قشم دهم آذر 22:05 صدای بلند و واضح پرتاب موشک از قشم به سمت تنگه هرمز\n\nسلام آقا وحید دوباره پدافند قشم موشک شلیک کرد ساعت 22:06\n\nالان صدای پرتاب موشک یا جنگنده از قشم\n\n۲۲:۰۵ صدای پرتاب موشک از قشم\n\nقشم ساعت ۲۲:۰۵  موشک فرستادن به طرف تنگه هرمز\n\n📝 <a href=\"https://t.me/VahidOnline/79330\">@VahidOnline</a>"
+          "last_formatted_text": "🚨 پیام‌های دریافتی: #قشم دهم آذر 22:05 صدای بلند و واضح پرتاب موشک از قشم به سمت تنگه هرمز\n\nدوباره پدافند قشم موشک شلیک کرد ساعت 22:06\n\nالان صدای پرتاب موشک یا جنگنده از قشم\n\n۲۲:۰۵ صدای پرتاب موشک از قشم\n\nقشم ساعت ۲۲:۰۵  موشک فرستادن به طرف تنگه هرمز\n\n📝 <a href=\"https://t.me/VahidOnline/79330\">@VahidOnline</a>"
         }
       ],
       "sources": [
@@ -85,9 +50,9 @@
           "msg_id": 79330,
           "media_icons": "📝",
           "grouped_id": null,
-          "raw_text": "پیام‌های دریافتی:\n#قشم\nدهم آذر 22:05\nصدای بلند و واضح پرتاب موشک از قشم به سمت تنگه هرمز\n\nسلام آقا وحید \nدوباره پدافند قشم موشک شلیک کرد ساعت 22:06\n\n\nالان صدای پرتاب موشک یا جنگنده از قشم\n\n۲۲:۰۵ صدای پرتاب موشک از قشم\n\nقشم ساعت ۲۲:۰۵  موشک فرستادن به طرف تنگه هرمز\n\n📡 @VahidOnline",
-          "output_text": "پیام‌های دریافتی:\n#قشم\nدهم آذر 22:05\nصدای بلند و واضح پرتاب موشک از قشم به سمت تنگه هرمز\n\nسلام آقا وحید \nدوباره پدافند قشم موشک شلیک کرد ساعت 22:06\n\n\nالان صدای پرتاب موشک یا جنگنده از قشم\n\n۲۲:۰۵ صدای پرتاب موشک از قشم\n\nقشم ساعت ۲۲:۰۵  موشک فرستادن به طرف تنگه هرمز\n\n📡 @VahidOnline",
-          "last_edit_timestamp": 1796150362.0
+          "raw_text": "پیام‌های دریافتی:\n#قشم\nدهم آذر 22:05\nصدای بلند و واضح پرتاب موشک از قشم به سمت تنگه هرمز\n\nدوباره پدافند قشم موشک شلیک کرد ساعت 22:06\n\nالان صدای پرتاب موشک یا جنگنده از قشم\n\n۲۲:۰۵ صدای پرتاب موشک از قشم\n\nقشم ساعت ۲۲:۰۵  موشک فرستادن به طرف تنگه هرمز\n\n📡 @VahidOnline",
+          "output_text": "پیام‌های دریافتی:\n#قشم\nدهم آذر 22:05\nصدای بلند و واضح پرتاب موشک از قشم به سمت تنگه هرمز\n\nدوباره پدافند قشم موشک شلیک کرد ساعت 22:06\n\nالان صدای پرتاب موشک یا جنگنده از قشم\n\n۲۲:۰۵ صدای پرتاب موشک از قشم\n\nقشم ساعت ۲۲:۰۵  موشک فرستادن به طرف تنگه هرمز\n\n📡 @VahidOnline",
+          "last_edit_timestamp": 1796150556.0
         }
       ],
       "active_text_source": "VahidOnline_79330",
@@ -96,12 +61,116 @@
       "msg_id": 79330,
       "media_icons": "📝",
       "grouped_id": null,
-      "raw_text": "پیام‌های دریافتی:\n#قشم\nدهم آذر 22:05\nصدای بلند و واضح پرتاب موشک از قشم به سمت تنگه هرمز\n\nسلام آقا وحید \nدوباره پدافند قشم موشک شلیک کرد ساعت 22:06\n\n\nالان صدای پرتاب موشک یا جنگنده از قشم\n\n۲۲:۰۵ صدای پرتاب موشک از قشم\n\nقشم ساعت ۲۲:۰۵  موشک فرستادن به طرف تنگه هرمز\n\n📡 @VahidOnline",
-      "output_text": "پیام‌های دریافتی:\n#قشم\nدهم آذر 22:05\nصدای بلند و واضح پرتاب موشک از قشم به سمت تنگه هرمز\n\nسلام آقا وحید \nدوباره پدافند قشم موشک شلیک کرد ساعت 22:06\n\n\nالان صدای پرتاب موشک یا جنگنده از قشم\n\n۲۲:۰۵ صدای پرتاب موشک از قشم\n\nقشم ساعت ۲۲:۰۵  موشک فرستادن به طرف تنگه هرمز\n\n📡 @VahidOnline",
+      "raw_text": "پیام‌های دریافتی:\n#قشم\nدهم آذر 22:05\nصدای بلند و واضح پرتاب موشک از قشم به سمت تنگه هرمز\n\nدوباره پدافند قشم موشک شلیک کرد ساعت 22:06\n\nالان صدای پرتاب موشک یا جنگنده از قشم\n\n۲۲:۰۵ صدای پرتاب موشک از قشم\n\nقشم ساعت ۲۲:۰۵  موشک فرستادن به طرف تنگه هرمز\n\n📡 @VahidOnline",
+      "output_text": "پیام‌های دریافتی:\n#قشم\nدهم آذر 22:05\nصدای بلند و واضح پرتاب موشک از قشم به سمت تنگه هرمز\n\nدوباره پدافند قشم موشک شلیک کرد ساعت 22:06\n\nالان صدای پرتاب موشک یا جنگنده از قشم\n\n۲۲:۰۵ صدای پرتاب موشک از قشم\n\nقشم ساعت ۲۲:۰۵  موشک فرستادن به طرف تنگه هرمز\n\n📡 @VahidOnline",
       "is_seismic": false,
-      "last_edit_timestamp": 1796150362.0
+      "last_edit_timestamp": 1796150556.0
+    },
+    "Ali_bk_8_9319": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1329,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 موشک‌ها بار دیگر به سمت تنگه هرمز در حرکت هستند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9319\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1329,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 موشک‌ها بار دیگر به سمت تنگه هرمز در حرکت هستند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9319\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9319,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "موشک‌ها بار دیگر به سمت تنگه هرمز در حرکت هستند.\n\nMissiles heading toward the Strait of Hormuz again.",
+          "output_text": "موشک‌ها بار دیگر به سمت تنگه هرمز در حرکت هستند.",
+          "last_edit_timestamp": 1796150601.0559075
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9319",
+      "sent_timestamp": 1796150602.5641193,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9319,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "موشک‌ها بار دیگر به سمت تنگه هرمز در حرکت هستند.\n\nMissiles heading toward the Strait of Hormuz again.",
+      "output_text": "موشک‌ها بار دیگر به سمت تنگه هرمز در حرکت هستند.",
+      "is_seismic": false
+    },
+    "withyashar_29276": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1330,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 ارسالی : سیریک صداهای عجیب غریب میاد انگار چندتا موشک پشت سر هم پرتاب کرده باشن\n\n📝 <a href=\"https://t.me/withyashar/29276\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1330,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 ارسالی : سیریک صداهای عجیب غریب میاد انگار چندتا موشک پشت سر هم پرتاب کرده باشن\n\n📝 <a href=\"https://t.me/withyashar/29276\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 29276,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "ارسالی : سیریک صداهای عجیب غریب میاد\nانگار چندتا موشک پشت سر هم پرتاب کرده باشن\n@WarRoom",
+          "output_text": "ارسالی : سیریک صداهای عجیب غریب میاد\nانگار چندتا موشک پشت سر هم پرتاب کرده باشن\n@WarRoom",
+          "last_edit_timestamp": 1796150880.0
+        }
+      ],
+      "active_text_source": "withyashar_29276",
+      "sent_timestamp": 1796150876.2660182,
+      "source_node": "withyashar",
+      "msg_id": 29276,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "ارسالی : سیریک صداهای عجیب غریب میاد\nانگار چندتا موشک پشت سر هم پرتاب کرده باشن\n@WarRoom",
+      "output_text": "ارسالی : سیریک صداهای عجیب غریب میاد\nانگار چندتا موشک پشت سر هم پرتاب کرده باشن\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796150880.0
+    },
+    "Ali_bk_8_9320": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1331,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 یک کشتی در تنگه هرمز هدف قرار گرفت و هم‌اکنون آتش گرفته است.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9320\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1331,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 یک کشتی در تنگه هرمز هدف قرار گرفت و هم‌اکنون آتش گرفته است.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9320\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9320,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "یک کشتی در تنگه هرمز هدف قرار گرفت و هم‌اکنون آتش گرفته است.\n\nA ship has been targeted and caught fire in the Strait of Hormuz.",
+          "output_text": "یک کشتی در تنگه هرمز هدف قرار گرفت و هم‌اکنون آتش گرفته است.",
+          "last_edit_timestamp": 1796151660.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9320",
+      "sent_timestamp": 1796151584.5350983,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9320,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "یک کشتی در تنگه هرمز هدف قرار گرفت و هم‌اکنون آتش گرفته است.\n\nA ship has been targeted and caught fire in the Strait of Hormuz.",
+      "output_text": "یک کشتی در تنگه هرمز هدف قرار گرفت و هم‌اکنون آتش گرفته است.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796151660.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-01T18:40:21.167810+00:00"
+  "updated_at": "2026-12-01T19:06:44.975149+00:00"
 }
