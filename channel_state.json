@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29240,
-      "last_read_time": "2026-12-01 10:12:36 UTC"
+      "last_read_id": 29242,
+      "last_read_time": "2026-12-01 10:57:33 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9279,
-      "last_read_time": "2026-12-01 10:23:10 UTC"
+      "last_read_id": 9280,
+      "last_read_time": "2026-12-01 10:46:14 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79321,
@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "withyashar_29238": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1321,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 ایلام زلزله اومد ؟\n\n📝 <a href=\"https://t.me/withyashar/29238\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1321,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 ایلام زلزله اومد ؟\n\n📝 <a href=\"https://t.me/withyashar/29238\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29238,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "ایلام زلزله اومد ؟",
-          "output_text": "ایلام زلزله اومد ؟",
-          "last_edit_timestamp": 1796119413.9621117
-        }
-      ],
-      "active_text_source": "withyashar_29238",
-      "sent_timestamp": 1796119414.480048,
-      "source_node": "withyashar",
-      "msg_id": 29238,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "ایلام زلزله اومد ؟",
-      "output_text": "ایلام زلزله اومد ؟",
-      "is_seismic": true,
-      "last_edit_timestamp": 1796119394.0
-    },
     "withyashar_29240": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1322,
@@ -87,7 +52,7 @@
           "grouped_id": null,
           "raw_text": "زلزله ایلام و قسمتی از کرمانشاه ، ۵.۱ ریشتر اعلام شده ، هم زمان شدن طوفان رعد و برق و زلزله فضا رو بسیار ترسناک کرد ، خدا رو شکر اتفاق خاص کزارش نشده و دو روز پیش هم  بیست‌وهشتمین مانور سراسری زلزله و ایمنی مدارس ایلام برگزار شده بود\n@WarRoom",
           "output_text": "زلزله ایلام و قسمتی از کرمانشاه ، ۵.۱ ریشتر اعلام شده ، هم زمان شدن طوفان رعد و برق و زلزله فضا رو بسیار ترسناک کرد ، خدا رو شکر اتفاق خاص کزارش نشده و دو روز پیش هم  بیست‌وهشتمین مانور سراسری زلزله و ایمنی مدارس ایلام برگزار شده بود\n@WarRoom",
-          "last_edit_timestamp": 1796119975.0
+          "last_edit_timestamp": 1796122386.0
         }
       ],
       "active_text_source": "withyashar_29240",
@@ -99,9 +64,9 @@
       "raw_text": "زلزله ایلام و قسمتی از کرمانشاه ، ۵.۱ ریشتر اعلام شده ، هم زمان شدن طوفان رعد و برق و زلزله فضا رو بسیار ترسناک کرد ، خدا رو شکر اتفاق خاص کزارش نشده و دو روز پیش هم  بیست‌وهشتمین مانور سراسری زلزله و ایمنی مدارس ایلام برگزار شده بود\n@WarRoom",
       "output_text": "زلزله ایلام و قسمتی از کرمانشاه ، ۵.۱ ریشتر اعلام شده ، هم زمان شدن طوفان رعد و برق و زلزله فضا رو بسیار ترسناک کرد ، خدا رو شکر اتفاق خاص کزارش نشده و دو روز پیش هم  بیست‌وهشتمین مانور سراسری زلزله و ایمنی مدارس ایلام برگزار شده بود\n@WarRoom",
       "is_seismic": true,
-      "last_edit_timestamp": 1796119975.0
+      "last_edit_timestamp": 1796122386.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-01T10:38:22.857465+00:00"
+  "updated_at": "2026-12-01T11:04:45.368141+00:00"
 }
