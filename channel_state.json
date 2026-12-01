@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29231,
-      "last_read_time": "2026-12-01 06:36:52 UTC"
+      "last_read_id": 29233,
+      "last_read_time": "2026-12-01 07:43:27 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 9275,
@@ -31,40 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "withyashar_29231": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1320,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 ‏فرماندار دزفول اعلام کرد که بر اثر انفجار خط لوله گاز در یکی از بخش‌های کارخانه فولاد روهینا در جنوب دزفول، دو نفر از کارکنان جان باختند و یک نفر دیگر به‌شدت مجروح شد.\n\n📝 <a href=\"https://t.me/withyashar/29231\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1320,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 ‏فرماندار دزفول اعلام کرد که بر اثر انفجار خط لوله گاز در یکی از بخش‌های کارخانه فولاد روهینا در جنوب دزفول، دو نفر از کارکنان جان باختند و یک نفر دیگر به‌شدت مجروح شد.\n\n📝 <a href=\"https://t.me/withyashar/29231\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29231,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "‏فرماندار دزفول اعلام کرد که بر اثر انفجار خط لوله گاز در یکی از بخش‌های کارخانه فولاد روهینا در جنوب دزفول، دو نفر از کارکنان جان باختند و یک نفر دیگر به‌شدت مجروح شد.\n@WarRoom",
-          "output_text": "‏فرماندار دزفول اعلام کرد که بر اثر انفجار خط لوله گاز در یکی از بخش‌های کارخانه فولاد روهینا در جنوب دزفول، دو نفر از کارکنان جان باختند و یک نفر دیگر به‌شدت مجروح شد.\n@WarRoom",
-          "last_edit_timestamp": 1796107252.8193066
-        }
-      ],
-      "active_text_source": "withyashar_29231",
-      "sent_timestamp": 1796107253.291403,
-      "source_node": "withyashar",
-      "msg_id": 29231,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "‏فرماندار دزفول اعلام کرد که بر اثر انفجار خط لوله گاز در یکی از بخش‌های کارخانه فولاد روهینا در جنوب دزفول، دو نفر از کارکنان جان باختند و یک نفر دیگر به‌شدت مجروح شد.\n@WarRoom",
-      "output_text": "‏فرماندار دزفول اعلام کرد که بر اثر انفجار خط لوله گاز در یکی از بخش‌های کارخانه فولاد روهینا در جنوب دزفول، دو نفر از کارکنان جان باختند و یک نفر دیگر به‌شدت مجروح شد.\n@WarRoom",
-      "is_seismic": false
-    },
     "Ali_bk_8_9274": {
       "target_channel": "@DidehbanEghtesad",
       "bot_msg_id": 143,
@@ -102,5 +68,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-01T07:33:18.031740+00:00"
+  "updated_at": "2026-12-01T07:59:41.692438+00:00"
 }
