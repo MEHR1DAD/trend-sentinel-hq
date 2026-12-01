@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29310,
-      "last_read_time": "2026-12-01 22:48:33 UTC"
+      "last_read_id": 29312,
+      "last_read_time": "2026-12-01 23:11:16 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 9339,
@@ -31,41 +31,42 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9339": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1337,
+    "withyashar_29312": {
+      "target_channel": "@DidehbanEghtesad",
+      "bot_msg_id": 145,
       "status_icon": "🔕",
-      "last_formatted_text": "🔕 هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9339\">@Ali_bk_8</a>",
+      "last_formatted_text": "🔕 بلومبرگ: وارن بافت، سرمایه‌گذار افسانه‌ای آمریکایی و ملقب به «پیشگوی اوماها»، در ۹۶ سالگی درگذشت. او رئیس هیئت‌مدیره و مدیرعامل پیشین شرکت برکشایر هاتاوی بود و بر اساس شاخص میلیاردرهای بلومبرگ، ثروتش تا ماه دسامبر به ۱۶۰ میلیارد دلار می‌رسید.\n\n📝 <a href=\"https://t.me/withyashar/29312\">@withyashar</a>",
       "dispatches": [
         {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1337,
+          "target_channel": "@DidehbanEghtesad",
+          "bot_msg_id": 145,
           "status_icon": "🔕",
-          "last_formatted_text": "🔕 هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9339\">@Ali_bk_8</a>"
+          "last_formatted_text": "🔕 بلومبرگ: وارن بافت، سرمایه‌گذار افسانه‌ای آمریکایی و ملقب به «پیشگوی اوماها»، در ۹۶ سالگی درگذشت. او رئیس هیئت‌مدیره و مدیرعامل پیشین شرکت برکشایر هاتاوی بود و بر اساس شاخص میلیاردرهای بلومبرگ، ثروتش تا ماه دسامبر به ۱۶۰ میلیارد دلار می‌رسید.\n\n📝 <a href=\"https://t.me/withyashar/29312\">@withyashar</a>"
         }
       ],
       "sources": [
         {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9339,
+          "source_node": "withyashar",
+          "msg_id": 29312,
           "media_icons": "📝",
           "grouped_id": null,
-          "raw_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\nMissiles launched toward noncompliant vessels in the Strait of Hormuz now.",
-          "output_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.",
-          "last_edit_timestamp": 1796162992.7182348
+          "raw_text": "بلومبرگ: وارن بافت، سرمایه‌گذار افسانه‌ای آمریکایی و ملقب به «پیشگوی اوماها»، در ۹۶ سالگی درگذشت. او رئیس هیئت‌مدیره و مدیرعامل پیشین شرکت برکشایر هاتاوی بود و بر اساس شاخص میلیاردرهای بلومبرگ، ثروتش تا ماه دسامبر به ۱۶۰ میلیارد دلار می‌رسید.\n@WarRoom",
+          "output_text": "بلومبرگ: وارن بافت، سرمایه‌گذار افسانه‌ای آمریکایی و ملقب به «پیشگوی اوماها»، در ۹۶ سالگی درگذشت. او رئیس هیئت‌مدیره و مدیرعامل پیشین شرکت برکشایر هاتاوی بود و بر اساس شاخص میلیاردرهای بلومبرگ، ثروتش تا ماه دسامبر به ۱۶۰ میلیارد دلار می‌رسید.\n@WarRoom",
+          "last_edit_timestamp": 1796166729.6695006
         }
       ],
-      "active_text_source": "Ali_bk_8_9339",
-      "sent_timestamp": 1796162993.1525214,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9339,
+      "active_text_source": "withyashar_29312",
+      "sent_timestamp": 1796166730.0930877,
+      "source_node": "withyashar",
+      "msg_id": 29312,
       "media_icons": "📝",
       "grouped_id": null,
-      "raw_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\nMissiles launched toward noncompliant vessels in the Strait of Hormuz now.",
-      "output_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.",
-      "is_seismic": false
+      "raw_text": "بلومبرگ: وارن بافت، سرمایه‌گذار افسانه‌ای آمریکایی و ملقب به «پیشگوی اوماها»، در ۹۶ سالگی درگذشت. او رئیس هیئت‌مدیره و مدیرعامل پیشین شرکت برکشایر هاتاوی بود و بر اساس شاخص میلیاردرهای بلومبرگ، ثروتش تا ماه دسامبر به ۱۶۰ میلیارد دلار می‌رسید.\n@WarRoom",
+      "output_text": "بلومبرگ: وارن بافت، سرمایه‌گذار افسانه‌ای آمریکایی و ملقب به «پیشگوی اوماها»، در ۹۶ سالگی درگذشت. او رئیس هیئت‌مدیره و مدیرعامل پیشین شرکت برکشایر هاتاوی بود و بر اساس شاخص میلیاردرهای بلومبرگ، ثروتش تا ماه دسامبر به ۱۶۰ میلیارد دلار می‌رسید.\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796166686.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-01T23:04:43.651855+00:00"
+  "updated_at": "2026-12-01T23:31:09.981487+00:00"
 }
