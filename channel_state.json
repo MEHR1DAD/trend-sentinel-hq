@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29358,
-      "last_read_time": "2026-12-02 15:19:22 UTC"
+      "last_read_id": 29359,
+      "last_read_time": "2026-12-02 15:51:45 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9354,
-      "last_read_time": "2026-12-02 15:23:31 UTC"
+      "last_read_id": 9356,
+      "last_read_time": "2026-12-02 15:51:10 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79339,
@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "withyashar_29355": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1345,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 فعالیت پدافند در جاسک 🚨\n\n🎥 <a href=\"https://t.me/withyashar/29355\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1345,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 فعالیت پدافند در جاسک 🚨\n\n🎥 <a href=\"https://t.me/withyashar/29355\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29355,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "فعالیت پدافند در جاسک\n@WarRoom 🚨",
-          "output_text": "فعالیت پدافند در جاسک\n@WarRoom 🚨",
-          "last_edit_timestamp": 1796222990.2731528
-        }
-      ],
-      "active_text_source": "withyashar_29355",
-      "sent_timestamp": 1796222990.7657325,
-      "source_node": "withyashar",
-      "msg_id": 29355,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "فعالیت پدافند در جاسک\n@WarRoom 🚨",
-      "output_text": "فعالیت پدافند در جاسک\n@WarRoom 🚨",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796222990.0
-    },
     "withyashar_29357": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1346,
@@ -135,8 +100,43 @@
       "output_text": "۳ موشک ایرانی به سمت اهداف دشمن در نزدیکی تنگه هرمز شلیک شد.",
       "is_seismic": false,
       "last_edit_timestamp": 1796224808.0
+    },
+    "Ali_bk_8_9355": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1348,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 شلیک موشک‌های بیشتری به سمت کشتی‌های متخلف در تنگه هرمز.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9355\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1348,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 شلیک موشک‌های بیشتری به سمت کشتی‌های متخلف در تنگه هرمز.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9355\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9355,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "شلیک موشک‌های بیشتری به سمت کشتی‌های متخلف در تنگه هرمز.\n\nMore missiles fired at noncompliant ships in the Strait of Hormuz.",
+          "output_text": "شلیک موشک‌های بیشتری به سمت کشتی‌های متخلف در تنگه هرمز.",
+          "last_edit_timestamp": 1796226426.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9355",
+      "sent_timestamp": 1796226378.5923345,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9355,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "شلیک موشک‌های بیشتری به سمت کشتی‌های متخلف در تنگه هرمز.\n\nMore missiles fired at noncompliant ships in the Strait of Hormuz.",
+      "output_text": "شلیک موشک‌های بیشتری به سمت کشتی‌های متخلف در تنگه هرمز.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796226426.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-02T15:26:32.499760+00:00"
+  "updated_at": "2026-12-02T15:52:58.519007+00:00"
 }
