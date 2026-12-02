@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-02 08:14:47 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9344,
-      "last_read_time": "2026-12-02 08:07:51 UTC"
+      "last_read_id": 9346,
+      "last_read_time": "2026-12-02 09:03:21 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79330,
@@ -30,78 +30,7 @@
     "@DidehbanEghtesad": 1795956915.1125169,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_9343": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1340,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 ارتش ایران از انفجار مین‌های دریایی در دو نفتکشی خبر داد که تلاش داشتند به‌صورت غیرقانونی از تنگه هرمز عبور کنند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9343\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1340,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 ارتش ایران از انفجار مین‌های دریایی در دو نفتکشی خبر داد که تلاش داشتند به‌صورت غیرقانونی از تنگه هرمز عبور کنند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9343\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9343,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "ارتش ایران از انفجار مین‌های دریایی در دو نفتکشی خبر داد که تلاش داشتند به‌صورت غیرقانونی از تنگه هرمز عبور کنند.\n\nThe Iranian army announces that naval mines exploded aboard two oil tankers attempting to cross the Strait of Hormuz illegally.",
-          "output_text": "ارتش ایران از انفجار مین‌های دریایی در دو نفتکشی خبر داد که تلاش داشتند به‌صورت غیرقانونی از تنگه هرمز عبور کنند.",
-          "last_edit_timestamp": 1796198155.7201693
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9343",
-      "sent_timestamp": 1796198156.2740138,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9343,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "ارتش ایران از انفجار مین‌های دریایی در دو نفتکشی خبر داد که تلاش داشتند به‌صورت غیرقانونی از تنگه هرمز عبور کنند.\n\nThe Iranian army announces that naval mines exploded aboard two oil tankers attempting to cross the Strait of Hormuz illegally.",
-      "output_text": "ارتش ایران از انفجار مین‌های دریایی در دو نفتکشی خبر داد که تلاش داشتند به‌صورت غیرقانونی از تنگه هرمز عبور کنند.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796198107.0
-    },
-    "Ali_bk_8_9344": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1341,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 جنگنده‌های سعودی دقایقی پیش چندین حمله هوایی به مناطق شمال صنعا، پایتخت یمن، انجام دادند.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9344\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1341,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 جنگنده‌های سعودی دقایقی پیش چندین حمله هوایی به مناطق شمال صنعا، پایتخت یمن، انجام دادند.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9344\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9344,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "جنگنده‌های سعودی دقایقی پیش چندین حمله هوایی به مناطق شمال صنعا، پایتخت یمن، انجام دادند.\n\nSaudi warplanes carried out several airstrikes on areas north of the Yemeni capital, Sanaa, a short while ago.",
-          "output_text": "جنگنده‌های سعودی دقایقی پیش چندین حمله هوایی به مناطق شمال صنعا، پایتخت یمن، انجام دادند.",
-          "last_edit_timestamp": 1796198931.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9344",
-      "sent_timestamp": 1796198875.6132357,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9344,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "جنگنده‌های سعودی دقایقی پیش چندین حمله هوایی به مناطق شمال صنعا، پایتخت یمن، انجام دادند.\n\nSaudi warplanes carried out several airstrikes on areas north of the Yemeni capital, Sanaa, a short while ago.",
-      "output_text": "جنگنده‌های سعودی دقایقی پیش چندین حمله هوایی به مناطق شمال صنعا، پایتخت یمن، انجام دادند.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796198931.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-02T08:47:24.636417+00:00"
+  "updated_at": "2026-12-02T09:13:49.425104+00:00"
 }
