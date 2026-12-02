@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29318,
-      "last_read_time": "2026-12-02 06:10:15 UTC"
+      "last_read_id": 29319,
+      "last_read_time": "2026-12-02 06:43:47 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9339,
-      "last_read_time": "2026-12-01 22:09:38 UTC"
+      "last_read_id": 9341,
+      "last_read_time": "2026-12-02 06:52:03 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79330,
@@ -30,7 +30,78 @@
     "@DidehbanEghtesad": 1795956915.1125169,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_9340": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1338,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 آتش‌سوزی در یک کشتی هدف‌قرارگرفته در تنگه هرمز رخ داد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9340\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1338,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 آتش‌سوزی در یک کشتی هدف‌قرارگرفته در تنگه هرمز رخ داد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9340\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9340,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "آتش‌سوزی در یک کشتی هدف‌قرارگرفته در تنگه هرمز رخ داد.\n\nFire breaks out aboard a targeted vessel in the Strait of Hormuz",
+          "output_text": "آتش‌سوزی در یک کشتی هدف‌قرارگرفته در تنگه هرمز رخ داد.",
+          "last_edit_timestamp": 1796193475.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9340",
+      "sent_timestamp": 1796193390.3120298,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9340,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "آتش‌سوزی در یک کشتی هدف‌قرارگرفته در تنگه هرمز رخ داد.\n\nFire breaks out aboard a targeted vessel in the Strait of Hormuz",
+      "output_text": "آتش‌سوزی در یک کشتی هدف‌قرارگرفته در تنگه هرمز رخ داد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796193475.0
+    },
+    "Ali_bk_8_9341": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1339,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 نیروی دریایی سپاه پاسداران:\n\nشب گذشته دو نفتکش متخلف در آب‌های تنگه هرمز بر اثر برخورد با مین‌های دریایی دچار دو انفجار مهیب شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9341\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1339,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 نیروی دریایی سپاه پاسداران:\n\nشب گذشته دو نفتکش متخلف در آب‌های تنگه هرمز بر اثر برخورد با مین‌های دریایی دچار دو انفجار مهیب شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9341\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9341,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "نیروی دریایی سپاه پاسداران:\n\nشب گذشته دو نفتکش متخلف در آب‌های تنگه هرمز بر اثر برخورد با مین‌های دریایی دچار دو انفجار مهیب شدند.\n\nIRGC Navy:\n\nTwo noncompliant oil tankers were hit by massive explosions in the waters of the Strait of Hormuz last night after striking naval mines.",
+          "output_text": "نیروی دریایی سپاه پاسداران:\n\nشب گذشته دو نفتکش متخلف در آب‌های تنگه هرمز بر اثر برخورد با مین‌های دریایی دچار دو انفجار مهیب شدند.",
+          "last_edit_timestamp": 1796194507.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9341",
+      "sent_timestamp": 1796194329.576627,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9341,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "نیروی دریایی سپاه پاسداران:\n\nشب گذشته دو نفتکش متخلف در آب‌های تنگه هرمز بر اثر برخورد با مین‌های دریایی دچار دو انفجار مهیب شدند.\n\nIRGC Navy:\n\nTwo noncompliant oil tankers were hit by massive explosions in the waters of the Strait of Hormuz last night after striking naval mines.",
+      "output_text": "نیروی دریایی سپاه پاسداران:\n\nشب گذشته دو نفتکش متخلف در آب‌های تنگه هرمز بر اثر برخورد با مین‌های دریایی دچار دو انفجار مهیب شدند.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796194507.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-02T06:34:58.643671+00:00"
+  "updated_at": "2026-12-02T07:01:27.562508+00:00"
 }
