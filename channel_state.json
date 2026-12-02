@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29383,
-      "last_read_time": "2026-12-02 19:47:41 UTC"
+      "last_read_id": 29385,
+      "last_read_time": "2026-12-02 20:16:54 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9382,
-      "last_read_time": "2026-12-02 19:33:22 UTC"
+      "last_read_id": 9386,
+      "last_read_time": "2026-12-02 20:07:06 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79339,
@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_9377": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1354,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 تصاویر بیشتری که در حال انتشار است، برخاستن ستون‌های دود در شهر جاسک ایران را نشان می‌دهد؛ تاکنون جزئیاتی درباره علت انفجار منتشر نشده است.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9377\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1354,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 تصاویر بیشتری که در حال انتشار است، برخاستن ستون‌های دود در شهر جاسک ایران را نشان می‌دهد؛ تاکنون جزئیاتی درباره علت انفجار منتشر نشده است.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9377\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9377,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "تصاویر بیشتری که در حال انتشار است، برخاستن ستون‌های دود در شهر جاسک ایران را نشان می‌دهد؛ تاکنون جزئیاتی درباره علت انفجار منتشر نشده است.\n\nMore circulating images document columns of smoke rising in the Iranian city of Jask, with no details yet on the cause of the explosion.",
-          "output_text": "تصاویر بیشتری که در حال انتشار است، برخاستن ستون‌های دود در شهر جاسک ایران را نشان می‌دهد؛ تاکنون جزئیاتی درباره علت انفجار منتشر نشده است.",
-          "last_edit_timestamp": 1796238923.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9377",
-      "sent_timestamp": 1796238883.9911363,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9377,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "تصاویر بیشتری که در حال انتشار است، برخاستن ستون‌های دود در شهر جاسک ایران را نشان می‌دهد؛ تاکنون جزئیاتی درباره علت انفجار منتشر نشده است.\n\nMore circulating images document columns of smoke rising in the Iranian city of Jask, with no details yet on the cause of the explosion.",
-      "output_text": "تصاویر بیشتری که در حال انتشار است، برخاستن ستون‌های دود در شهر جاسک ایران را نشان می‌دهد؛ تاکنون جزئیاتی درباره علت انفجار منتشر نشده است.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796238923.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-02T19:50:59.726031+00:00"
+  "updated_at": "2026-12-02T20:17:24.324744+00:00"
 }
