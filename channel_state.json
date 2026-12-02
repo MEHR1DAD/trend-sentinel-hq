@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29334,
-      "last_read_time": "2026-12-02 10:48:38 UTC"
+      "last_read_id": 29337,
+      "last_read_time": "2026-12-02 11:21:29 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9347,
-      "last_read_time": "2026-12-02 10:59:34 UTC"
+      "last_read_id": 9349,
+      "last_read_time": "2026-12-02 11:14:50 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79330,
@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1795956915.1125169,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {
-    "withyashar_29330": {
-      "target_channel": "@DidebanEterazat",
-      "bot_msg_id": 86,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 حکم اعدام مهنام نواب صفوی، خواننده ۲۲ ساله رپ فارسی و از بازداشت‌شدگان انقلاب ملی دی‌ماه ۱۴۰۴، در دیوان عالی کشور تایید شده است. او در زندان دستگرد اصفهان محبوس است.\n\n📝 <a href=\"https://t.me/withyashar/29330\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanEterazat",
-          "bot_msg_id": 86,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 حکم اعدام مهنام نواب صفوی، خواننده ۲۲ ساله رپ فارسی و از بازداشت‌شدگان انقلاب ملی دی‌ماه ۱۴۰۴، در دیوان عالی کشور تایید شده است. او در زندان دستگرد اصفهان محبوس است.\n\n📝 <a href=\"https://t.me/withyashar/29330\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29330,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "حکم اعدام مهنام نواب صفوی، خواننده ۲۲ ساله رپ فارسی و از بازداشت‌شدگان انقلاب ملی دی‌ماه ۱۴۰۴، در دیوان عالی کشور تایید شده است. او در زندان دستگرد اصفهان محبوس است.\n@WarRoom",
-          "output_text": "حکم اعدام مهنام نواب صفوی، خواننده ۲۲ ساله رپ فارسی و از بازداشت‌شدگان انقلاب ملی دی‌ماه ۱۴۰۴، در دیوان عالی کشور تایید شده است. او در زندان دستگرد اصفهان محبوس است.\n@WarRoom",
-          "last_edit_timestamp": 1796206636.9662366
-        }
-      ],
-      "active_text_source": "withyashar_29330",
-      "sent_timestamp": 1796206637.5118482,
-      "source_node": "withyashar",
-      "msg_id": 29330,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "حکم اعدام مهنام نواب صفوی، خواننده ۲۲ ساله رپ فارسی و از بازداشت‌شدگان انقلاب ملی دی‌ماه ۱۴۰۴، در دیوان عالی کشور تایید شده است. او در زندان دستگرد اصفهان محبوس است.\n@WarRoom",
-      "output_text": "حکم اعدام مهنام نواب صفوی، خواننده ۲۲ ساله رپ فارسی و از بازداشت‌شدگان انقلاب ملی دی‌ماه ۱۴۰۴، در دیوان عالی کشور تایید شده است. او در زندان دستگرد اصفهان محبوس است.\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796206623.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-02T11:01:39.509832+00:00"
+  "updated_at": "2026-12-02T11:28:11.262834+00:00"
 }
