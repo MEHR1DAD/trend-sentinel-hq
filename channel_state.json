@@ -1,16 +1,16 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29442,
-      "last_read_time": "2026-12-03 12:41:23 UTC"
+      "last_read_id": 29445,
+      "last_read_time": "2026-12-03 13:15:10 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9409,
-      "last_read_time": "2026-12-03 13:02:28 UTC"
+      "last_read_id": 9410,
+      "last_read_time": "2026-12-03 13:17:18 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79343,
-      "last_read_time": "2026-12-03 12:40:44 UTC"
+      "last_read_id": 79344,
+      "last_read_time": "2026-12-03 13:26:47 UTC"
     },
     "iliaen": {
       "last_read_id": 4760,
@@ -134,8 +134,43 @@
       "output_text": "محمد یسر برنیه، وزیر دارایی سوریه، اعلام کرد دولت جدید بدهی‌های دوران بشار اسد به ایران و روسیه را نامشروع می‌داند و پرداخت نخواهد کرد. او در پارلمان تأکید کرد حتی یک دلار به تهران و مسکو نمی‌پردازد. طبق گزارش بانک جهانی، بیش از ۱۷ میلیارد دلار از بدهی خارجی ۲۲.۳ میلیارد دلاری سوریه مربوط به ایران و روسیه است؛ در حالی که مقام‌های پیشین جمهوری اسلامی از هزینه‌کرد دست‌کم ۳۰ میلیارد دلار در سوریه خبر داده بودند. \n@WarRoom",
       "is_seismic": false,
       "last_edit_timestamp": 1796301696.0
+    },
+    "Ali_bk_8_9410": {
+      "target_channel": "@DidehbanEghtesad",
+      "bot_msg_id": 150,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 یک نفتکش در تنگه هرمز در حال سوختن است.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9410\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidehbanEghtesad",
+          "bot_msg_id": 150,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 یک نفتکش در تنگه هرمز در حال سوختن است.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9410\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9410,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "یک نفتکش در تنگه هرمز در حال سوختن است.\n\nAn oil tanker is on fire in the Strait of Hormuz.",
+          "output_text": "یک نفتکش در تنگه هرمز در حال سوختن است.",
+          "last_edit_timestamp": 1796303852.5502136
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9410",
+      "sent_timestamp": 1796303852.9753428,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9410,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "یک نفتکش در تنگه هرمز در حال سوختن است.\n\nAn oil tanker is on fire in the Strait of Hormuz.",
+      "output_text": "یک نفتکش در تنگه هرمز در حال سوختن است.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796303848.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-03T13:11:27.920070+00:00"
+  "updated_at": "2026-12-03T13:37:56.724032+00:00"
 }
