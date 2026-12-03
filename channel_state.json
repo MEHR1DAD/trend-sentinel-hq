@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29408,
-      "last_read_time": "2026-12-02 23:48:05 UTC"
+      "last_read_id": 29409,
+      "last_read_time": "2026-12-02 23:58:02 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 9393,
@@ -30,113 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_9390": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1355,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 صدای انفجارها هم‌اکنون پایتخت عربستان سعودی، ریاض را به لرزه درآورده است.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9390\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1355,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 صدای انفجارها هم‌اکنون پایتخت عربستان سعودی، ریاض را به لرزه درآورده است.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9390\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9390,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "صدای انفجارها هم‌اکنون پایتخت عربستان سعودی، ریاض را به لرزه درآورده است.\n\nThe sound of explosions is now rocking the Saudi capital, Riyadh.",
-          "output_text": "صدای انفجارها هم‌اکنون پایتخت عربستان سعودی، ریاض را به لرزه درآورده است.",
-          "last_edit_timestamp": 1796251947.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9390",
-      "sent_timestamp": 1796251895.0185797,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9390,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "صدای انفجارها هم‌اکنون پایتخت عربستان سعودی، ریاض را به لرزه درآورده است.\n\nThe sound of explosions is now rocking the Saudi capital, Riyadh.",
-      "output_text": "صدای انفجارها هم‌اکنون پایتخت عربستان سعودی، ریاض را به لرزه درآورده است.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796251947.0
-    },
-    "withyashar_29398": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1357,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 عمو یاشار هرکسی بهت پیام داد اصفهان زدند دروغ میگه رعد و برق بود😂اما شیشه ها لرزید\n\n📝 <a href=\"https://t.me/withyashar/29398\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1357,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 عمو یاشار هرکسی بهت پیام داد اصفهان زدند دروغ میگه رعد و برق بود😂اما شیشه ها لرزید\n\n📝 <a href=\"https://t.me/withyashar/29398\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29398,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "عمو یاشار هرکسی بهت پیام داد اصفهان زدند دروغ میگه رعد و برق بود😂اما شیشه ها لرزید",
-          "output_text": "عمو یاشار هرکسی بهت پیام داد اصفهان زدند دروغ میگه رعد و برق بود😂اما شیشه ها لرزید",
-          "last_edit_timestamp": 1796252228.6518264
-        }
-      ],
-      "active_text_source": "withyashar_29398",
-      "sent_timestamp": 1796252229.0392482,
-      "source_node": "withyashar",
-      "msg_id": 29398,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "عمو یاشار هرکسی بهت پیام داد اصفهان زدند دروغ میگه رعد و برق بود😂اما شیشه ها لرزید",
-      "output_text": "عمو یاشار هرکسی بهت پیام داد اصفهان زدند دروغ میگه رعد و برق بود😂اما شیشه ها لرزید",
-      "is_seismic": true,
-      "last_edit_timestamp": 1796252217.0
-    },
-    "withyashar_29402": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1358,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 بهارستان اصفهان خونه لرزید ، فک کنم رعد و برق بود ، ولی خیلی طولانی بود\n\n📝 <a href=\"https://t.me/withyashar/29402\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1358,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 بهارستان اصفهان خونه لرزید ، فک کنم رعد و برق بود ، ولی خیلی طولانی بود\n\n📝 <a href=\"https://t.me/withyashar/29402\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29402,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "بهارستان اصفهان خونه لرزید ، فک کنم رعد و برق بود ، ولی خیلی طولانی بود",
-          "output_text": "بهارستان اصفهان خونه لرزید ، فک کنم رعد و برق بود ، ولی خیلی طولانی بود",
-          "last_edit_timestamp": 1796252700.2471297
-        }
-      ],
-      "active_text_source": "withyashar_29402",
-      "sent_timestamp": 1796252700.6028183,
-      "source_node": "withyashar",
-      "msg_id": 29402,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "بهارستان اصفهان خونه لرزید ، فک کنم رعد و برق بود ، ولی خیلی طولانی بود",
-      "output_text": "بهارستان اصفهان خونه لرزید ، فک کنم رعد و برق بود ، ولی خیلی طولانی بود",
-      "is_seismic": true,
-      "last_edit_timestamp": 1796252698.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-02T23:50:30.256281+00:00"
+  "updated_at": "2026-12-03T00:17:02.106075+00:00"
 }
