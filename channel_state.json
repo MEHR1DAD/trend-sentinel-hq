@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-03 20:06:00 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9439,
-      "last_read_time": "2026-12-03 21:01:07 UTC"
+      "last_read_id": 9441,
+      "last_read_time": "2026-12-03 22:26:46 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79348,
@@ -99,8 +99,43 @@
       "output_text": "شنیده شدن صدای انفجارها در تنگه هرمز برای بار دیگر.",
       "is_seismic": false,
       "last_edit_timestamp": 1796334594.0
+    },
+    "Ali_bk_8_9441": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1372,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 تصاویری از شلیک چندین موشک به سمت کشتی‌های متخلف در تنگه هرمز.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9441\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1372,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 تصاویری از شلیک چندین موشک به سمت کشتی‌های متخلف در تنگه هرمز.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9441\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9441,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "تصاویری از شلیک چندین موشک به سمت کشتی‌های متخلف در تنگه هرمز.\n\nFootage shows several missiles being fired towards non-compliant ships in the Strait of Hormuz.",
+          "output_text": "تصاویری از شلیک چندین موشک به سمت کشتی‌های متخلف در تنگه هرمز.",
+          "last_edit_timestamp": 1796336814.8694756
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9441",
+      "sent_timestamp": 1796336815.242486,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9441,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "تصاویری از شلیک چندین موشک به سمت کشتی‌های متخلف در تنگه هرمز.\n\nFootage shows several missiles being fired towards non-compliant ships in the Strait of Hormuz.",
+      "output_text": "تصاویری از شلیک چندین موشک به سمت کشتی‌های متخلف در تنگه هرمز.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796336813.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-03T22:04:48.956162+00:00"
+  "updated_at": "2026-12-03T22:31:11.633930+00:00"
 }
