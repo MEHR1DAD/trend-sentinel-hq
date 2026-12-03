@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29424,
-      "last_read_time": "2026-12-03 08:45:26 UTC"
+      "last_read_id": 29425,
+      "last_read_time": "2026-12-03 09:00:34 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9397,
-      "last_read_time": "2026-12-03 07:35:13 UTC"
+      "last_read_id": 9398,
+      "last_read_time": "2026-12-03 08:58:55 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79339,
@@ -64,8 +64,43 @@
       "raw_text": "تتر $ : ۳۰۷.۰۰۰ تومان (سقف تاریخی)\n@WarRoom 🚨🚨🚨",
       "output_text": "تتر $ : ۳۰۷.۰۰۰ تومان (سقف تاریخی)\n@WarRoom 🚨🚨🚨",
       "is_seismic": false
+    },
+    "Ali_bk_8_9398": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1362,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 آتش‌سوزی در یک کشتی در تنگه هرمز.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9398\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1362,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 آتش‌سوزی در یک کشتی در تنگه هرمز.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9398\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9398,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "آتش‌سوزی در یک کشتی در تنگه هرمز.\n\nA ship catches fire in the Strait of Hormuz.",
+          "output_text": "آتش‌سوزی در یک کشتی در تنگه هرمز.",
+          "last_edit_timestamp": 1796288869.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9398",
+      "sent_timestamp": 1796288350.952115,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9398,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "آتش‌سوزی در یک کشتی در تنگه هرمز.\n\nA ship catches fire in the Strait of Hormuz.",
+      "output_text": "آتش‌سوزی در یک کشتی در تنگه هرمز.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796288869.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-03T08:47:10.420133+00:00"
+  "updated_at": "2026-12-03T09:13:34.844629+00:00"
 }
