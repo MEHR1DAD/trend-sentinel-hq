@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-02 23:58:02 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9393,
-      "last_read_time": "2026-12-02 23:20:02 UTC"
+      "last_read_id": 9394,
+      "last_read_time": "2026-12-03 00:31:41 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79339,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_9394": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1359,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 عربستان سعودی اعلام کرد پایتخت این کشور، ریاض، هدف حمله موشکی یمن قرار گرفته و آسیب دیدن یکی از برج‌ها را تأیید کرد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9394\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1359,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 عربستان سعودی اعلام کرد پایتخت این کشور، ریاض، هدف حمله موشکی یمن قرار گرفته و آسیب دیدن یکی از برج‌ها را تأیید کرد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9394\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9394,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "عربستان سعودی اعلام کرد پایتخت این کشور، ریاض، هدف حمله موشکی یمن قرار گرفته و آسیب دیدن یکی از برج‌ها را تأیید کرد.\n\nSaudi Arabia announces that its capital, Riyadh, was hit by a Yemeni missile and acknowledges damage to one of the towers.",
+          "output_text": "عربستان سعودی اعلام کرد پایتخت این کشور، ریاض، هدف حمله موشکی یمن قرار گرفته و آسیب دیدن یکی از برج‌ها را تأیید کرد.",
+          "last_edit_timestamp": 1796257953.6696558
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9394",
+      "sent_timestamp": 1796257954.1587474,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9394,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "عربستان سعودی اعلام کرد پایتخت این کشور، ریاض، هدف حمله موشکی یمن قرار گرفته و آسیب دیدن یکی از برج‌ها را تأیید کرد.\n\nSaudi Arabia announces that its capital, Riyadh, was hit by a Yemeni missile and acknowledges damage to one of the towers.",
+      "output_text": "عربستان سعودی اعلام کرد پایتخت این کشور، ریاض، هدف حمله موشکی یمن قرار گرفته و آسیب دیدن یکی از برج‌ها را تأیید کرد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796257945.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-03T00:17:02.106075+00:00"
+  "updated_at": "2026-12-03T00:43:32.192377+00:00"
 }
