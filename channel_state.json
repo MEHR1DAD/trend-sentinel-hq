@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9438": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1370,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 شنیده شدن صدای انفجار در نزدیکی جزیره قشم ایران که ناشی از شلیک موشک به سمت تنگه هرمز است.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9438\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1370,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 شنیده شدن صدای انفجار در نزدیکی جزیره قشم ایران که ناشی از شلیک موشک به سمت تنگه هرمز است.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9438\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9438,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "شنیده شدن صدای انفجار در نزدیکی جزیره قشم ایران که ناشی از شلیک موشک به سمت تنگه هرمز است.\n\nExplosions heard near Iran's Qeshm Island, caused by missiles being fired towards the Strait of Hormuz.",
-          "output_text": "شنیده شدن صدای انفجار در نزدیکی جزیره قشم ایران که ناشی از شلیک موشک به سمت تنگه هرمز است.",
-          "last_edit_timestamp": 1796331523.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9438",
-      "sent_timestamp": 1796331237.7936459,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9438,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "شنیده شدن صدای انفجار در نزدیکی جزیره قشم ایران که ناشی از شلیک موشک به سمت تنگه هرمز است.\n\nExplosions heard near Iran's Qeshm Island, caused by missiles being fired towards the Strait of Hormuz.",
-      "output_text": "شنیده شدن صدای انفجار در نزدیکی جزیره قشم ایران که ناشی از شلیک موشک به سمت تنگه هرمز است.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796331523.0
-    },
     "VahidOnline_79348": {
       "target_channel": "@DidebanEterazat",
       "bot_msg_id": 91,
@@ -99,8 +64,43 @@
       "raw_text": "بر اساس گزارش سازمان حقوق بشری «هرانا» شعبه اول دادگاه انقلاب مشهد برای یکی از معترضان بازداشت‌شده در اعتراضات دی‌ماه۱۴۰۴ به نام «بهروز غلامی» حکم اعدام صادر کرده است.\nاین حکم در شعبه اول دادگاه انقلاب مشهد به ریاست قاضی «غلامرضا اکبری مقدم» و مستشاری «حسین یزدان‌خواه»، از بابت اتهامات «تخریب اموال عمومی» و مشارکت در قتل یک مامور امنیتی به نام «فرج‌الله شوشتری» صادر شده است.\n@VahidHeadline\n\n📡 @VahidOnline",
       "output_text": "بر اساس گزارش سازمان حقوق بشری «هرانا» شعبه اول دادگاه انقلاب مشهد برای یکی از معترضان بازداشت‌شده در اعتراضات دی‌ماه۱۴۰۴ به نام «بهروز غلامی» حکم اعدام صادر کرده است.\nاین حکم در شعبه اول دادگاه انقلاب مشهد به ریاست قاضی «غلامرضا اکبری مقدم» و مستشاری «حسین یزدان‌خواه»، از بابت اتهامات «تخریب اموال عمومی» و مشارکت در قتل یک مامور امنیتی به نام «فرج‌الله شوشتری» صادر شده است.\n@VahidHeadline\n\n📡 @VahidOnline",
       "is_seismic": false
+    },
+    "Ali_bk_8_9440": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1371,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 شنیده شدن صدای انفجارها در تنگه هرمز برای بار دیگر.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9440\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1371,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 شنیده شدن صدای انفجارها در تنگه هرمز برای بار دیگر.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9440\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9440,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "شنیده شدن صدای انفجارها در تنگه هرمز برای بار دیگر.\n\nExplosions heard in the Strait of Hormuz again.",
+          "output_text": "شنیده شدن صدای انفجارها در تنگه هرمز برای بار دیگر.",
+          "last_edit_timestamp": 1796334594.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9440",
+      "sent_timestamp": 1796334590.3344157,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9440,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "شنیده شدن صدای انفجارها در تنگه هرمز برای بار دیگر.\n\nExplosions heard in the Strait of Hormuz again.",
+      "output_text": "شنیده شدن صدای انفجارها در تنگه هرمز برای بار دیگر.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796334594.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-03T21:38:24.264853+00:00"
+  "updated_at": "2026-12-03T22:04:48.956162+00:00"
 }

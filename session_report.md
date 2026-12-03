@@ -3,11 +3,11 @@
 - **Uptime:** 26 minutes
 - **Messages Processed:** 1
 - **Alerts Dispatched:** 1
-- **Alerts Edited:** 0
+- **Alerts Edited:** 1
 - **Alerts Deleted:** 0
 - **Active VIP Nodes:** 6 channels
-- **Last Message Text:** بر اساس گزارش سازمان حقوق بشری «هرانا» شعبه اول دادگاه انقلاب مشهد برای یکی از معترضان بازداشت‌شده در اعتراضات دی‌ماه۱۴۰
-- **Last Message Time:** 2026-12-03 21:32:24 UTC
+- **Last Message Text:** شنیده شدن صدای انفجار در تنگه هرمز برای بار دیگر.  An explosion heard in the Strait of Hormuz again.
+- **Last Message Time:** 2026-12-03 21:49:37 UTC
 
 ### 📌 حافظه وضعیت کانال‌ها (Channel Last Read Memory):
 - `@withyashar`: #29463 (2026-12-03 20:06:00 UTC)
@@ -18,10 +18,10 @@
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 44m ago
-- `@DidehbanEghtesad`: Last loud alert 1833m ago
-- `@DidebanEterazat`: Last loud alert 36537m ago
+- `@DidebanJang`: Last loud alert 70m ago
+- `@DidehbanEghtesad`: Last loud alert 1860m ago
+- `@DidebanEterazat`: Last loud alert 36563m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
-- `Ali_bk_8_9438` -> @DidebanJang (#1370) (📝, 44m ago)
-- `VahidOnline_79348` -> @DidebanEterazat (#91) (📷, 5m ago)
+- `VahidOnline_79348` -> @DidebanEterazat (#91) (📷, 32m ago)
+- `Ali_bk_8_9440` -> @DidebanJang (#1371) (📝, 14m ago)
