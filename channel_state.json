@@ -26,11 +26,47 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1796279724.4136183,
+    "@DidebanJang": 1796314249.0796957,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_9416": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1365,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 بیانیه نیروهای مسلح یمن درباره اجرای چهار عملیات نظامی ویژه؛ عملیات نخست فرودگاه بین‌المللی ملک خالد و یک هدف حساس در پایتخت دشمن سعودی، ریاض، را هدف قرار داد. عملیات دوم ایستگاه پمپاژ شماره 10 در خط لوله شرق به غرب را هدف قرار داد. عملیات سوم نیروگاه برق شقیق را هدف قرار داد. عملیات چهارم نیز نیروی 800 در اردوگاه الموسم در جیزان و نیروی 5050 در اردوگاه العشه در عسیر را هدف قرار داد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9416\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1365,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 بیانیه نیروهای مسلح یمن درباره اجرای چهار عملیات نظامی ویژه؛ عملیات نخست فرودگاه بین‌المللی ملک خالد و یک هدف حساس در پایتخت دشمن سعودی، ریاض، را هدف قرار داد. عملیات دوم ایستگاه پمپاژ شماره 10 در خط لوله شرق به غرب را هدف قرار داد. عملیات سوم نیروگاه برق شقیق را هدف قرار داد. عملیات چهارم نیز نیروی 800 در اردوگاه الموسم در جیزان و نیروی 5050 در اردوگاه العشه در عسیر را هدف قرار داد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9416\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9416,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "بیانیه نیروهای مسلح یمن درباره اجرای چهار عملیات نظامی ویژه؛ عملیات نخست فرودگاه بین‌المللی ملک خالد و یک هدف حساس در پایتخت دشمن سعودی، ریاض، را هدف قرار داد. عملیات دوم ایستگاه پمپاژ شماره 10 در خط لوله شرق به غرب را هدف قرار داد. عملیات سوم نیروگاه برق شقیق را هدف قرار داد. عملیات چهارم نیز نیروی 800 در اردوگاه الموسم در جیزان و نیروی 5050 در اردوگاه العشه در عسیر را هدف قرار داد.\n\nStatement by the Yemeni Armed Forces on carrying out four major military operations. The first targeted King Khalid International Airport and a sensitive target in the Saudi enemy's capital, Riyadh. The second targeted Pumping Station No. 10 on the East-West Pipeline. The third targeted the Shuqaiq Power Plant. The fourth targeted Force 800 at the al-Mawsim camp in Jizan and Force 5050 at the al-Ashah camp in Asir.",
+          "output_text": "بیانیه نیروهای مسلح یمن درباره اجرای چهار عملیات نظامی ویژه؛ عملیات نخست فرودگاه بین‌المللی ملک خالد و یک هدف حساس در پایتخت دشمن سعودی، ریاض، را هدف قرار داد. عملیات دوم ایستگاه پمپاژ شماره 10 در خط لوله شرق به غرب را هدف قرار داد. عملیات سوم نیروگاه برق شقیق را هدف قرار داد. عملیات چهارم نیز نیروی 800 در اردوگاه الموسم در جیزان و نیروی 5050 در اردوگاه العشه در عسیر را هدف قرار داد.",
+          "last_edit_timestamp": 1796314249.0796928
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9416",
+      "sent_timestamp": 1796314251.895907,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9416,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "بیانیه نیروهای مسلح یمن درباره اجرای چهار عملیات نظامی ویژه؛ عملیات نخست فرودگاه بین‌المللی ملک خالد و یک هدف حساس در پایتخت دشمن سعودی، ریاض، را هدف قرار داد. عملیات دوم ایستگاه پمپاژ شماره 10 در خط لوله شرق به غرب را هدف قرار داد. عملیات سوم نیروگاه برق شقیق را هدف قرار داد. عملیات چهارم نیز نیروی 800 در اردوگاه الموسم در جیزان و نیروی 5050 در اردوگاه العشه در عسیر را هدف قرار داد.\n\nStatement by the Yemeni Armed Forces on carrying out four major military operations. The first targeted King Khalid International Airport and a sensitive target in the Saudi enemy's capital, Riyadh. The second targeted Pumping Station No. 10 on the East-West Pipeline. The third targeted the Shuqaiq Power Plant. The fourth targeted Force 800 at the al-Mawsim camp in Jizan and Force 5050 at the al-Ashah camp in Asir.",
+      "output_text": "بیانیه نیروهای مسلح یمن درباره اجرای چهار عملیات نظامی ویژه؛ عملیات نخست فرودگاه بین‌المللی ملک خالد و یک هدف حساس در پایتخت دشمن سعودی، ریاض، را هدف قرار داد. عملیات دوم ایستگاه پمپاژ شماره 10 در خط لوله شرق به غرب را هدف قرار داد. عملیات سوم نیروگاه برق شقیق را هدف قرار داد. عملیات چهارم نیز نیروی 800 در اردوگاه الموسم در جیزان و نیروی 5050 در اردوگاه العشه در عسیر را هدف قرار داد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796314246.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-03T15:50:18.639433+00:00"
+  "updated_at": "2026-12-03T16:16:48.039901+00:00"
 }
