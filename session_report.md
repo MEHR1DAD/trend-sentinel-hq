@@ -1,16 +1,16 @@
 # Sentinel Session Report (v7.3.0 Zero-Race Engine)
 
 - **Uptime:** 26 minutes
-- **Messages Processed:** 1
-- **Alerts Dispatched:** 0
+- **Messages Processed:** 4
+- **Alerts Dispatched:** 1
 - **Alerts Edited:** 0
 - **Alerts Deleted:** 0
 - **Active VIP Nodes:** 6 channels
-- **Last Message Text:** ‏مدیرکل مدیریت بحران استانداری گیلان: عملیات جست‌وجو برای یافتن خدمه مفقودشده کشتی تجاری مروارید دریا با حضور ۱۵ گروه ام
-- **Last Message Time:** 2026-12-03 07:55:13 UTC
+- **Last Message Text:** 👳🏼‍♂️🧔🏻‍♂️ @WarRoom
+- **Last Message Time:** 2026-12-03 08:45:26 UTC
 
 ### 📌 حافظه وضعیت کانال‌ها (Channel Last Read Memory):
-- `@withyashar`: #29420 (2026-12-03 07:55:13 UTC)
+- `@withyashar`: #29424 (2026-12-03 08:45:26 UTC)
 - `@Ali_bk_8`: #9397 (2026-12-03 07:35:13 UTC)
 - `@VahidOnline`: #79339 (2026-12-02 15:04:13 UTC)
 - `@iliaen`: #4760 (2026-11-24 14:12:55 UTC)
@@ -18,9 +18,9 @@
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 105m ago
-- `@DidehbanEghtesad`: Last loud alert 1036m ago
-- `@DidebanEterazat`: Last loud alert 35739m ago
+- `@DidebanJang`: Last loud alert 131m ago
+- `@DidehbanEghtesad`: Last loud alert 1062m ago
+- `@DidebanEterazat`: Last loud alert 35766m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
-- *(No active posts in 60m edit/delete window)*
+- `withyashar_29421` -> @DidehbanEghtesad (#147) (📝, 25m ago)

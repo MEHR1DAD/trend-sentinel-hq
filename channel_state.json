@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29420,
-      "last_read_time": "2026-12-03 07:55:13 UTC"
+      "last_read_id": 29424,
+      "last_read_time": "2026-12-03 08:45:26 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 9397,
@@ -30,7 +30,42 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "withyashar_29421": {
+      "target_channel": "@DidehbanEghtesad",
+      "bot_msg_id": 147,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 تتر $ : ۳۰۷.۰۰۰ تومان (سقف تاریخی) 🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/29421\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidehbanEghtesad",
+          "bot_msg_id": 147,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 تتر $ : ۳۰۷.۰۰۰ تومان (سقف تاریخی) 🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/29421\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 29421,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "تتر $ : ۳۰۷.۰۰۰ تومان (سقف تاریخی)\n@WarRoom 🚨🚨🚨",
+          "output_text": "تتر $ : ۳۰۷.۰۰۰ تومان (سقف تاریخی)\n@WarRoom 🚨🚨🚨",
+          "last_edit_timestamp": 1796286072.0075505
+        }
+      ],
+      "active_text_source": "withyashar_29421",
+      "sent_timestamp": 1796286072.6496868,
+      "source_node": "withyashar",
+      "msg_id": 29421,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "تتر $ : ۳۰۷.۰۰۰ تومان (سقف تاریخی)\n@WarRoom 🚨🚨🚨",
+      "output_text": "تتر $ : ۳۰۷.۰۰۰ تومان (سقف تاریخی)\n@WarRoom 🚨🚨🚨",
+      "is_seismic": false
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-03T08:20:43.878571+00:00"
+  "updated_at": "2026-12-03T08:47:10.420133+00:00"
 }
