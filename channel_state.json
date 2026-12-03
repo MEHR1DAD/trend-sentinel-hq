@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29411,
-      "last_read_time": "2026-12-03 06:27:30 UTC"
+      "last_read_id": 29416,
+      "last_read_time": "2026-12-03 06:54:04 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9395,
-      "last_read_time": "2026-12-03 04:14:31 UTC"
+      "last_read_id": 9396,
+      "last_read_time": "2026-12-03 06:43:57 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79339,
@@ -26,11 +26,81 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1796252700.2471323,
+    "@DidebanJang": 1796279724.4136183,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "withyashar_29412": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1360,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 گزارش صدای انفجار شدید رأس ۱۰ صبح بندرعباس\n\n📝 <a href=\"https://t.me/withyashar/29412\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1360,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 گزارش صدای انفجار شدید رأس ۱۰ صبح بندرعباس\n\n📝 <a href=\"https://t.me/withyashar/29412\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 29412,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "گزارش صدای انفجار شدید رأس ۱۰ صبح بندرعباس\n@WarRoom",
+          "output_text": "گزارش صدای انفجار شدید رأس ۱۰ صبح بندرعباس\n@WarRoom",
+          "last_edit_timestamp": 1796279724.4136162
+        }
+      ],
+      "active_text_source": "withyashar_29412",
+      "sent_timestamp": 1796279725.1789706,
+      "source_node": "withyashar",
+      "msg_id": 29412,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "گزارش صدای انفجار شدید رأس ۱۰ صبح بندرعباس\n@WarRoom",
+      "output_text": "گزارش صدای انفجار شدید رأس ۱۰ صبح بندرعباس\n@WarRoom",
+      "is_seismic": false
+    },
+    "withyashar_29415": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1361,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 کارشناس شبکهٔ ۱۴ اسرائیل هشدار می‌دهد که ایران به‌سرعت موشک‌ها، اورانیوم غنی‌شده و دیگر مواد خود را به تأسیسات زیرزمینی منتقل می‌کند که ممکن است از دسترس حملات هوایی خارج شوند. او می‌گوید اسرائیل باید پیش از آنکه این توانمندی‌ها از دسترس خارج شوند، دست به اقدام بزند.\n\n📝 <a href=\"https://t.me/withyashar/29415\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1361,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 کارشناس شبکهٔ ۱۴ اسرائیل هشدار می‌دهد که ایران به‌سرعت موشک‌ها، اورانیوم غنی‌شده و دیگر مواد خود را به تأسیسات زیرزمینی منتقل می‌کند که ممکن است از دسترس حملات هوایی خارج شوند. او می‌گوید اسرائیل باید پیش از آنکه این توانمندی‌ها از دسترس خارج شوند، دست به اقدام بزند.\n\n📝 <a href=\"https://t.me/withyashar/29415\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 29415,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "کارشناس شبکهٔ ۱۴ اسرائیل هشدار می‌دهد که ایران به‌سرعت موشک‌ها، اورانیوم غنی‌شده و دیگر مواد خود را به تأسیسات زیرزمینی منتقل می‌کند که ممکن است از دسترس حملات هوایی خارج شوند. او می‌گوید اسرائیل باید پیش از آنکه این توانمندی‌ها از دسترس خارج شوند، دست به اقدام بزند.\n@WarRoom",
+          "output_text": "کارشناس شبکهٔ ۱۴ اسرائیل هشدار می‌دهد که ایران به‌سرعت موشک‌ها، اورانیوم غنی‌شده و دیگر مواد خود را به تأسیسات زیرزمینی منتقل می‌کند که ممکن است از دسترس حملات هوایی خارج شوند. او می‌گوید اسرائیل باید پیش از آنکه این توانمندی‌ها از دسترس خارج شوند، دست به اقدام بزند.\n@WarRoom",
+          "last_edit_timestamp": 1796280361.0
+        }
+      ],
+      "active_text_source": "withyashar_29415",
+      "sent_timestamp": 1796280359.950009,
+      "source_node": "withyashar",
+      "msg_id": 29415,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "کارشناس شبکهٔ ۱۴ اسرائیل هشدار می‌دهد که ایران به‌سرعت موشک‌ها، اورانیوم غنی‌شده و دیگر مواد خود را به تأسیسات زیرزمینی منتقل می‌کند که ممکن است از دسترس حملات هوایی خارج شوند. او می‌گوید اسرائیل باید پیش از آنکه این توانمندی‌ها از دسترس خارج شوند، دست به اقدام بزند.\n@WarRoom",
+      "output_text": "کارشناس شبکهٔ ۱۴ اسرائیل هشدار می‌دهد که ایران به‌سرعت موشک‌ها، اورانیوم غنی‌شده و دیگر مواد خود را به تأسیسات زیرزمینی منتقل می‌کند که ممکن است از دسترس حملات هوایی خارج شوند. او می‌گوید اسرائیل باید پیش از آنکه این توانمندی‌ها از دسترس خارج شوند، دست به اقدام بزند.\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796280361.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-03T06:34:58.480127+00:00"
+  "updated_at": "2026-12-03T07:01:22.733466+00:00"
 }
