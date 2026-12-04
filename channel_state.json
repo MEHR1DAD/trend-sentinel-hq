@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29508,
-      "last_read_time": "2026-12-04 19:27:36 UTC"
+      "last_read_id": 29511,
+      "last_read_time": "2026-12-04 20:03:20 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9501,
-      "last_read_time": "2026-12-04 19:44:18 UTC"
+      "last_read_id": 9503,
+      "last_read_time": "2026-12-04 20:15:11 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79364,
@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9496": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1376,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9496\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1376,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9496\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9496,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\nMissiles launched towards non-compliant ships in the Strait of Hormuz now.",
-          "output_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.",
-          "last_edit_timestamp": 1796411588.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9496",
-      "sent_timestamp": 1796411560.9950125,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9496,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\nMissiles launched towards non-compliant ships in the Strait of Hormuz now.",
-      "output_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796411588.0
-    },
     "withyashar_29506": {
       "target_channel": "@DidebanEterazat",
       "bot_msg_id": 93,
@@ -239,8 +204,78 @@
       "output_text": "هم‌اکنون صدای انفجارها در تنگه هرمز شنیده می‌شود.",
       "is_seismic": false,
       "last_edit_timestamp": 1796412779.0
+    },
+    "withyashar_29509": {
+      "target_channel": "@DidebanEterazat",
+      "bot_msg_id": 94,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 ‏دفتر رسانه‌ای شاهزاده رضا پهلوی در شبکه ایکس نوشت علی زارعی زندانی سیاسی که در جریان خیزش انقلابی ۱۴۰۱ بینایی خود را از یک چشم از دست داد. با تایید حکم اعدام در دیوان عالی جمهوری اسلامی در معرض خطر قریب‌الوقوع اعدام قرار دارد.\n\n📝 <a href=\"https://t.me/withyashar/29509\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanEterazat",
+          "bot_msg_id": 94,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 ‏دفتر رسانه‌ای شاهزاده رضا پهلوی در شبکه ایکس نوشت علی زارعی زندانی سیاسی که در جریان خیزش انقلابی ۱۴۰۱ بینایی خود را از یک چشم از دست داد. با تایید حکم اعدام در دیوان عالی جمهوری اسلامی در معرض خطر قریب‌الوقوع اعدام قرار دارد.\n\n📝 <a href=\"https://t.me/withyashar/29509\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 29509,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "‏دفتر رسانه‌ای شاهزاده رضا پهلوی در شبکه ایکس نوشت علی زارعی زندانی سیاسی که در جریان خیزش انقلابی ۱۴۰۱ بینایی خود را از یک چشم از دست داد. با تایید حکم اعدام در دیوان عالی جمهوری اسلامی در معرض خطر قریب‌الوقوع اعدام قرار دارد.\n@WarRoom",
+          "output_text": "‏دفتر رسانه‌ای شاهزاده رضا پهلوی در شبکه ایکس نوشت علی زارعی زندانی سیاسی که در جریان خیزش انقلابی ۱۴۰۱ بینایی خود را از یک چشم از دست داد. با تایید حکم اعدام در دیوان عالی جمهوری اسلامی در معرض خطر قریب‌الوقوع اعدام قرار دارد.\n@WarRoom",
+          "last_edit_timestamp": 1796414373.0
+        }
+      ],
+      "active_text_source": "withyashar_29509",
+      "sent_timestamp": 1796414372.4099097,
+      "source_node": "withyashar",
+      "msg_id": 29509,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "‏دفتر رسانه‌ای شاهزاده رضا پهلوی در شبکه ایکس نوشت علی زارعی زندانی سیاسی که در جریان خیزش انقلابی ۱۴۰۱ بینایی خود را از یک چشم از دست داد. با تایید حکم اعدام در دیوان عالی جمهوری اسلامی در معرض خطر قریب‌الوقوع اعدام قرار دارد.\n@WarRoom",
+      "output_text": "‏دفتر رسانه‌ای شاهزاده رضا پهلوی در شبکه ایکس نوشت علی زارعی زندانی سیاسی که در جریان خیزش انقلابی ۱۴۰۱ بینایی خود را از یک چشم از دست داد. با تایید حکم اعدام در دیوان عالی جمهوری اسلامی در معرض خطر قریب‌الوقوع اعدام قرار دارد.\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796414373.0
+    },
+    "Ali_bk_8_9502": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1380,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 تصاویری از سرنگونی یک پهپاد بر فراز تنگه هرمز.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9502\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1380,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 تصاویری از سرنگونی یک پهپاد بر فراز تنگه هرمز.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9502\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9502,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "تصاویری از سرنگونی یک پهپاد بر فراز تنگه هرمز.\n\nFootage of a drone being shot down over the Strait of Hormuz.",
+          "output_text": "تصاویری از سرنگونی یک پهپاد بر فراز تنگه هرمز.",
+          "last_edit_timestamp": 1796414804.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9502",
+      "sent_timestamp": 1796414710.7914686,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9502,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "تصاویری از سرنگونی یک پهپاد بر فراز تنگه هرمز.\n\nFootage of a drone being shot down over the Strait of Hormuz.",
+      "output_text": "تصاویری از سرنگونی یک پهپاد بر فراز تنگه هرمز.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796414804.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-04T19:50:04.065551+00:00"
+  "updated_at": "2026-12-04T20:16:31.218823+00:00"
 }
