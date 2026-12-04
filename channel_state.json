@@ -30,52 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_9448": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1373,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 وب‌سایت عبری والا:\n\nنهاد امنیتی اسرائیل برآورد می‌کند که ایران دهانه‌های پرتاب موشک‌ها را بازسازی کرده، ذخایر پنهانی در اختیار دارد و موشک‌های بالستیک جدیدی تولید کرده است که اسرائیل و پایگاه‌های آمریکا را تهدید می‌کنند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9448\">@Ali_bk_8</a>\n📝 <a href=\"https://t.me/withyashar/29472\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1373,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 وب‌سایت عبری والا:\n\nنهاد امنیتی اسرائیل برآورد می‌کند که ایران دهانه‌های پرتاب موشک‌ها را بازسازی کرده، ذخایر پنهانی در اختیار دارد و موشک‌های بالستیک جدیدی تولید کرده است که اسرائیل و پایگاه‌های آمریکا را تهدید می‌کنند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9448\">@Ali_bk_8</a>\n📝 <a href=\"https://t.me/withyashar/29472\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9448,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "وب‌سایت عبری والا:\n\nنهاد امنیتی اسرائیل برآورد می‌کند که ایران دهانه‌های پرتاب موشک‌ها را بازسازی کرده، ذخایر پنهانی در اختیار دارد و موشک‌های بالستیک جدیدی تولید کرده است که اسرائیل و پایگاه‌های آمریکا را تهدید می‌کنند.\n\nThe Hebrew Walla website:\n\nIsrael's security establishment estimates that Iran has repaired the missile launch shafts, possesses hidden stockpiles and has produced new ballistic missiles that threaten Israel and US bases.",
-          "output_text": "وب‌سایت عبری والا:\n\nنهاد امنیتی اسرائیل برآورد می‌کند که ایران دهانه‌های پرتاب موشک‌ها را بازسازی کرده، ذخایر پنهانی در اختیار دارد و موشک‌های بالستیک جدیدی تولید کرده است که اسرائیل و پایگاه‌های آمریکا را تهدید می‌کنند.",
-          "last_edit_timestamp": 1796368361.0
-        },
-        {
-          "source_node": "withyashar",
-          "msg_id": 29472,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "والا: نهادهای امنیتی اسرائیل برآورد می‌کنند که جمهوری اسلامی دهانه‌های پرتاب موشک‌های خود را بازسازی کرده، ذخایر موشکی پنهانی در اختیار دارد و تولید موشک‌های بالستیک جدید را از سر گرفته است؛ موشک‌هایی که اسرائیل و پایگاه‌های نظامی آمریکا در منطقه را تهدید می‌کنند.\n@WarRoom",
-          "output_text": "والا: نهادهای امنیتی اسرائیل برآورد می‌کنند که جمهوری اسلامی دهانه‌های پرتاب موشک‌های خود را بازسازی کرده، ذخایر موشکی پنهانی در اختیار دارد و تولید موشک‌های بالستیک جدید را از سر گرفته است؛ موشک‌هایی که اسرائیل و پایگاه‌های نظامی آمریکا در منطقه را تهدید می‌کنند.\n@WarRoom",
-          "last_edit_timestamp": 1796369996.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9448",
-      "sent_timestamp": 1796368193.9812915,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9448,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "وب‌سایت عبری والا:\n\nنهاد امنیتی اسرائیل برآورد می‌کند که ایران دهانه‌های پرتاب موشک‌ها را بازسازی کرده، ذخایر پنهانی در اختیار دارد و موشک‌های بالستیک جدیدی تولید کرده است که اسرائیل و پایگاه‌های آمریکا را تهدید می‌کنند.\n\nThe Hebrew Walla website:\n\nIsrael's security establishment estimates that Iran has repaired the missile launch shafts, possesses hidden stockpiles and has produced new ballistic missiles that threaten Israel and US bases.",
-      "output_text": "وب‌سایت عبری والا:\n\nنهاد امنیتی اسرائیل برآورد می‌کند که ایران دهانه‌های پرتاب موشک‌ها را بازسازی کرده، ذخایر پنهانی در اختیار دارد و موشک‌های بالستیک جدیدی تولید کرده است که اسرائیل و پایگاه‌های آمریکا را تهدید می‌کنند.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796369996.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-04T08:06:49.686073+00:00"
+  "updated_at": "2026-12-04T08:33:14.045379+00:00"
 }
