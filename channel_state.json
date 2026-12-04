@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29514,
-      "last_read_time": "2026-12-04 20:50:33 UTC"
+      "last_read_id": 29515,
+      "last_read_time": "2026-12-04 21:29:31 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9506,
-      "last_read_time": "2026-12-04 21:01:33 UTC"
+      "last_read_id": 9507,
+      "last_read_time": "2026-12-04 21:22:37 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79364,
@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_9502": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1380,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 تصاویری از سرنگونی یک پهپاد بر فراز تنگه هرمز.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9502\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1380,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 تصاویری از سرنگونی یک پهپاد بر فراز تنگه هرمز.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9502\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9502,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "تصاویری از سرنگونی یک پهپاد بر فراز تنگه هرمز.\n\nFootage of a drone being shot down over the Strait of Hormuz.",
-          "output_text": "تصاویری از سرنگونی یک پهپاد بر فراز تنگه هرمز.",
-          "last_edit_timestamp": 1796414804.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9502",
-      "sent_timestamp": 1796414710.7914686,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9502,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "تصاویری از سرنگونی یک پهپاد بر فراز تنگه هرمز.\n\nFootage of a drone being shot down over the Strait of Hormuz.",
-      "output_text": "تصاویری از سرنگونی یک پهپاد بر فراز تنگه هرمز.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796414804.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-04T21:04:26.994491+00:00"
+  "updated_at": "2026-12-04T21:31:27.086407+00:00"
 }
