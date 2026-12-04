@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9450": {
-      "target_channel": "@DidehbanEghtesad",
-      "bot_msg_id": 152,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 سپاه پاسداران:\n\nسه نفتکش در پی برخورد با مین‌های دریایی در تنگه هرمز منفجر شدند؛ دو نفتکش دیگر به خلیج فارس بازگشتند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9450\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidehbanEghtesad",
-          "bot_msg_id": 152,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 سپاه پاسداران:\n\nسه نفتکش در پی برخورد با مین‌های دریایی در تنگه هرمز منفجر شدند؛ دو نفتکش دیگر به خلیج فارس بازگشتند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9450\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9450,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "سپاه پاسداران:\n\nسه نفتکش در پی برخورد با مین‌های دریایی در تنگه هرمز منفجر شدند؛ دو نفتکش دیگر به خلیج فارس بازگشتند.\n\nThe IRGC:\n\nThree oil tankers exploded after striking naval mines in the Strait of Hormuz; two other tankers returned to the Persian Gulf.",
-          "output_text": "سپاه پاسداران:\n\nسه نفتکش در پی برخورد با مین‌های دریایی در تنگه هرمز منفجر شدند؛ دو نفتکش دیگر به خلیج فارس بازگشتند.",
-          "last_edit_timestamp": 1796374858.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9450",
-      "sent_timestamp": 1796374804.740647,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9450,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "سپاه پاسداران:\n\nسه نفتکش در پی برخورد با مین‌های دریایی در تنگه هرمز منفجر شدند؛ دو نفتکش دیگر به خلیج فارس بازگشتند.\n\nThe IRGC:\n\nThree oil tankers exploded after striking naval mines in the Strait of Hormuz; two other tankers returned to the Persian Gulf.",
-      "output_text": "سپاه پاسداران:\n\nسه نفتکش در پی برخورد با مین‌های دریایی در تنگه هرمز منفجر شدند؛ دو نفتکش دیگر به خلیج فارس بازگشتند.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796374858.0
-    },
     "withyashar_29475": {
       "target_channel": "@DidehbanEghtesad",
       "bot_msg_id": 153,
@@ -103,5 +68,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-04T09:52:29.544676+00:00"
+  "updated_at": "2026-12-04T10:18:56.186389+00:00"
 }
