@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29468,
-      "last_read_time": "2026-12-04 06:25:33 UTC"
+      "last_read_id": 29469,
+      "last_read_time": "2026-12-04 06:48:46 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9447,
-      "last_read_time": "2026-12-03 23:56:21 UTC"
+      "last_read_id": 9448,
+      "last_read_time": "2026-12-04 07:08:55 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79348,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_9448": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1373,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 وب‌سایت عبری والا:\n\nنهاد امنیتی اسرائیل برآورد می‌کند که ایران دهانه‌های پرتاب موشک‌ها را بازسازی کرده، ذخایر پنهانی در اختیار دارد و موشک‌های بالستیک جدیدی تولید کرده است که اسرائیل و پایگاه‌های آمریکا را تهدید می‌کنند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9448\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1373,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 وب‌سایت عبری والا:\n\nنهاد امنیتی اسرائیل برآورد می‌کند که ایران دهانه‌های پرتاب موشک‌ها را بازسازی کرده، ذخایر پنهانی در اختیار دارد و موشک‌های بالستیک جدیدی تولید کرده است که اسرائیل و پایگاه‌های آمریکا را تهدید می‌کنند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9448\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9448,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "وب‌سایت عبری والا:\n\nنهاد امنیتی اسرائیل برآورد می‌کند که ایران دهانه‌های پرتاب موشک‌ها را بازسازی کرده، ذخایر پنهانی در اختیار دارد و موشک‌های بالستیک جدیدی تولید کرده است که اسرائیل و پایگاه‌های آمریکا را تهدید می‌کنند.\n\nThe Hebrew Walla website:\n\nIsrael's security establishment estimates that Iran has repaired the missile launch shafts, possesses hidden stockpiles and has produced new ballistic missiles that threaten Israel and US bases.",
+          "output_text": "وب‌سایت عبری والا:\n\nنهاد امنیتی اسرائیل برآورد می‌کند که ایران دهانه‌های پرتاب موشک‌ها را بازسازی کرده، ذخایر پنهانی در اختیار دارد و موشک‌های بالستیک جدیدی تولید کرده است که اسرائیل و پایگاه‌های آمریکا را تهدید می‌کنند.",
+          "last_edit_timestamp": 1796368361.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9448",
+      "sent_timestamp": 1796368193.9812915,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9448,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "وب‌سایت عبری والا:\n\nنهاد امنیتی اسرائیل برآورد می‌کند که ایران دهانه‌های پرتاب موشک‌ها را بازسازی کرده، ذخایر پنهانی در اختیار دارد و موشک‌های بالستیک جدیدی تولید کرده است که اسرائیل و پایگاه‌های آمریکا را تهدید می‌کنند.\n\nThe Hebrew Walla website:\n\nIsrael's security establishment estimates that Iran has repaired the missile launch shafts, possesses hidden stockpiles and has produced new ballistic missiles that threaten Israel and US bases.",
+      "output_text": "وب‌سایت عبری والا:\n\nنهاد امنیتی اسرائیل برآورد می‌کند که ایران دهانه‌های پرتاب موشک‌ها را بازسازی کرده، ذخایر پنهانی در اختیار دارد و موشک‌های بالستیک جدیدی تولید کرده است که اسرائیل و پایگاه‌های آمریکا را تهدید می‌کنند.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796368361.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-04T06:47:30.160200+00:00"
+  "updated_at": "2026-12-04T07:13:52.205236+00:00"
 }
