@@ -31,40 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9530": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1394,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 یک کشتی متخلف در تنگه هرمز مستقیماً هدف قرار گرفت.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9530\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1394,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 یک کشتی متخلف در تنگه هرمز مستقیماً هدف قرار گرفت.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9530\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9530,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "یک کشتی متخلف در تنگه هرمز مستقیماً هدف قرار گرفت.\n\nA noncompliant ship directly targeted in the Strait of Hormuz.",
-          "output_text": "یک کشتی متخلف در تنگه هرمز مستقیماً هدف قرار گرفت.",
-          "last_edit_timestamp": 1796470974.6298451
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9530",
-      "sent_timestamp": 1796470975.2042155,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9530,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "یک کشتی متخلف در تنگه هرمز مستقیماً هدف قرار گرفت.\n\nA noncompliant ship directly targeted in the Strait of Hormuz.",
-      "output_text": "یک کشتی متخلف در تنگه هرمز مستقیماً هدف قرار گرفت.",
-      "is_seismic": false
-    },
     "withyashar_29554": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1395,
@@ -102,5 +68,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-05T12:35:13.792694+00:00"
+  "updated_at": "2026-12-05T13:01:37.729117+00:00"
 }
