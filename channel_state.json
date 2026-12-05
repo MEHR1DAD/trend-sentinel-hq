@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "withyashar_29527": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1385,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 دیدبان های اتاق جنگ در سیریک بعد از هم فکری ساعت ۸:۳۰ - ۹ شب تهران را زمان سقوط جنگنده اف-۱۶ در تنگه مشخص کردند 🚨\n\n📝 <a href=\"https://t.me/withyashar/29527\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1385,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 دیدبان های اتاق جنگ در سیریک بعد از هم فکری ساعت ۸:۳۰ - ۹ شب تهران را زمان سقوط جنگنده اف-۱۶ در تنگه مشخص کردند 🚨\n\n📝 <a href=\"https://t.me/withyashar/29527\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29527,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "دیدبان های اتاق جنگ در سیریک بعد از هم فکری ساعت ۸:۳۰ - ۹ شب تهران را زمان سقوط جنگنده اف-۱۶ در تنگه مشخص کردند\n@WarRoom  🚨",
-          "output_text": "دیدبان های اتاق جنگ در سیریک بعد از هم فکری ساعت ۸:۳۰ - ۹ شب تهران را زمان سقوط جنگنده اف-۱۶ در تنگه مشخص کردند\n@WarRoom  🚨",
-          "last_edit_timestamp": 1796429495.0
-        }
-      ],
-      "active_text_source": "withyashar_29527",
-      "sent_timestamp": 1796429486.9470987,
-      "source_node": "withyashar",
-      "msg_id": 29527,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "دیدبان های اتاق جنگ در سیریک بعد از هم فکری ساعت ۸:۳۰ - ۹ شب تهران را زمان سقوط جنگنده اف-۱۶ در تنگه مشخص کردند\n@WarRoom  🚨",
-      "output_text": "دیدبان های اتاق جنگ در سیریک بعد از هم فکری ساعت ۸:۳۰ - ۹ شب تهران را زمان سقوط جنگنده اف-۱۶ در تنگه مشخص کردند\n@WarRoom  🚨",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796429495.0
-    },
     "withyashar_29528": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1386,
@@ -103,5 +68,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-05T01:02:50.366380+00:00"
+  "updated_at": "2026-12-05T01:29:15.347270+00:00"
 }
