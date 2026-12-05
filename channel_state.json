@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-05 16:43:38 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9549,
-      "last_read_time": "2026-12-05 16:46:11 UTC"
+      "last_read_id": 9552,
+      "last_read_time": "2026-12-05 17:12:16 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79372,
@@ -30,77 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_9547": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1399,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 موشک‌ها هم‌اکنون به سمت کشتی‌های متخلف در تنگه هرمز شلیک می‌شوند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9547\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1399,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 موشک‌ها هم‌اکنون به سمت کشتی‌های متخلف در تنگه هرمز شلیک می‌شوند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9547\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9547,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "موشک‌ها هم‌اکنون به سمت کشتی‌های متخلف در تنگه هرمز شلیک می‌شوند.\n\nMissiles are being launched now towards non-compliant ships in the Strait of Hormuz.",
-          "output_text": "موشک‌ها هم‌اکنون به سمت کشتی‌های متخلف در تنگه هرمز شلیک می‌شوند.",
-          "last_edit_timestamp": 1796486094.4292033
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9547",
-      "sent_timestamp": 1796486094.8848596,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9547,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "موشک‌ها هم‌اکنون به سمت کشتی‌های متخلف در تنگه هرمز شلیک می‌شوند.\n\nMissiles are being launched now towards non-compliant ships in the Strait of Hormuz.",
-      "output_text": "موشک‌ها هم‌اکنون به سمت کشتی‌های متخلف در تنگه هرمز شلیک می‌شوند.",
-      "is_seismic": false
-    },
-    "withyashar_29565": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1400,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 واشنگتن‌پست: پنتاگون احتمال می‌دهد موشک‌های زمین‌به‌هوای ایران عامل سرنگونی جنگنده اف-۱۶ آمریکا در نزدیکی تنگه هرمز بوده باشند.\n\n📝 <a href=\"https://t.me/withyashar/29565\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1400,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 واشنگتن‌پست: پنتاگون احتمال می‌دهد موشک‌های زمین‌به‌هوای ایران عامل سرنگونی جنگنده اف-۱۶ آمریکا در نزدیکی تنگه هرمز بوده باشند.\n\n📝 <a href=\"https://t.me/withyashar/29565\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29565,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "واشنگتن‌پست: پنتاگون احتمال می‌دهد موشک‌های زمین‌به‌هوای ایران عامل سرنگونی جنگنده اف-۱۶ آمریکا در نزدیکی تنگه هرمز بوده باشند.\n@WarRoom",
-          "output_text": "واشنگتن‌پست: پنتاگون احتمال می‌دهد موشک‌های زمین‌به‌هوای ایران عامل سرنگونی جنگنده اف-۱۶ آمریکا در نزدیکی تنگه هرمز بوده باشند.\n@WarRoom",
-          "last_edit_timestamp": 1796486459.0
-        }
-      ],
-      "active_text_source": "withyashar_29565",
-      "sent_timestamp": 1796486454.7958052,
-      "source_node": "withyashar",
-      "msg_id": 29565,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "واشنگتن‌پست: پنتاگون احتمال می‌دهد موشک‌های زمین‌به‌هوای ایران عامل سرنگونی جنگنده اف-۱۶ آمریکا در نزدیکی تنگه هرمز بوده باشند.\n@WarRoom",
-      "output_text": "واشنگتن‌پست: پنتاگون احتمال می‌دهد موشک‌های زمین‌به‌هوای ایران عامل سرنگونی جنگنده اف-۱۶ آمریکا در نزدیکی تنگه هرمز بوده باشند.\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796486459.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-05T16:46:18.390699+00:00"
+  "updated_at": "2026-12-05T17:12:42.398189+00:00"
 }
