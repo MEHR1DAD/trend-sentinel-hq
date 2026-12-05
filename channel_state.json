@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29543,
-      "last_read_time": "2026-12-05 08:17:40 UTC"
+      "last_read_id": 29544,
+      "last_read_time": "2026-12-05 08:48:09 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9521,
-      "last_read_time": "2026-12-05 08:25:28 UTC"
+      "last_read_id": 9522,
+      "last_read_time": "2026-12-05 08:40:44 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79366,
@@ -102,5 +102,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-05T08:33:53.850012+00:00"
+  "updated_at": "2026-12-05T09:00:23.521490+00:00"
 }
