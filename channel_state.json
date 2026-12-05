@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29570,
-      "last_read_time": "2026-12-05 18:17:19 UTC"
+      "last_read_id": 29572,
+      "last_read_time": "2026-12-05 18:46:08 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9561,
-      "last_read_time": "2026-12-05 18:18:08 UTC"
+      "last_read_id": 9563,
+      "last_read_time": "2026-12-05 18:57:23 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79373,
@@ -26,46 +26,82 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1796473859.9964435,
+    "@DidebanJang": 1796497052.2839944,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9556": {
-      "target_channel": "@DidebanEterazat",
-      "bot_msg_id": 96,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 تصاویری از هواداران مقاومت در مناطق بشاره خوری و سلیم سلام در پایتخت لبنان، بیروت، در میان تجمعات اعتراضی و مسدود کردن جاده‌ها.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9556\">@Ali_bk_8</a>",
+    "Ali_bk_8_9562": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1403,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 سپاه پاسداران از وقوع انفجار و آتش‌سوزی در پنج نفتکش متخلف هنگام انتقال نفت خام از یک کشتی به کشتی دیگر (STS) در شرق تنگه هرمز خبر داد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9562\">@Ali_bk_8</a>",
       "dispatches": [
         {
-          "target_channel": "@DidebanEterazat",
-          "bot_msg_id": 96,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 تصاویری از هواداران مقاومت در مناطق بشاره خوری و سلیم سلام در پایتخت لبنان، بیروت، در میان تجمعات اعتراضی و مسدود کردن جاده‌ها.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9556\">@Ali_bk_8</a>"
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1403,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 سپاه پاسداران از وقوع انفجار و آتش‌سوزی در پنج نفتکش متخلف هنگام انتقال نفت خام از یک کشتی به کشتی دیگر (STS) در شرق تنگه هرمز خبر داد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9562\">@Ali_bk_8</a>"
         }
       ],
       "sources": [
         {
           "source_node": "Ali_bk_8",
-          "msg_id": 9556,
-          "media_icons": "🎥",
-          "grouped_id": 14371942860673450,
-          "raw_text": "تصاویری از هواداران مقاومت در مناطق بشاره خوری و سلیم سلام در پایتخت لبنان، بیروت، در میان تجمعات اعتراضی و مسدود کردن جاده‌ها.\n\nFootage of resistance supporters in the Bashoura and Salim Salam areas of the Lebanese capital, Beirut, amid protest gatherings and road closures.",
-          "output_text": "تصاویری از هواداران مقاومت در مناطق بشاره خوری و سلیم سلام در پایتخت لبنان، بیروت، در میان تجمعات اعتراضی و مسدود کردن جاده‌ها.",
-          "last_edit_timestamp": 1796493031.586582
+          "msg_id": 9562,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "سپاه پاسداران از وقوع انفجار و آتش‌سوزی در پنج نفتکش متخلف هنگام انتقال نفت خام از یک کشتی به کشتی دیگر (STS) در شرق تنگه هرمز خبر داد.\n\nThe IRGC announces explosions and fires aboard five non-compliant oil tankers while transferring crude oil from one vessel to another (STS) east of the Strait of Hormuz.",
+          "output_text": "سپاه پاسداران از وقوع انفجار و آتش‌سوزی در پنج نفتکش متخلف هنگام انتقال نفت خام از یک کشتی به کشتی دیگر (STS) در شرق تنگه هرمز خبر داد.",
+          "last_edit_timestamp": 1796495857.0
         }
       ],
-      "active_text_source": "Ali_bk_8_9556",
-      "sent_timestamp": 1796493031.9267023,
+      "active_text_source": "Ali_bk_8_9562",
+      "sent_timestamp": 1796495839.1399925,
       "source_node": "Ali_bk_8",
-      "msg_id": 9556,
-      "media_icons": "🎥",
-      "grouped_id": 14371942860673450,
-      "raw_text": "تصاویری از هواداران مقاومت در مناطق بشاره خوری و سلیم سلام در پایتخت لبنان، بیروت، در میان تجمعات اعتراضی و مسدود کردن جاده‌ها.\n\nFootage of resistance supporters in the Bashoura and Salim Salam areas of the Lebanese capital, Beirut, amid protest gatherings and road closures.",
-      "output_text": "تصاویری از هواداران مقاومت در مناطق بشاره خوری و سلیم سلام در پایتخت لبنان، بیروت، در میان تجمعات اعتراضی و مسدود کردن جاده‌ها.",
-      "is_seismic": false
+      "msg_id": 9562,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "سپاه پاسداران از وقوع انفجار و آتش‌سوزی در پنج نفتکش متخلف هنگام انتقال نفت خام از یک کشتی به کشتی دیگر (STS) در شرق تنگه هرمز خبر داد.\n\nThe IRGC announces explosions and fires aboard five non-compliant oil tankers while transferring crude oil from one vessel to another (STS) east of the Strait of Hormuz.",
+      "output_text": "سپاه پاسداران از وقوع انفجار و آتش‌سوزی در پنج نفتکش متخلف هنگام انتقال نفت خام از یک کشتی به کشتی دیگر (STS) در شرق تنگه هرمز خبر داد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796495857.0
+    },
+    "Ali_bk_8_9563": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1404,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 هم‌اکنون از جزیره قشم ایران به سمت کشتی‌های متخلف در تنگه هرمز موشک شلیک می‌شود.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9563\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1404,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 هم‌اکنون از جزیره قشم ایران به سمت کشتی‌های متخلف در تنگه هرمز موشک شلیک می‌شود.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9563\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9563,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "هم‌اکنون از جزیره قشم ایران به سمت کشتی‌های متخلف در تنگه هرمز موشک شلیک می‌شود.\n\nMissiles fired from Iran's Qeshm Island towards non-compliant ships in the Strait of Hormuz now.",
+          "output_text": "هم‌اکنون از جزیره قشم ایران به سمت کشتی‌های متخلف در تنگه هرمز موشک شلیک می‌شود.",
+          "last_edit_timestamp": 1796497068.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9563",
+      "sent_timestamp": 1796497052.8596995,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9563,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "هم‌اکنون از جزیره قشم ایران به سمت کشتی‌های متخلف در تنگه هرمز موشک شلیک می‌شود.\n\nMissiles fired from Iran's Qeshm Island towards non-compliant ships in the Strait of Hormuz now.",
+      "output_text": "هم‌اکنون از جزیره قشم ایران به سمت کشتی‌های متخلف در تنگه هرمز موشک شلیک می‌شود.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796497068.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-05T18:31:54.111464+00:00"
+  "updated_at": "2026-12-05T18:58:17.604638+00:00"
 }
