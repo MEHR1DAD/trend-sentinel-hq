@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-05 18:46:08 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9563,
-      "last_read_time": "2026-12-05 18:57:23 UTC"
+      "last_read_id": 9566,
+      "last_read_time": "2026-12-05 19:19:31 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79373,
@@ -102,6 +102,13 @@
       "last_edit_timestamp": 1796497068.0
     }
   },
-  "pending_translations": {},
-  "updated_at": "2026-12-05T18:58:17.604638+00:00"
+  "pending_translations": {
+    "Ali_bk_8_9566": {
+      "source_node": "Ali_bk_8",
+      "msg_id": 9566,
+      "timestamp": 1796498382.3570151,
+      "grouped_id": null
+    }
+  },
+  "updated_at": "2026-12-05T19:24:42.913098+00:00"
 }
