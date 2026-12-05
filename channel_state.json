@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-05 19:34:47 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9574,
-      "last_read_time": "2026-12-05 21:01:07 UTC"
+      "last_read_id": 9575,
+      "last_read_time": "2026-12-05 21:27:41 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79373,
@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_9572": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1406,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 شلیک موشک‌های ایرانی به‌سمت تنگه هرمز\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9572\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1406,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 شلیک موشک‌های ایرانی به‌سمت تنگه هرمز\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9572\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9572,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "شلیک موشک‌های ایرانی به‌سمت تنگه هرمز\n\nIranian missiles launched toward the Strait of Hormuz",
-          "output_text": "شلیک موشک‌های ایرانی به‌سمت تنگه هرمز",
-          "last_edit_timestamp": 1796501699.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9572",
-      "sent_timestamp": 1796501688.4358938,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9572,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "شلیک موشک‌های ایرانی به‌سمت تنگه هرمز\n\nIranian missiles launched toward the Strait of Hormuz",
-      "output_text": "شلیک موشک‌های ایرانی به‌سمت تنگه هرمز",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796501699.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-05T21:07:58.481503+00:00"
+  "updated_at": "2026-12-05T21:34:25.080552+00:00"
 }
