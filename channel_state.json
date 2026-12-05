@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29534,
-      "last_read_time": "2026-12-05 07:00:01 UTC"
+      "last_read_id": 29539,
+      "last_read_time": "2026-12-05 07:35:19 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9518,
-      "last_read_time": "2026-12-05 06:59:03 UTC"
+      "last_read_id": 9519,
+      "last_read_time": "2026-12-05 07:37:39 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79366,
@@ -35,13 +35,13 @@
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1387,
       "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 خبرگزاری مهر: یک فروند جنگنده F-16 آمریکا در نزدیکی تنگه هرمز سقوط کرد. مهر مدعی شده این جنگنده با سامانه پدافندی ۱۵ خرداد ارتش هدف قرار گرفته است. ( البته مهر خودش گزارش انفجار ها و از رو ما میزاره و منبع دوغ محسوب میشود)\n\n📝 <a href=\"https://t.me/withyashar/29534\">@withyashar</a>\n📝 <a href=\"https://t.me/Ali_bk_8/9518\">@Ali_bk_8</a>",
+      "last_formatted_text": "🚨🔕 خبرگزاری مهر: یک فروند جنگنده F-16 آمریکا در نزدیکی تنگه هرمز سقوط کرد. مهر مدعی شده این جنگنده با سامانه پدافندی ۱۵ خرداد ارتش هدف قرار گرفته است. ( البته مهر خودش گزارش انفجار ها و از رو ما میزاره و منبع دوغ محسوب میشود)\n\n📝 <a href=\"https://t.me/withyashar/29534\">@withyashar</a>\n🎥 <a href=\"https://t.me/Ali_bk_8/9518\">@Ali_bk_8</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
           "bot_msg_id": 1387,
           "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 خبرگزاری مهر: یک فروند جنگنده F-16 آمریکا در نزدیکی تنگه هرمز سقوط کرد. مهر مدعی شده این جنگنده با سامانه پدافندی ۱۵ خرداد ارتش هدف قرار گرفته است. ( البته مهر خودش گزارش انفجار ها و از رو ما میزاره و منبع دوغ محسوب میشود)\n\n📝 <a href=\"https://t.me/withyashar/29534\">@withyashar</a>\n📝 <a href=\"https://t.me/Ali_bk_8/9518\">@Ali_bk_8</a>"
+          "last_formatted_text": "🚨🔕 خبرگزاری مهر: یک فروند جنگنده F-16 آمریکا در نزدیکی تنگه هرمز سقوط کرد. مهر مدعی شده این جنگنده با سامانه پدافندی ۱۵ خرداد ارتش هدف قرار گرفته است. ( البته مهر خودش گزارش انفجار ها و از رو ما میزاره و منبع دوغ محسوب میشود)\n\n📝 <a href=\"https://t.me/withyashar/29534\">@withyashar</a>\n🎥 <a href=\"https://t.me/Ali_bk_8/9518\">@Ali_bk_8</a>"
         }
       ],
       "sources": [
@@ -57,11 +57,11 @@
         {
           "source_node": "Ali_bk_8",
           "msg_id": 9518,
-          "media_icons": "📝",
+          "media_icons": "🎥",
           "grouped_id": null,
-          "raw_text": "سخنگوی قرارگاه مرکزی خاتم‌الانبیا: سقوط جنگنده آمریکایی F-16 در تنگه هرمز در پی اصابت موشکی بود که یک جنگنده آمریکایی دیگر از همین مدل شلیک کرده بود.\n\nSpokesman for the Central Khatam al-Anbiya Headquarters: The US F-16 fighter jet that crashed in the Strait of Hormuz was hit by a missile fired by another US fighter jet of the same model.",
-          "output_text": "سخنگوی قرارگاه مرکزی خاتم‌الانبیا: سقوط جنگنده آمریکایی F-16 در تنگه هرمز در پی اصابت موشکی بود که یک جنگنده آمریکایی دیگر از همین مدل شلیک کرده بود.",
-          "last_edit_timestamp": 1796453988.0
+          "raw_text": "سپاه پاسداران:\n\nسقوط جنگنده آمریکایی F-16 در تنگه هرمز در پی اصابت موشکی بود که یک جنگنده آمریکایی دیگر از همان مدل شلیک کرده بود.\n\nThe IRGC:\n\nThe US F-16 fighter jet that crashed in the Strait of Hormuz was hit by a missile fired by another US fighter jet of the same model.",
+          "output_text": "سپاه پاسداران:\n\nسقوط جنگنده آمریکایی F-16 در تنگه هرمز در پی اصابت موشکی بود که یک جنگنده آمریکایی دیگر از همان مدل شلیک کرده بود.",
+          "last_edit_timestamp": 1796456042.0
         },
         {
           "source_node": "withyashar",
@@ -82,7 +82,7 @@
       "raw_text": "خبرگزاری مهر: یک فروند جنگنده F-16 آمریکا در نزدیکی تنگه هرمز سقوط کرد. مهر مدعی شده این جنگنده با سامانه پدافندی ۱۵ خرداد ارتش هدف قرار گرفته است. ( البته مهر خودش گزارش انفجار ها و از رو ما میزاره و منبع دوغ محسوب میشود)\n@WarRoom",
       "output_text": "خبرگزاری مهر: یک فروند جنگنده F-16 آمریکا در نزدیکی تنگه هرمز سقوط کرد. مهر مدعی شده این جنگنده با سامانه پدافندی ۱۵ خرداد ارتش هدف قرار گرفته است. ( البته مهر خودش گزارش انفجار ها و از رو ما میزاره و منبع دوغ محسوب میشود)\n@WarRoom",
       "is_seismic": false,
-      "last_edit_timestamp": 1796454012.0
+      "last_edit_timestamp": 1796456042.0
     },
     "withyashar_29533": {
       "target_channel": "@DidebanJang",
@@ -121,5 +121,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-05T07:14:31.649721+00:00"
+  "updated_at": "2026-12-05T07:41:03.980747+00:00"
 }
