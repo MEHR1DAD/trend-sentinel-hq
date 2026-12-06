@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29582,
-      "last_read_time": "2026-12-06 07:23:37 UTC"
+      "last_read_id": 29584,
+      "last_read_time": "2026-12-06 08:15:28 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9582,
-      "last_read_time": "2026-12-06 07:50:31 UTC"
+      "last_read_id": 9584,
+      "last_read_time": "2026-12-06 07:59:06 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79375,
@@ -26,47 +26,47 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1796497052.2839944,
+    "@DidebanJang": 1796544214.7803407,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9580": {
+    "withyashar_29583": {
       "target_channel": "@DidebanJang",
-      "bot_msg_id": 1408,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 عربستان سعودی اعلام کرد پایتخت این کشور، ریاض، هدف حمله پهپادهایی قرار گرفته که از یمن به پرواز درآمده‌اند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9580\">@Ali_bk_8</a>",
+      "bot_msg_id": 1409,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 اصفهان,  انفجار سمت بهارستان , قائمیه شیشه‌ها را شکست\n\n📷 <a href=\"https://t.me/withyashar/29583\">@withyashar</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
-          "bot_msg_id": 1408,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 عربستان سعودی اعلام کرد پایتخت این کشور، ریاض، هدف حمله پهپادهایی قرار گرفته که از یمن به پرواز درآمده‌اند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9580\">@Ali_bk_8</a>"
+          "bot_msg_id": 1409,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 اصفهان,  انفجار سمت بهارستان , قائمیه شیشه‌ها را شکست\n\n📷 <a href=\"https://t.me/withyashar/29583\">@withyashar</a>"
         }
       ],
       "sources": [
         {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9580,
-          "media_icons": "📝",
+          "source_node": "withyashar",
+          "msg_id": 29583,
+          "media_icons": "📷",
           "grouped_id": null,
-          "raw_text": "عربستان سعودی اعلام کرد پایتخت این کشور، ریاض، هدف حمله پهپادهایی قرار گرفته که از یمن به پرواز درآمده‌اند.\n\nSaudi Arabia announces that its capital, Riyadh, has come under attack by drones launched from Yemen.",
-          "output_text": "عربستان سعودی اعلام کرد پایتخت این کشور، ریاض، هدف حمله پهپادهایی قرار گرفته که از یمن به پرواز درآمده‌اند.",
-          "last_edit_timestamp": 1796540300.865043
+          "raw_text": "اصفهان,  انفجار سمت بهارستان , قائمیه شیشه‌ها را شکست\n@WarRoom",
+          "output_text": "اصفهان,  انفجار سمت بهارستان , قائمیه شیشه‌ها را شکست\n@WarRoom",
+          "last_edit_timestamp": 1796544214.7803376
         }
       ],
-      "active_text_source": "Ali_bk_8_9580",
-      "sent_timestamp": 1796540301.3772447,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9580,
-      "media_icons": "📝",
+      "active_text_source": "withyashar_29583",
+      "sent_timestamp": 1796544215.1481757,
+      "source_node": "withyashar",
+      "msg_id": 29583,
+      "media_icons": "📷",
       "grouped_id": null,
-      "raw_text": "عربستان سعودی اعلام کرد پایتخت این کشور، ریاض، هدف حمله پهپادهایی قرار گرفته که از یمن به پرواز درآمده‌اند.\n\nSaudi Arabia announces that its capital, Riyadh, has come under attack by drones launched from Yemen.",
-      "output_text": "عربستان سعودی اعلام کرد پایتخت این کشور، ریاض، هدف حمله پهپادهایی قرار گرفته که از یمن به پرواز درآمده‌اند.",
+      "raw_text": "اصفهان,  انفجار سمت بهارستان , قائمیه شیشه‌ها را شکست\n@WarRoom",
+      "output_text": "اصفهان,  انفجار سمت بهارستان , قائمیه شیشه‌ها را شکست\n@WarRoom",
       "is_seismic": false,
-      "last_edit_timestamp": 1796540292.0
+      "last_edit_timestamp": 1796544197.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-06T07:56:09.833129+00:00"
+  "updated_at": "2026-12-06T08:22:35.848987+00:00"
 }
