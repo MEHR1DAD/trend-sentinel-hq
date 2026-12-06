@@ -6,11 +6,11 @@
 - **Alerts Edited:** 0
 - **Alerts Deleted:** 0
 - **Active VIP Nodes:** 6 channels
-- **Last Message Text:** نتانیاهو و گانتس در بیانیه‌ای رسمی اعلام کردند که نافذ صبیح، از مسئولان ارشد جنبش حماس و فرمانده کل شاخه نظامی این گروه،
-- **Last Message Time:** 2026-12-06 05:24:59 UTC
+- **Last Message Text:** رئیس سازمان سیا: ما دقیقاً می‌دانیم ۴۰۰ کیلو اورانیوم ایران کجاست و اطلاعات بسیار دقیقی از فعالیت‌های هسته‌ای، شیمیایی و
+- **Last Message Time:** 2026-12-06 05:47:27 UTC
 
 ### 📌 حافظه وضعیت کانال‌ها (Channel Last Read Memory):
-- `@withyashar`: #29579 (2026-12-06 05:24:59 UTC)
+- `@withyashar`: #29580 (2026-12-06 05:47:27 UTC)
 - `@Ali_bk_8`: #9579 (2026-12-06 05:11:44 UTC)
 - `@VahidOnline`: #79375 (2026-12-06 04:20:55 UTC)
 - `@iliaen`: #4760 (2026-11-24 14:12:55 UTC)
@@ -18,9 +18,9 @@
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 646m ago
-- `@DidehbanEghtesad`: Last loud alert 5199m ago
-- `@DidebanEterazat`: Last loud alert 39902m ago
+- `@DidebanJang`: Last loud alert 672m ago
+- `@DidehbanEghtesad`: Last loud alert 5225m ago
+- `@DidebanEterazat`: Last loud alert 39929m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
-- `withyashar_29577` -> @DidebanJang (#1407) (📝, 39m ago)
+- *(No active posts in 60m edit/delete window)*
