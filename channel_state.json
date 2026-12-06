@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29584,
-      "last_read_time": "2026-12-06 08:15:28 UTC"
+      "last_read_id": 29586,
+      "last_read_time": "2026-12-06 08:39:45 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 9584,
@@ -26,7 +26,7 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1796544214.7803407,
+    "@DidebanJang": 1796546378.4659307,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
@@ -68,5 +68,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-06T08:22:35.848987+00:00"
+  "updated_at": "2026-12-06T08:48:59.535736+00:00"
 }
