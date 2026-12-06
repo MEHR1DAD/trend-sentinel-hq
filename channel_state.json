@@ -1,16 +1,16 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29627,
-      "last_read_time": "2026-12-06 20:37:39 UTC"
+      "last_read_id": 29630,
+      "last_read_time": "2026-12-06 20:51:41 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9636,
-      "last_read_time": "2026-12-06 20:34:42 UTC"
+      "last_read_id": 9639,
+      "last_read_time": "2026-12-06 21:07:16 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79386,
-      "last_read_time": "2026-12-06 20:37:02 UTC"
+      "last_read_id": 79387,
+      "last_read_time": "2026-12-06 20:44:39 UTC"
     },
     "iliaen": {
       "last_read_id": 4760,
@@ -31,85 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "withyashar_29623": {
-      "target_channel": "@DidehbanEghtesad",
-      "bot_msg_id": 157,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 سنتکام: نیروهای آمریکایی امروز در دریای عمان یک نفتکش تجاری با پرچم آنگولا به نام «M/T Fogas» را پس از بی‌اعتنایی مکرر خدمه به هشدارها و دستورات نیروهای آمریکا، هنگام تلاش برای نقض محاصره دریایی علیه ایران، از کار انداختند. یک هواگرد نظامی آمریکا پس از هشدار به خدمه غیرنظامی، با استفاده از مهمات دقیق به این نفتکش حمله کرد. طبق اعلام سنتکام، هیچ‌یک از خدمه آسیب ندیده‌اند.\n\n🎥 <a href=\"https://t.me/withyashar/29623\">@withyashar</a>\n🎥 <a href=\"https://t.me/Ali_bk_8/9629\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidehbanEghtesad",
-          "bot_msg_id": 157,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 سنتکام: نیروهای آمریکایی امروز در دریای عمان یک نفتکش تجاری با پرچم آنگولا به نام «M/T Fogas» را پس از بی‌اعتنایی مکرر خدمه به هشدارها و دستورات نیروهای آمریکا، هنگام تلاش برای نقض محاصره دریایی علیه ایران، از کار انداختند. یک هواگرد نظامی آمریکا پس از هشدار به خدمه غیرنظامی، با استفاده از مهمات دقیق به این نفتکش حمله کرد. طبق اعلام سنتکام، هیچ‌یک از خدمه آسیب ندیده‌اند.\n\n🎥 <a href=\"https://t.me/withyashar/29623\">@withyashar</a>\n🎥 <a href=\"https://t.me/Ali_bk_8/9629\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29623,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "سنتکام: نیروهای آمریکایی امروز در دریای عمان یک نفتکش تجاری با پرچم آنگولا به نام «M/T Fogas» را پس از بی‌اعتنایی مکرر خدمه به هشدارها و دستورات نیروهای آمریکا، هنگام تلاش برای نقض محاصره دریایی علیه ایران، از کار انداختند. یک هواگرد نظامی آمریکا پس از هشدار به خدمه غیرنظامی، با استفاده از مهمات دقیق به این نفتکش حمله کرد. طبق اعلام سنتکام، هیچ‌یک از خدمه آسیب ندیده‌اند.\n@WarRoom",
-          "output_text": "سنتکام: نیروهای آمریکایی امروز در دریای عمان یک نفتکش تجاری با پرچم آنگولا به نام «M/T Fogas» را پس از بی‌اعتنایی مکرر خدمه به هشدارها و دستورات نیروهای آمریکا، هنگام تلاش برای نقض محاصره دریایی علیه ایران، از کار انداختند. یک هواگرد نظامی آمریکا پس از هشدار به خدمه غیرنظامی، با استفاده از مهمات دقیق به این نفتکش حمله کرد. طبق اعلام سنتکام، هیچ‌یک از خدمه آسیب ندیده‌اند.\n@WarRoom",
-          "last_edit_timestamp": 1796586898.698946
-        },
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9629,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "فرماندهی مرکزی آمریکا از هدف قرار دادن یک کشتی تجاری ایرانی در دریای عمان خبر داد.\n\nU.S. Central Command announces that it targeted an Iranian commercial vessel in the Gulf of Oman.",
-          "output_text": "فرماندهی مرکزی آمریکا از هدف قرار دادن یک کشتی تجاری ایرانی در دریای عمان خبر داد.",
-          "last_edit_timestamp": 1796587707.0
-        }
-      ],
-      "active_text_source": "withyashar_29623",
-      "sent_timestamp": 1796586899.0455475,
-      "source_node": "withyashar",
-      "msg_id": 29623,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "سنتکام: نیروهای آمریکایی امروز در دریای عمان یک نفتکش تجاری با پرچم آنگولا به نام «M/T Fogas» را پس از بی‌اعتنایی مکرر خدمه به هشدارها و دستورات نیروهای آمریکا، هنگام تلاش برای نقض محاصره دریایی علیه ایران، از کار انداختند. یک هواگرد نظامی آمریکا پس از هشدار به خدمه غیرنظامی، با استفاده از مهمات دقیق به این نفتکش حمله کرد. طبق اعلام سنتکام، هیچ‌یک از خدمه آسیب ندیده‌اند.\n@WarRoom",
-      "output_text": "سنتکام: نیروهای آمریکایی امروز در دریای عمان یک نفتکش تجاری با پرچم آنگولا به نام «M/T Fogas» را پس از بی‌اعتنایی مکرر خدمه به هشدارها و دستورات نیروهای آمریکا، هنگام تلاش برای نقض محاصره دریایی علیه ایران، از کار انداختند. یک هواگرد نظامی آمریکا پس از هشدار به خدمه غیرنظامی، با استفاده از مهمات دقیق به این نفتکش حمله کرد. طبق اعلام سنتکام، هیچ‌یک از خدمه آسیب ندیده‌اند.\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796587707.0
-    },
-    "Ali_bk_8_9628": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1425,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 سپاه پاسداران:\n\nیازدهمین پهپاد آمریکایی MQM-170 به تصرف درآمد؛ عملیات جنگ الکترونیک سپاه پاسداران در تنگه هرمز ادامه دارد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9628\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1425,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 سپاه پاسداران:\n\nیازدهمین پهپاد آمریکایی MQM-170 به تصرف درآمد؛ عملیات جنگ الکترونیک سپاه پاسداران در تنگه هرمز ادامه دارد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9628\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9628,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "سپاه پاسداران:\n\nیازدهمین پهپاد آمریکایی MQM-170 به تصرف درآمد؛ عملیات جنگ الکترونیک سپاه پاسداران در تنگه هرمز ادامه دارد.\n\nThe IRGC:\n\nThe eleventh U.S. MQM-170 drone has been seized; the IRGC's electronic warfare operations continue in the Strait of Hormuz.",
-          "output_text": "سپاه پاسداران:\n\nیازدهمین پهپاد آمریکایی MQM-170 به تصرف درآمد؛ عملیات جنگ الکترونیک سپاه پاسداران در تنگه هرمز ادامه دارد.",
-          "last_edit_timestamp": 1796586982.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9628",
-      "sent_timestamp": 1796586960.0374346,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9628,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "سپاه پاسداران:\n\nیازدهمین پهپاد آمریکایی MQM-170 به تصرف درآمد؛ عملیات جنگ الکترونیک سپاه پاسداران در تنگه هرمز ادامه دارد.\n\nThe IRGC:\n\nThe eleventh U.S. MQM-170 drone has been seized; the IRGC's electronic warfare operations continue in the Strait of Hormuz.",
-      "output_text": "سپاه پاسداران:\n\nیازدهمین پهپاد آمریکایی MQM-170 به تصرف درآمد؛ عملیات جنگ الکترونیک سپاه پاسداران در تنگه هرمز ادامه دارد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796586982.0
-    },
     "Ali_bk_8_9633": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1426,
@@ -182,5 +103,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-06T20:41:54.380032+00:00"
+  "updated_at": "2026-12-06T21:08:20.768348+00:00"
 }
