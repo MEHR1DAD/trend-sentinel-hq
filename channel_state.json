@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29586,
-      "last_read_time": "2026-12-06 08:39:45 UTC"
+      "last_read_id": 29587,
+      "last_read_time": "2026-12-06 09:03:50 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9584,
-      "last_read_time": "2026-12-06 07:59:06 UTC"
+      "last_read_id": 9585,
+      "last_read_time": "2026-12-06 08:59:23 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79375,
@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {
-    "withyashar_29583": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1409,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 اصفهان,  انفجار سمت بهارستان , قائمیه شیشه‌ها را شکست\n\n📷 <a href=\"https://t.me/withyashar/29583\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1409,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 اصفهان,  انفجار سمت بهارستان , قائمیه شیشه‌ها را شکست\n\n📷 <a href=\"https://t.me/withyashar/29583\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29583,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "اصفهان,  انفجار سمت بهارستان , قائمیه شیشه‌ها را شکست\n@WarRoom",
-          "output_text": "اصفهان,  انفجار سمت بهارستان , قائمیه شیشه‌ها را شکست\n@WarRoom",
-          "last_edit_timestamp": 1796544214.7803376
-        }
-      ],
-      "active_text_source": "withyashar_29583",
-      "sent_timestamp": 1796544215.1481757,
-      "source_node": "withyashar",
-      "msg_id": 29583,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "اصفهان,  انفجار سمت بهارستان , قائمیه شیشه‌ها را شکست\n@WarRoom",
-      "output_text": "اصفهان,  انفجار سمت بهارستان , قائمیه شیشه‌ها را شکست\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796544197.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-06T08:48:59.535736+00:00"
+  "updated_at": "2026-12-06T09:15:23.873392+00:00"
 }
