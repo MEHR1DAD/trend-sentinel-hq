@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29613,
-      "last_read_time": "2026-12-06 16:42:51 UTC"
+      "last_read_id": 29614,
+      "last_read_time": "2026-12-06 17:11:11 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 9605,
@@ -26,81 +26,11 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1796574364.9558265,
+    "@DidebanJang": 1796576904.9594355,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9602": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1416,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 خبرگزاری فرانسه:\n\nپس از حمله پهپادی به برج الفیصلیه در پایتخت عربستان سعودی، ریاض، دود از این برج به هوا برخاست.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9602\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1416,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 خبرگزاری فرانسه:\n\nپس از حمله پهپادی به برج الفیصلیه در پایتخت عربستان سعودی، ریاض، دود از این برج به هوا برخاست.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9602\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9602,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "خبرگزاری فرانسه:\n\nپس از حمله پهپادی به برج الفیصلیه در پایتخت عربستان سعودی، ریاض، دود از این برج به هوا برخاست.\n\nAFP:\n\nSmoke rises from Al Faisaliah Tower in the Saudi capital Riyadh after it was attacked by a drone.",
-          "output_text": "خبرگزاری فرانسه:\n\nپس از حمله پهپادی به برج الفیصلیه در پایتخت عربستان سعودی، ریاض، دود از این برج به هوا برخاست.",
-          "last_edit_timestamp": 1796574392.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9602",
-      "sent_timestamp": 1796574365.3330514,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9602,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "خبرگزاری فرانسه:\n\nپس از حمله پهپادی به برج الفیصلیه در پایتخت عربستان سعودی، ریاض، دود از این برج به هوا برخاست.\n\nAFP:\n\nSmoke rises from Al Faisaliah Tower in the Saudi capital Riyadh after it was attacked by a drone.",
-      "output_text": "خبرگزاری فرانسه:\n\nپس از حمله پهپادی به برج الفیصلیه در پایتخت عربستان سعودی، ریاض، دود از این برج به هوا برخاست.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796574392.0
-    },
-    "Ali_bk_8_9603": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1417,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 سخنگوی نیروهای مسلح یمن، سرتیپ یحیی سریع:\n\nنیروهای مسلح ما با یاری خداوند، عملیاتی دقیق برای هدف قرار دادن برج الفیصلیه در پایتخت دشمن سعودی، ریاض، انجام دادند. این حمله به لطف خدا مستقیماً به هدف اصابت کرد و خسارات گسترده‌ای به برج وارد کرد. این عملیات در چارچوب پاسخ به تجاوزی صورت می‌گیرد که دشمن جنایتکار سعودی روز گذشته علیه پایتخت، صنعا، انجام داد و در راستای عملی کردن تهدید نیروهای مسلح یمن است.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9603\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1417,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 سخنگوی نیروهای مسلح یمن، سرتیپ یحیی سریع:\n\nنیروهای مسلح ما با یاری خداوند، عملیاتی دقیق برای هدف قرار دادن برج الفیصلیه در پایتخت دشمن سعودی، ریاض، انجام دادند. این حمله به لطف خدا مستقیماً به هدف اصابت کرد و خسارات گسترده‌ای به برج وارد کرد. این عملیات در چارچوب پاسخ به تجاوزی صورت می‌گیرد که دشمن جنایتکار سعودی روز گذشته علیه پایتخت، صنعا، انجام داد و در راستای عملی کردن تهدید نیروهای مسلح یمن است.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9603\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9603,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "سخنگوی نیروهای مسلح یمن، سرتیپ یحیی سریع:\n\nنیروهای مسلح ما با یاری خداوند، عملیاتی دقیق برای هدف قرار دادن برج الفیصلیه در پایتخت دشمن سعودی، ریاض، انجام دادند. این حمله به لطف خدا مستقیماً به هدف اصابت کرد و خسارات گسترده‌ای به برج وارد کرد. این عملیات در چارچوب پاسخ به تجاوزی صورت می‌گیرد که دشمن جنایتکار سعودی روز گذشته علیه پایتخت، صنعا، انجام داد و در راستای عملی کردن تهدید نیروهای مسلح یمن است.\n\nYemeni Armed Forces spokesman Brig. Gen. Yahya Saree:\n\nOur armed forces, with God's help, carried out a precision strike on Al Faisaliah Tower in the Saudi enemy's capital, Riyadh. The strike was direct, thanks be to God, and caused extensive damage to the tower. The operation comes in response to the aggression carried out by the criminal Saudi enemy against the capital Sanaa yesterday, and in fulfilment of the Yemeni armed forces' threat.",
-          "output_text": "سخنگوی نیروهای مسلح یمن، سرتیپ یحیی سریع:\n\nنیروهای مسلح ما با یاری خداوند، عملیاتی دقیق برای هدف قرار دادن برج الفیصلیه در پایتخت دشمن سعودی، ریاض، انجام دادند. این حمله به لطف خدا مستقیماً به هدف اصابت کرد و خسارات گسترده‌ای به برج وارد کرد. این عملیات در چارچوب پاسخ به تجاوزی صورت می‌گیرد که دشمن جنایتکار سعودی روز گذشته علیه پایتخت، صنعا، انجام داد و در راستای عملی کردن تهدید نیروهای مسلح یمن است.",
-          "last_edit_timestamp": 1796574404.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9603",
-      "sent_timestamp": 1796574365.7155194,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9603,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "سخنگوی نیروهای مسلح یمن، سرتیپ یحیی سریع:\n\nنیروهای مسلح ما با یاری خداوند، عملیاتی دقیق برای هدف قرار دادن برج الفیصلیه در پایتخت دشمن سعودی، ریاض، انجام دادند. این حمله به لطف خدا مستقیماً به هدف اصابت کرد و خسارات گسترده‌ای به برج وارد کرد. این عملیات در چارچوب پاسخ به تجاوزی صورت می‌گیرد که دشمن جنایتکار سعودی روز گذشته علیه پایتخت، صنعا، انجام داد و در راستای عملی کردن تهدید نیروهای مسلح یمن است.\n\nYemeni Armed Forces spokesman Brig. Gen. Yahya Saree:\n\nOur armed forces, with God's help, carried out a precision strike on Al Faisaliah Tower in the Saudi enemy's capital, Riyadh. The strike was direct, thanks be to God, and caused extensive damage to the tower. The operation comes in response to the aggression carried out by the criminal Saudi enemy against the capital Sanaa yesterday, and in fulfilment of the Yemeni armed forces' threat.",
-      "output_text": "سخنگوی نیروهای مسلح یمن، سرتیپ یحیی سریع:\n\nنیروهای مسلح ما با یاری خداوند، عملیاتی دقیق برای هدف قرار دادن برج الفیصلیه در پایتخت دشمن سعودی، ریاض، انجام دادند. این حمله به لطف خدا مستقیماً به هدف اصابت کرد و خسارات گسترده‌ای به برج وارد کرد. این عملیات در چارچوب پاسخ به تجاوزی صورت می‌گیرد که دشمن جنایتکار سعودی روز گذشته علیه پایتخت، صنعا، انجام داد و در راستای عملی کردن تهدید نیروهای مسلح یمن است.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796574404.0
-    },
     "Ali_bk_8_9604": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1418,
@@ -135,8 +65,43 @@
       "output_text": "سپاه پاسداران از توقیف دهمین پهپاد آمریکایی از نوع MQM_170 در تنگه هرمز خبر داد که پس از عملیات جنگ الکترونیک، به‌سلامت به زمین نشانده شد.",
       "is_seismic": false,
       "last_edit_timestamp": 1796576387.0
+    },
+    "Ali_bk_8_9606": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1419,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 فعال شدن پدافند هوایی در جاسک ایران.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9606\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1419,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 فعال شدن پدافند هوایی در جاسک ایران.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9606\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9606,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "فعال شدن پدافند هوایی در جاسک ایران.\n\nAir defences activated in Iran's Jask.",
+          "output_text": "فعال شدن پدافند هوایی در جاسک ایران.",
+          "last_edit_timestamp": 1796577019.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9606",
+      "sent_timestamp": 1796576905.4374876,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9606,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "فعال شدن پدافند هوایی در جاسک ایران.\n\nAir defences activated in Iran's Jask.",
+      "output_text": "فعال شدن پدافند هوایی در جاسک ایران.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796577019.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-06T17:06:29.983684+00:00"
+  "updated_at": "2026-12-06T17:32:54.107777+00:00"
 }
