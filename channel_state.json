@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29608,
-      "last_read_time": "2026-12-06 15:10:44 UTC"
+      "last_read_id": 29612,
+      "last_read_time": "2026-12-06 15:58:25 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9599,
-      "last_read_time": "2026-12-06 15:04:38 UTC"
+      "last_read_id": 9601,
+      "last_read_time": "2026-12-06 15:46:05 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79384,
@@ -30,7 +30,42 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_9600": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1415,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 رویترز:\n\nیک پهپاد برج الفیصلیه را در ریاض، پایتخت عربستان سعودی، هدف قرار می‌دهد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9600\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1415,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 رویترز:\n\nیک پهپاد برج الفیصلیه را در ریاض، پایتخت عربستان سعودی، هدف قرار می‌دهد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9600\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9600,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "رویترز:\n\nیک پهپاد برج الفیصلیه را در ریاض، پایتخت عربستان سعودی، هدف قرار می‌دهد.\n\nReuters:\n\nA drone targets Al Faisaliah Tower in Riyadh, the Saudi capital.",
+          "output_text": "رویترز:\n\nیک پهپاد برج الفیصلیه را در ریاض، پایتخت عربستان سعودی، هدف قرار می‌دهد.",
+          "last_edit_timestamp": 1796572061.0217822
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9600",
+      "sent_timestamp": 1796572061.4911993,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9600,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "رویترز:\n\nیک پهپاد برج الفیصلیه را در ریاض، پایتخت عربستان سعودی، هدف قرار می‌دهد.\n\nReuters:\n\nA drone targets Al Faisaliah Tower in Riyadh, the Saudi capital.",
+      "output_text": "رویترز:\n\nیک پهپاد برج الفیصلیه را در ریاض، پایتخت عربستان سعودی، هدف قرار می‌دهد.",
+      "is_seismic": false
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-06T15:11:26.252075+00:00"
+  "updated_at": "2026-12-06T16:13:37.941896+00:00"
 }
