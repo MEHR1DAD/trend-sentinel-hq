@@ -1,16 +1,16 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29625,
-      "last_read_time": "2026-12-06 20:07:29 UTC"
+      "last_read_id": 29627,
+      "last_read_time": "2026-12-06 20:37:39 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9629,
-      "last_read_time": "2026-12-06 19:58:00 UTC"
+      "last_read_id": 9636,
+      "last_read_time": "2026-12-06 20:34:42 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79385,
-      "last_read_time": "2026-12-06 19:40:25 UTC"
+      "last_read_id": 79386,
+      "last_read_time": "2026-12-06 20:37:02 UTC"
     },
     "iliaen": {
       "last_read_id": 4760,
@@ -26,81 +26,11 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1796576904.9594355,
+    "@DidebanJang": 1796588855.5865905,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9620": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1423,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 سپاه پاسداران:\n\nانفجار و آتش‌سوزی در یک نفتکش متخلف در شرق تنگه هرمز؛ اسکورت هوایی آمریکا ناکام ماند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9620\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1423,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 سپاه پاسداران:\n\nانفجار و آتش‌سوزی در یک نفتکش متخلف در شرق تنگه هرمز؛ اسکورت هوایی آمریکا ناکام ماند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9620\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9620,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "سپاه پاسداران:\n\nانفجار و آتش‌سوزی در یک نفتکش متخلف در شرق تنگه هرمز؛ اسکورت هوایی آمریکا ناکام ماند.\n\nThe IRGC:\n\nAn explosion and fire have broken out aboard a noncompliant oil tanker east of the Strait of Hormuz; the U.S. air escort failed.",
-          "output_text": "سپاه پاسداران:\n\nانفجار و آتش‌سوزی در یک نفتکش متخلف در شرق تنگه هرمز؛ اسکورت هوایی آمریکا ناکام ماند.",
-          "last_edit_timestamp": 1796584976.6394632
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9620",
-      "sent_timestamp": 1796584977.025292,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9620,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "سپاه پاسداران:\n\nانفجار و آتش‌سوزی در یک نفتکش متخلف در شرق تنگه هرمز؛ اسکورت هوایی آمریکا ناکام ماند.\n\nThe IRGC:\n\nAn explosion and fire have broken out aboard a noncompliant oil tanker east of the Strait of Hormuz; the U.S. air escort failed.",
-      "output_text": "سپاه پاسداران:\n\nانفجار و آتش‌سوزی در یک نفتکش متخلف در شرق تنگه هرمز؛ اسکورت هوایی آمریکا ناکام ماند.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796584956.0
-    },
-    "withyashar_29620": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1424,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 تیکه سخنگوی گروه تروریستی سپاه به سنتکام: ادعا: قرارگاه خاتم‌الانبیاء ایران اعلام کرده است که جنگنده F-16C آمریکا بر اثر آتش خودیِ یک جنگنده دیگر آمریکایی سرنگون شده است. این ادعا نادرست است. واقعیت: نیروهای آمریکایی حمله‌ای محدود و دقیق علیه یک جنگنده F-16C انجام دادند و بدین ترتیب، توانمندی‌های عملیاتی بی‌رقیب و برتری هوایی خود بر ایران را به نمایش گذاشتند.\n\n📷 <a href=\"https://t.me/withyashar/29620\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1424,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 تیکه سخنگوی گروه تروریستی سپاه به سنتکام: ادعا: قرارگاه خاتم‌الانبیاء ایران اعلام کرده است که جنگنده F-16C آمریکا بر اثر آتش خودیِ یک جنگنده دیگر آمریکایی سرنگون شده است. این ادعا نادرست است. واقعیت: نیروهای آمریکایی حمله‌ای محدود و دقیق علیه یک جنگنده F-16C انجام دادند و بدین ترتیب، توانمندی‌های عملیاتی بی‌رقیب و برتری هوایی خود بر ایران را به نمایش گذاشتند.\n\n📷 <a href=\"https://t.me/withyashar/29620\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29620,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "تیکه سخنگوی گروه تروریستی سپاه به سنتکام:\nادعا: قرارگاه خاتم‌الانبیاء ایران اعلام کرده است که جنگنده F-16C آمریکا بر اثر آتش خودیِ یک جنگنده دیگر آمریکایی سرنگون شده است. این ادعا نادرست است.\nواقعیت: نیروهای آمریکایی حمله‌ای محدود و دقیق علیه یک جنگنده F-16C انجام دادند و بدین ترتیب، توانمندی‌های عملیاتی بی‌رقیب و برتری هوایی خود بر ایران را به نمایش گذاشتند.\n@WarRoom",
-          "output_text": "تیکه سخنگوی گروه تروریستی سپاه به سنتکام:\nادعا: قرارگاه خاتم‌الانبیاء ایران اعلام کرده است که جنگنده F-16C آمریکا بر اثر آتش خودیِ یک جنگنده دیگر آمریکایی سرنگون شده است. این ادعا نادرست است.\nواقعیت: نیروهای آمریکایی حمله‌ای محدود و دقیق علیه یک جنگنده F-16C انجام دادند و بدین ترتیب، توانمندی‌های عملیاتی بی‌رقیب و برتری هوایی خود بر ایران را به نمایش گذاشتند.\n@WarRoom",
-          "last_edit_timestamp": 1796585130.4028754
-        }
-      ],
-      "active_text_source": "withyashar_29620",
-      "sent_timestamp": 1796585130.805473,
-      "source_node": "withyashar",
-      "msg_id": 29620,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "تیکه سخنگوی گروه تروریستی سپاه به سنتکام:\nادعا: قرارگاه خاتم‌الانبیاء ایران اعلام کرده است که جنگنده F-16C آمریکا بر اثر آتش خودیِ یک جنگنده دیگر آمریکایی سرنگون شده است. این ادعا نادرست است.\nواقعیت: نیروهای آمریکایی حمله‌ای محدود و دقیق علیه یک جنگنده F-16C انجام دادند و بدین ترتیب، توانمندی‌های عملیاتی بی‌رقیب و برتری هوایی خود بر ایران را به نمایش گذاشتند.\n@WarRoom",
-      "output_text": "تیکه سخنگوی گروه تروریستی سپاه به سنتکام:\nادعا: قرارگاه خاتم‌الانبیاء ایران اعلام کرده است که جنگنده F-16C آمریکا بر اثر آتش خودیِ یک جنگنده دیگر آمریکایی سرنگون شده است. این ادعا نادرست است.\nواقعیت: نیروهای آمریکایی حمله‌ای محدود و دقیق علیه یک جنگنده F-16C انجام دادند و بدین ترتیب، توانمندی‌های عملیاتی بی‌رقیب و برتری هوایی خود بر ایران را به نمایش گذاشتند.\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796585107.0
-    },
     "withyashar_29623": {
       "target_channel": "@DidehbanEghtesad",
       "bot_msg_id": 157,
@@ -179,15 +109,78 @@
       "output_text": "سپاه پاسداران:\n\nیازدهمین پهپاد آمریکایی MQM-170 به تصرف درآمد؛ عملیات جنگ الکترونیک سپاه پاسداران در تنگه هرمز ادامه دارد.",
       "is_seismic": false,
       "last_edit_timestamp": 1796586982.0
-    }
-  },
-  "pending_translations": {
-    "Ali_bk_8_9622": {
+    },
+    "Ali_bk_8_9633": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1426,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 ارتش ایران از سرنگونی یک پهپاد از نوع MQM-170 در جنوب جزیره قشم خبر داد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9633\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1426,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 ارتش ایران از سرنگونی یک پهپاد از نوع MQM-170 در جنوب جزیره قشم خبر داد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9633\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9633,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "ارتش ایران از سرنگونی یک پهپاد از نوع MQM-170 در جنوب جزیره قشم خبر داد.\n\nThe Iranian army announces that it shot down an MQM-170 drone south of Qeshm Island.",
+          "output_text": "ارتش ایران از سرنگونی یک پهپاد از نوع MQM-170 در جنوب جزیره قشم خبر داد.",
+          "last_edit_timestamp": 1796588949.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9633",
+      "sent_timestamp": 1796588856.1194787,
       "source_node": "Ali_bk_8",
-      "msg_id": 9622,
-      "timestamp": 1796585756.474302,
-      "grouped_id": null
+      "msg_id": 9633,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "ارتش ایران از سرنگونی یک پهپاد از نوع MQM-170 در جنوب جزیره قشم خبر داد.\n\nThe Iranian army announces that it shot down an MQM-170 drone south of Qeshm Island.",
+      "output_text": "ارتش ایران از سرنگونی یک پهپاد از نوع MQM-170 در جنوب جزیره قشم خبر داد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796588949.0
+    },
+    "Ali_bk_8_9634": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1427,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 فرماندهی مرکزی آمریکا:\n\nارزیابی‌های اولیه نشان می‌دهد که یک خلبان آمریکایی که با جنگنده F-16 پرواز می‌کرد، در 4 دسامبر در نتیجه هدف قرار گرفتن اشتباهی توسط یک هواپیمای دیگر آمریکایی، با چتر نجات اجکت کرد. این حادثه پس از چندین تهدید هوایی شامل پهپادها و موشک‌هایی رخ داد که سپاه پاسداران ایران به سمت کشتی‌های تجاری و نیروهای آمریکایی در تنگه هرمز و مناطق اطراف آن شلیک کرده بود.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9634\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1427,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 فرماندهی مرکزی آمریکا:\n\nارزیابی‌های اولیه نشان می‌دهد که یک خلبان آمریکایی که با جنگنده F-16 پرواز می‌کرد، در 4 دسامبر در نتیجه هدف قرار گرفتن اشتباهی توسط یک هواپیمای دیگر آمریکایی، با چتر نجات اجکت کرد. این حادثه پس از چندین تهدید هوایی شامل پهپادها و موشک‌هایی رخ داد که سپاه پاسداران ایران به سمت کشتی‌های تجاری و نیروهای آمریکایی در تنگه هرمز و مناطق اطراف آن شلیک کرده بود.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9634\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9634,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "فرماندهی مرکزی آمریکا:\n\nارزیابی‌های اولیه نشان می‌دهد که یک خلبان آمریکایی که با جنگنده F-16 پرواز می‌کرد، در 4 دسامبر در نتیجه هدف قرار گرفتن اشتباهی توسط یک هواپیمای دیگر آمریکایی، با چتر نجات اجکت کرد. این حادثه پس از چندین تهدید هوایی شامل پهپادها و موشک‌هایی رخ داد که سپاه پاسداران ایران به سمت کشتی‌های تجاری و نیروهای آمریکایی در تنگه هرمز و مناطق اطراف آن شلیک کرده بود.\n\nUS Central Command:\n\nInitial assessments indicate that an American pilot flying an F-16 ejected by parachute on December 4 after being mistakenly targeted by another US aircraft. This followed several aerial threats involving drones and missiles launched by Iran's IRGC toward commercial vessels and US forces in the Strait of Hormuz and its surrounding area.",
+          "output_text": "فرماندهی مرکزی آمریکا:\n\nارزیابی‌های اولیه نشان می‌دهد که یک خلبان آمریکایی که با جنگنده F-16 پرواز می‌کرد، در 4 دسامبر در نتیجه هدف قرار گرفتن اشتباهی توسط یک هواپیمای دیگر آمریکایی، با چتر نجات اجکت کرد. این حادثه پس از چندین تهدید هوایی شامل پهپادها و موشک‌هایی رخ داد که سپاه پاسداران ایران به سمت کشتی‌های تجاری و نیروهای آمریکایی در تنگه هرمز و مناطق اطراف آن شلیک کرده بود.",
+          "last_edit_timestamp": 1796589330.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9634",
+      "sent_timestamp": 1796589282.303546,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9634,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "فرماندهی مرکزی آمریکا:\n\nارزیابی‌های اولیه نشان می‌دهد که یک خلبان آمریکایی که با جنگنده F-16 پرواز می‌کرد، در 4 دسامبر در نتیجه هدف قرار گرفتن اشتباهی توسط یک هواپیمای دیگر آمریکایی، با چتر نجات اجکت کرد. این حادثه پس از چندین تهدید هوایی شامل پهپادها و موشک‌هایی رخ داد که سپاه پاسداران ایران به سمت کشتی‌های تجاری و نیروهای آمریکایی در تنگه هرمز و مناطق اطراف آن شلیک کرده بود.\n\nUS Central Command:\n\nInitial assessments indicate that an American pilot flying an F-16 ejected by parachute on December 4 after being mistakenly targeted by another US aircraft. This followed several aerial threats involving drones and missiles launched by Iran's IRGC toward commercial vessels and US forces in the Strait of Hormuz and its surrounding area.",
+      "output_text": "فرماندهی مرکزی آمریکا:\n\nارزیابی‌های اولیه نشان می‌دهد که یک خلبان آمریکایی که با جنگنده F-16 پرواز می‌کرد، در 4 دسامبر در نتیجه هدف قرار گرفتن اشتباهی توسط یک هواپیمای دیگر آمریکایی، با چتر نجات اجکت کرد. این حادثه پس از چندین تهدید هوایی شامل پهپادها و موشک‌هایی رخ داد که سپاه پاسداران ایران به سمت کشتی‌های تجاری و نیروهای آمریکایی در تنگه هرمز و مناطق اطراف آن شلیک کرده بود.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796589330.0
     }
   },
-  "updated_at": "2026-12-06T20:11:21.749537+00:00"
+  "pending_translations": {},
+  "updated_at": "2026-12-06T20:41:54.380032+00:00"
 }
