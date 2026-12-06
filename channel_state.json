@@ -1,16 +1,16 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29618,
-      "last_read_time": "2026-12-06 19:18:00 UTC"
+      "last_read_id": 29621,
+      "last_read_time": "2026-12-06 19:42:30 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9619,
-      "last_read_time": "2026-12-06 19:14:12 UTC"
+      "last_read_id": 9626,
+      "last_read_time": "2026-12-06 19:39:21 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79384,
-      "last_read_time": "2026-12-06 13:59:26 UTC"
+      "last_read_id": 79385,
+      "last_read_time": "2026-12-06 19:40:25 UTC"
     },
     "iliaen": {
       "last_read_id": 4760,
@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9612": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1421,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 بخشی از خسارات واردشده به یکی از برج‌های پایتخت عربستان سعودی، ریاض، در پی حمله پهپادی از یمن.\n\n📷🎥 <a href=\"https://t.me/Ali_bk_8/9612\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1421,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 بخشی از خسارات واردشده به یکی از برج‌های پایتخت عربستان سعودی، ریاض، در پی حمله پهپادی از یمن.\n\n📷🎥 <a href=\"https://t.me/Ali_bk_8/9612\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9612,
-          "media_icons": "📷🎥",
-          "grouped_id": 14372650037783274,
-          "raw_text": "بخشی از خسارات واردشده به یکی از برج‌های پایتخت عربستان سعودی، ریاض، در پی حمله پهپادی از یمن.\n\nSome of the damage to one of the towers in the Saudi capital, Riyadh, following a drone attack from Yemen.",
-          "output_text": "بخشی از خسارات واردشده به یکی از برج‌های پایتخت عربستان سعودی، ریاض، در پی حمله پهپادی از یمن.",
-          "last_edit_timestamp": 1796581328.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9612",
-      "sent_timestamp": 1796581257.6561978,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9612,
-      "media_icons": "📷🎥",
-      "grouped_id": 14372650037783274,
-      "raw_text": "بخشی از خسارات واردشده به یکی از برج‌های پایتخت عربستان سعودی، ریاض، در پی حمله پهپادی از یمن.\n\nSome of the damage to one of the towers in the Saudi capital, Riyadh, following a drone attack from Yemen.",
-      "output_text": "بخشی از خسارات واردشده به یکی از برج‌های پایتخت عربستان سعودی، ریاض، در پی حمله پهپادی از یمن.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796581328.0
-    },
     "Ali_bk_8_9615": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1422,
@@ -100,8 +65,85 @@
       "output_text": "صدای انفجارهای شدیدی هم‌اکنون در تنگه هرمز شنیده می‌شود.",
       "is_seismic": false,
       "last_edit_timestamp": 1796582855.0
+    },
+    "Ali_bk_8_9620": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1423,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 سپاه پاسداران:\n\nانفجار و آتش‌سوزی در یک نفتکش متخلف در شرق تنگه هرمز؛ اسکورت هوایی آمریکا ناکام ماند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9620\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1423,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 سپاه پاسداران:\n\nانفجار و آتش‌سوزی در یک نفتکش متخلف در شرق تنگه هرمز؛ اسکورت هوایی آمریکا ناکام ماند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9620\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9620,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "سپاه پاسداران:\n\nانفجار و آتش‌سوزی در یک نفتکش متخلف در شرق تنگه هرمز؛ اسکورت هوایی آمریکا ناکام ماند.\n\nThe IRGC:\n\nAn explosion and fire have broken out aboard a noncompliant oil tanker east of the Strait of Hormuz; the U.S. air escort failed.",
+          "output_text": "سپاه پاسداران:\n\nانفجار و آتش‌سوزی در یک نفتکش متخلف در شرق تنگه هرمز؛ اسکورت هوایی آمریکا ناکام ماند.",
+          "last_edit_timestamp": 1796584976.6394632
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9620",
+      "sent_timestamp": 1796584977.025292,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9620,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "سپاه پاسداران:\n\nانفجار و آتش‌سوزی در یک نفتکش متخلف در شرق تنگه هرمز؛ اسکورت هوایی آمریکا ناکام ماند.\n\nThe IRGC:\n\nAn explosion and fire have broken out aboard a noncompliant oil tanker east of the Strait of Hormuz; the U.S. air escort failed.",
+      "output_text": "سپاه پاسداران:\n\nانفجار و آتش‌سوزی در یک نفتکش متخلف در شرق تنگه هرمز؛ اسکورت هوایی آمریکا ناکام ماند.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796584956.0
+    },
+    "withyashar_29620": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1424,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 تیکه سخنگوی گروه تروریستی سپاه به سنتکام: ادعا: قرارگاه خاتم‌الانبیاء ایران اعلام کرده است که جنگنده F-16C آمریکا بر اثر آتش خودیِ یک جنگنده دیگر آمریکایی سرنگون شده است. این ادعا نادرست است. واقعیت: نیروهای آمریکایی حمله‌ای محدود و دقیق علیه یک جنگنده F-16C انجام دادند و بدین ترتیب، توانمندی‌های عملیاتی بی‌رقیب و برتری هوایی خود بر ایران را به نمایش گذاشتند.\n\n📷 <a href=\"https://t.me/withyashar/29620\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1424,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 تیکه سخنگوی گروه تروریستی سپاه به سنتکام: ادعا: قرارگاه خاتم‌الانبیاء ایران اعلام کرده است که جنگنده F-16C آمریکا بر اثر آتش خودیِ یک جنگنده دیگر آمریکایی سرنگون شده است. این ادعا نادرست است. واقعیت: نیروهای آمریکایی حمله‌ای محدود و دقیق علیه یک جنگنده F-16C انجام دادند و بدین ترتیب، توانمندی‌های عملیاتی بی‌رقیب و برتری هوایی خود بر ایران را به نمایش گذاشتند.\n\n📷 <a href=\"https://t.me/withyashar/29620\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 29620,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "تیکه سخنگوی گروه تروریستی سپاه به سنتکام:\nادعا: قرارگاه خاتم‌الانبیاء ایران اعلام کرده است که جنگنده F-16C آمریکا بر اثر آتش خودیِ یک جنگنده دیگر آمریکایی سرنگون شده است. این ادعا نادرست است.\nواقعیت: نیروهای آمریکایی حمله‌ای محدود و دقیق علیه یک جنگنده F-16C انجام دادند و بدین ترتیب، توانمندی‌های عملیاتی بی‌رقیب و برتری هوایی خود بر ایران را به نمایش گذاشتند.\n@WarRoom",
+          "output_text": "تیکه سخنگوی گروه تروریستی سپاه به سنتکام:\nادعا: قرارگاه خاتم‌الانبیاء ایران اعلام کرده است که جنگنده F-16C آمریکا بر اثر آتش خودیِ یک جنگنده دیگر آمریکایی سرنگون شده است. این ادعا نادرست است.\nواقعیت: نیروهای آمریکایی حمله‌ای محدود و دقیق علیه یک جنگنده F-16C انجام دادند و بدین ترتیب، توانمندی‌های عملیاتی بی‌رقیب و برتری هوایی خود بر ایران را به نمایش گذاشتند.\n@WarRoom",
+          "last_edit_timestamp": 1796585130.4028754
+        }
+      ],
+      "active_text_source": "withyashar_29620",
+      "sent_timestamp": 1796585130.805473,
+      "source_node": "withyashar",
+      "msg_id": 29620,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "تیکه سخنگوی گروه تروریستی سپاه به سنتکام:\nادعا: قرارگاه خاتم‌الانبیاء ایران اعلام کرده است که جنگنده F-16C آمریکا بر اثر آتش خودیِ یک جنگنده دیگر آمریکایی سرنگون شده است. این ادعا نادرست است.\nواقعیت: نیروهای آمریکایی حمله‌ای محدود و دقیق علیه یک جنگنده F-16C انجام دادند و بدین ترتیب، توانمندی‌های عملیاتی بی‌رقیب و برتری هوایی خود بر ایران را به نمایش گذاشتند.\n@WarRoom",
+      "output_text": "تیکه سخنگوی گروه تروریستی سپاه به سنتکام:\nادعا: قرارگاه خاتم‌الانبیاء ایران اعلام کرده است که جنگنده F-16C آمریکا بر اثر آتش خودیِ یک جنگنده دیگر آمریکایی سرنگون شده است. این ادعا نادرست است.\nواقعیت: نیروهای آمریکایی حمله‌ای محدود و دقیق علیه یک جنگنده F-16C انجام دادند و بدین ترتیب، توانمندی‌های عملیاتی بی‌رقیب و برتری هوایی خود بر ایران را به نمایش گذاشتند.\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796585107.0
     }
   },
-  "pending_translations": {},
-  "updated_at": "2026-12-06T19:18:32.496125+00:00"
+  "pending_translations": {
+    "Ali_bk_8_9622": {
+      "source_node": "Ali_bk_8",
+      "msg_id": 9622,
+      "timestamp": 1796585756.474302,
+      "grouped_id": null
+    }
+  },
+  "updated_at": "2026-12-06T19:44:56.187682+00:00"
 }
