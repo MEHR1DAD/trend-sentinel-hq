@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29630,
-      "last_read_time": "2026-12-06 20:51:41 UTC"
+      "last_read_id": 29631,
+      "last_read_time": "2026-12-06 21:14:31 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9639,
-      "last_read_time": "2026-12-06 21:07:16 UTC"
+      "last_read_id": 9645,
+      "last_read_time": "2026-12-06 21:24:53 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79387,
@@ -30,78 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_9633": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1426,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 ارتش ایران از سرنگونی یک پهپاد از نوع MQM-170 در جنوب جزیره قشم خبر داد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9633\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1426,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 ارتش ایران از سرنگونی یک پهپاد از نوع MQM-170 در جنوب جزیره قشم خبر داد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9633\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9633,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "ارتش ایران از سرنگونی یک پهپاد از نوع MQM-170 در جنوب جزیره قشم خبر داد.\n\nThe Iranian army announces that it shot down an MQM-170 drone south of Qeshm Island.",
-          "output_text": "ارتش ایران از سرنگونی یک پهپاد از نوع MQM-170 در جنوب جزیره قشم خبر داد.",
-          "last_edit_timestamp": 1796588949.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9633",
-      "sent_timestamp": 1796588856.1194787,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9633,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "ارتش ایران از سرنگونی یک پهپاد از نوع MQM-170 در جنوب جزیره قشم خبر داد.\n\nThe Iranian army announces that it shot down an MQM-170 drone south of Qeshm Island.",
-      "output_text": "ارتش ایران از سرنگونی یک پهپاد از نوع MQM-170 در جنوب جزیره قشم خبر داد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796588949.0
-    },
-    "Ali_bk_8_9634": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1427,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 فرماندهی مرکزی آمریکا:\n\nارزیابی‌های اولیه نشان می‌دهد که یک خلبان آمریکایی که با جنگنده F-16 پرواز می‌کرد، در 4 دسامبر در نتیجه هدف قرار گرفتن اشتباهی توسط یک هواپیمای دیگر آمریکایی، با چتر نجات اجکت کرد. این حادثه پس از چندین تهدید هوایی شامل پهپادها و موشک‌هایی رخ داد که سپاه پاسداران ایران به سمت کشتی‌های تجاری و نیروهای آمریکایی در تنگه هرمز و مناطق اطراف آن شلیک کرده بود.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9634\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1427,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 فرماندهی مرکزی آمریکا:\n\nارزیابی‌های اولیه نشان می‌دهد که یک خلبان آمریکایی که با جنگنده F-16 پرواز می‌کرد، در 4 دسامبر در نتیجه هدف قرار گرفتن اشتباهی توسط یک هواپیمای دیگر آمریکایی، با چتر نجات اجکت کرد. این حادثه پس از چندین تهدید هوایی شامل پهپادها و موشک‌هایی رخ داد که سپاه پاسداران ایران به سمت کشتی‌های تجاری و نیروهای آمریکایی در تنگه هرمز و مناطق اطراف آن شلیک کرده بود.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9634\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9634,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "فرماندهی مرکزی آمریکا:\n\nارزیابی‌های اولیه نشان می‌دهد که یک خلبان آمریکایی که با جنگنده F-16 پرواز می‌کرد، در 4 دسامبر در نتیجه هدف قرار گرفتن اشتباهی توسط یک هواپیمای دیگر آمریکایی، با چتر نجات اجکت کرد. این حادثه پس از چندین تهدید هوایی شامل پهپادها و موشک‌هایی رخ داد که سپاه پاسداران ایران به سمت کشتی‌های تجاری و نیروهای آمریکایی در تنگه هرمز و مناطق اطراف آن شلیک کرده بود.\n\nUS Central Command:\n\nInitial assessments indicate that an American pilot flying an F-16 ejected by parachute on December 4 after being mistakenly targeted by another US aircraft. This followed several aerial threats involving drones and missiles launched by Iran's IRGC toward commercial vessels and US forces in the Strait of Hormuz and its surrounding area.",
-          "output_text": "فرماندهی مرکزی آمریکا:\n\nارزیابی‌های اولیه نشان می‌دهد که یک خلبان آمریکایی که با جنگنده F-16 پرواز می‌کرد، در 4 دسامبر در نتیجه هدف قرار گرفتن اشتباهی توسط یک هواپیمای دیگر آمریکایی، با چتر نجات اجکت کرد. این حادثه پس از چندین تهدید هوایی شامل پهپادها و موشک‌هایی رخ داد که سپاه پاسداران ایران به سمت کشتی‌های تجاری و نیروهای آمریکایی در تنگه هرمز و مناطق اطراف آن شلیک کرده بود.",
-          "last_edit_timestamp": 1796589330.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9634",
-      "sent_timestamp": 1796589282.303546,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9634,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "فرماندهی مرکزی آمریکا:\n\nارزیابی‌های اولیه نشان می‌دهد که یک خلبان آمریکایی که با جنگنده F-16 پرواز می‌کرد، در 4 دسامبر در نتیجه هدف قرار گرفتن اشتباهی توسط یک هواپیمای دیگر آمریکایی، با چتر نجات اجکت کرد. این حادثه پس از چندین تهدید هوایی شامل پهپادها و موشک‌هایی رخ داد که سپاه پاسداران ایران به سمت کشتی‌های تجاری و نیروهای آمریکایی در تنگه هرمز و مناطق اطراف آن شلیک کرده بود.\n\nUS Central Command:\n\nInitial assessments indicate that an American pilot flying an F-16 ejected by parachute on December 4 after being mistakenly targeted by another US aircraft. This followed several aerial threats involving drones and missiles launched by Iran's IRGC toward commercial vessels and US forces in the Strait of Hormuz and its surrounding area.",
-      "output_text": "فرماندهی مرکزی آمریکا:\n\nارزیابی‌های اولیه نشان می‌دهد که یک خلبان آمریکایی که با جنگنده F-16 پرواز می‌کرد، در 4 دسامبر در نتیجه هدف قرار گرفتن اشتباهی توسط یک هواپیمای دیگر آمریکایی، با چتر نجات اجکت کرد. این حادثه پس از چندین تهدید هوایی شامل پهپادها و موشک‌هایی رخ داد که سپاه پاسداران ایران به سمت کشتی‌های تجاری و نیروهای آمریکایی در تنگه هرمز و مناطق اطراف آن شلیک کرده بود.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796589330.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-06T21:08:20.768348+00:00"
+  "updated_at": "2026-12-06T21:34:48.753789+00:00"
 }
