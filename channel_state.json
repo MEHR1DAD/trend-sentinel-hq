@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29617,
-      "last_read_time": "2026-12-06 18:42:26 UTC"
+      "last_read_id": 29618,
+      "last_read_time": "2026-12-06 19:18:00 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9615,
-      "last_read_time": "2026-12-06 18:46:53 UTC"
+      "last_read_id": 9619,
+      "last_read_time": "2026-12-06 19:14:12 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79384,
@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9611": {
-      "target_channel": "@DidehbanEghtesad",
-      "bot_msg_id": 156,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 ارتش ایران از وقوع آتش‌سوزی در یک نفتکش متخلف در غرب دریای عمان خبر داد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9611\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidehbanEghtesad",
-          "bot_msg_id": 156,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 ارتش ایران از وقوع آتش‌سوزی در یک نفتکش متخلف در غرب دریای عمان خبر داد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9611\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9611,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "ارتش ایران از وقوع آتش‌سوزی در یک نفتکش متخلف در غرب دریای عمان خبر داد.\n\nThe Iranian army announces that a fire has broken out aboard a noncompliant oil tanker west of the Sea of Oman.",
-          "output_text": "ارتش ایران از وقوع آتش‌سوزی در یک نفتکش متخلف در غرب دریای عمان خبر داد.",
-          "last_edit_timestamp": 1796580994.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9611",
-      "sent_timestamp": 1796580982.7136223,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9611,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "ارتش ایران از وقوع آتش‌سوزی در یک نفتکش متخلف در غرب دریای عمان خبر داد.\n\nThe Iranian army announces that a fire has broken out aboard a noncompliant oil tanker west of the Sea of Oman.",
-      "output_text": "ارتش ایران از وقوع آتش‌سوزی در یک نفتکش متخلف در غرب دریای عمان خبر داد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796580994.0
-    },
     "Ali_bk_8_9612": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1421,
@@ -138,5 +103,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-06T18:52:05.809784+00:00"
+  "updated_at": "2026-12-06T19:18:32.496125+00:00"
 }
