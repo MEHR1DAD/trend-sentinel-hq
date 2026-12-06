@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29592,
-      "last_read_time": "2026-12-06 11:02:05 UTC"
+      "last_read_id": 29594,
+      "last_read_time": "2026-12-06 12:15:25 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 9592,
@@ -31,13 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {},
-  "pending_translations": {
-    "Ali_bk_8_9590": {
-      "source_node": "Ali_bk_8",
-      "msg_id": 9590,
-      "timestamp": 1796556009.3095987,
-      "grouped_id": null
-    }
-  },
-  "updated_at": "2026-12-06T12:06:20.717051+00:00"
+  "pending_translations": {},
+  "updated_at": "2026-12-06T12:32:48.355083+00:00"
 }
