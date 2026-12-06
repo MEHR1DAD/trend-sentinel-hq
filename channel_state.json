@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29634,
-      "last_read_time": "2026-12-06 21:52:33 UTC"
+      "last_read_id": 29636,
+      "last_read_time": "2026-12-06 22:23:57 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9646,
-      "last_read_time": "2026-12-06 21:42:32 UTC"
+      "last_read_id": 9649,
+      "last_read_time": "2026-12-06 22:07:49 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79387,
@@ -30,7 +30,42 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_9647": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1428,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9647\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1428,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9647\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9647,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\nMissiles are being launched toward noncompliant ships in the Strait of Hormuz now.",
+          "output_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.",
+          "last_edit_timestamp": 1796594626.2325747
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9647",
+      "sent_timestamp": 1796594626.7871013,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9647,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\nMissiles are being launched toward noncompliant ships in the Strait of Hormuz now.",
+      "output_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.",
+      "is_seismic": false
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-06T22:01:12.506936+00:00"
+  "updated_at": "2026-12-06T22:27:45.189706+00:00"
 }
