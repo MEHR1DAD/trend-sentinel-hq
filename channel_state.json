@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_9580": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1408,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 عربستان سعودی اعلام کرد پایتخت این کشور، ریاض، هدف حمله پهپادهایی قرار گرفته که از یمن به پرواز درآمده‌اند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9580\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1408,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 عربستان سعودی اعلام کرد پایتخت این کشور، ریاض، هدف حمله پهپادهایی قرار گرفته که از یمن به پرواز درآمده‌اند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9580\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9580,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "عربستان سعودی اعلام کرد پایتخت این کشور، ریاض، هدف حمله پهپادهایی قرار گرفته که از یمن به پرواز درآمده‌اند.\n\nSaudi Arabia announces that its capital, Riyadh, has come under attack by drones launched from Yemen.",
+          "output_text": "عربستان سعودی اعلام کرد پایتخت این کشور، ریاض، هدف حمله پهپادهایی قرار گرفته که از یمن به پرواز درآمده‌اند.",
+          "last_edit_timestamp": 1796540300.865043
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9580",
+      "sent_timestamp": 1796540301.3772447,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9580,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "عربستان سعودی اعلام کرد پایتخت این کشور، ریاض، هدف حمله پهپادهایی قرار گرفته که از یمن به پرواز درآمده‌اند.\n\nSaudi Arabia announces that its capital, Riyadh, has come under attack by drones launched from Yemen.",
+      "output_text": "عربستان سعودی اعلام کرد پایتخت این کشور، ریاض، هدف حمله پهپادهایی قرار گرفته که از یمن به پرواز درآمده‌اند.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796540292.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-06T06:36:54.415345+00:00"
+  "updated_at": "2026-12-06T07:03:19.374393+00:00"
 }
