@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29665,
-      "last_read_time": "2026-12-07 12:39:12 UTC"
+      "last_read_id": 29669,
+      "last_read_time": "2026-12-07 13:48:30 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9661,
-      "last_read_time": "2026-12-07 12:58:56 UTC"
+      "last_read_id": 9665,
+      "last_read_time": "2026-12-07 13:32:03 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79387,
@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "withyashar_29665": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1432,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 فعالیت چند دقیقه ای پدافند نیرو دریایی سپاه بوشهر, صدای انفجار و سپس خارج شدن چند قایق\n\n🎥 <a href=\"https://t.me/withyashar/29665\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1432,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 فعالیت چند دقیقه ای پدافند نیرو دریایی سپاه بوشهر, صدای انفجار و سپس خارج شدن چند قایق\n\n🎥 <a href=\"https://t.me/withyashar/29665\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29665,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "فعالیت چند دقیقه ای پدافند نیرو دریایی سپاه بوشهر, صدای انفجار و سپس خارج شدن چند قایق\n@WarRoom",
-          "output_text": "فعالیت چند دقیقه ای پدافند نیرو دریایی سپاه بوشهر, صدای انفجار و سپس خارج شدن چند قایق\n@WarRoom",
-          "last_edit_timestamp": 1796647167.6089377
-        }
-      ],
-      "active_text_source": "withyashar_29665",
-      "sent_timestamp": 1796647168.5585668,
-      "source_node": "withyashar",
-      "msg_id": 29665,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "فعالیت چند دقیقه ای پدافند نیرو دریایی سپاه بوشهر, صدای انفجار و سپس خارج شدن چند قایق\n@WarRoom",
-      "output_text": "فعالیت چند دقیقه ای پدافند نیرو دریایی سپاه بوشهر, صدای انفجار و سپس خارج شدن چند قایق\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796647162.0
-    },
     "Ali_bk_8_9661": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1433,
@@ -110,5 +75,5 @@
       "grouped_id": null
     }
   },
-  "updated_at": "2026-12-07T13:26:09.649813+00:00"
+  "updated_at": "2026-12-07T13:52:34.108305+00:00"
 }
