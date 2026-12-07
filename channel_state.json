@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29651,
-      "last_read_time": "2026-12-07 08:23:39 UTC"
+      "last_read_id": 29653,
+      "last_read_time": "2026-12-07 09:22:11 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9653,
-      "last_read_time": "2026-12-07 08:39:55 UTC"
+      "last_read_id": 9654,
+      "last_read_time": "2026-12-07 09:03:31 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79387,
@@ -30,78 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {
-    "withyashar_29647": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1429,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 گزارش های زیاد از شنیده شدن صدای انفجار بزرگ در بندر‌عباس (مهماته حتما)\n\n📝 <a href=\"https://t.me/withyashar/29647\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1429,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 گزارش های زیاد از شنیده شدن صدای انفجار بزرگ در بندر‌عباس (مهماته حتما)\n\n📝 <a href=\"https://t.me/withyashar/29647\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29647,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "گزارش های زیاد از شنیده شدن صدای انفجار بزرگ در بندر‌عباس (مهماته حتما)\n@WarRoom",
-          "output_text": "گزارش های زیاد از شنیده شدن صدای انفجار بزرگ در بندر‌عباس (مهماته حتما)\n@WarRoom",
-          "last_edit_timestamp": 1796630439.2608202
-        }
-      ],
-      "active_text_source": "withyashar_29647",
-      "sent_timestamp": 1796630439.8553514,
-      "source_node": "withyashar",
-      "msg_id": 29647,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "گزارش های زیاد از شنیده شدن صدای انفجار بزرگ در بندر‌عباس (مهماته حتما)\n@WarRoom",
-      "output_text": "گزارش های زیاد از شنیده شدن صدای انفجار بزرگ در بندر‌عباس (مهماته حتما)\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796630436.0
-    },
-    "Ali_bk_8_9652": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1430,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 هم‌اکنون دو موشک به سمت تنگه هرمز شلیک شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9652\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1430,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 هم‌اکنون دو موشک به سمت تنگه هرمز شلیک شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9652\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9652,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "هم‌اکنون دو موشک به سمت تنگه هرمز شلیک شد.\n\nTwo missiles launched toward the Strait of Hormuz now.",
-          "output_text": "هم‌اکنون دو موشک به سمت تنگه هرمز شلیک شد.",
-          "last_edit_timestamp": 1796630781.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9652",
-      "sent_timestamp": 1796630773.796818,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9652,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "هم‌اکنون دو موشک به سمت تنگه هرمز شلیک شد.\n\nTwo missiles launched toward the Strait of Hormuz now.",
-      "output_text": "هم‌اکنون دو موشک به سمت تنگه هرمز شلیک شد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796630781.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-07T09:00:31.326541+00:00"
+  "updated_at": "2026-12-07T09:26:57.974309+00:00"
 }
