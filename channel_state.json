@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-07 12:39:12 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9660,
-      "last_read_time": "2026-12-07 12:58:00 UTC"
+      "last_read_id": 9661,
+      "last_read_time": "2026-12-07 12:58:56 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79387,
@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9659": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1431,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 هم‌اکنون یک موشک ایرانی به سمت تنگه هرمز شلیک شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9659\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1431,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 هم‌اکنون یک موشک ایرانی به سمت تنگه هرمز شلیک شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9659\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9659,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "هم‌اکنون یک موشک ایرانی به سمت تنگه هرمز شلیک شد.\n\nAn Iranian missile launched toward the Strait of Hormuz now.",
-          "output_text": "هم‌اکنون یک موشک ایرانی به سمت تنگه هرمز شلیک شد.",
-          "last_edit_timestamp": 1796645400.434597
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9659",
-      "sent_timestamp": 1796645400.988434,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9659,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "هم‌اکنون یک موشک ایرانی به سمت تنگه هرمز شلیک شد.\n\nAn Iranian missile launched toward the Strait of Hormuz now.",
-      "output_text": "هم‌اکنون یک موشک ایرانی به سمت تنگه هرمز شلیک شد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796645400.0
-    },
     "withyashar_29665": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1432,
@@ -100,6 +65,41 @@
       "output_text": "فعالیت چند دقیقه ای پدافند نیرو دریایی سپاه بوشهر, صدای انفجار و سپس خارج شدن چند قایق\n@WarRoom",
       "is_seismic": false,
       "last_edit_timestamp": 1796647162.0
+    },
+    "Ali_bk_8_9661": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1433,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 صدای انفجارهایی هم‌اکنون در تنگه هرمز شنیده می‌شود.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9661\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1433,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 صدای انفجارهایی هم‌اکنون در تنگه هرمز شنیده می‌شود.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9661\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9661,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "صدای انفجارهایی هم‌اکنون در تنگه هرمز شنیده می‌شود.\n\nExplosions heard in the Strait of Hormuz now.",
+          "output_text": "صدای انفجارهایی هم‌اکنون در تنگه هرمز شنیده می‌شود.",
+          "last_edit_timestamp": 1796648458.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9661",
+      "sent_timestamp": 1796648411.33426,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9661,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "صدای انفجارهایی هم‌اکنون در تنگه هرمز شنیده می‌شود.\n\nExplosions heard in the Strait of Hormuz now.",
+      "output_text": "صدای انفجارهایی هم‌اکنون در تنگه هرمز شنیده می‌شود.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796648458.0
     }
   },
   "pending_translations": {
@@ -110,5 +110,5 @@
       "grouped_id": null
     }
   },
-  "updated_at": "2026-12-07T12:58:27.704853+00:00"
+  "updated_at": "2026-12-07T13:26:09.649813+00:00"
 }
