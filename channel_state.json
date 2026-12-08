@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-08 19:36:56 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9748,
-      "last_read_time": "2026-12-08 21:01:08 UTC"
+      "last_read_id": 9749,
+      "last_read_time": "2026-12-08 21:25:09 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79407,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_9749": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1447,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 شلیک موشک به سمت کشتی‌های متخلف و شنیده شدن صدای انفجارها در تنگه هرمز در این لحظه.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9749\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1447,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 شلیک موشک به سمت کشتی‌های متخلف و شنیده شدن صدای انفجارها در تنگه هرمز در این لحظه.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9749\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9749,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "شلیک موشک به سمت کشتی‌های متخلف و شنیده شدن صدای انفجارها در تنگه هرمز در این لحظه.\n\nMissiles launched toward noncompliant ships, with explosions heard in the Strait of Hormuz now.",
+          "output_text": "شلیک موشک به سمت کشتی‌های متخلف و شنیده شدن صدای انفجارها در تنگه هرمز در این لحظه.",
+          "last_edit_timestamp": 1796765203.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9749",
+      "sent_timestamp": 1796765127.054191,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9749,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "شلیک موشک به سمت کشتی‌های متخلف و شنیده شدن صدای انفجارها در تنگه هرمز در این لحظه.\n\nMissiles launched toward noncompliant ships, with explosions heard in the Strait of Hormuz now.",
+      "output_text": "شلیک موشک به سمت کشتی‌های متخلف و شنیده شدن صدای انفجارها در تنگه هرمز در این لحظه.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796765203.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-08T21:24:58.738788+00:00"
+  "updated_at": "2026-12-08T21:51:24.921274+00:00"
 }
