@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29740,
-      "last_read_time": "2026-12-08 18:45:00 UTC"
+      "last_read_id": 29743,
+      "last_read_time": "2026-12-08 19:36:56 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9741,
-      "last_read_time": "2026-12-08 18:55:42 UTC"
+      "last_read_id": 9745,
+      "last_read_time": "2026-12-08 19:26:56 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79407,
@@ -31,74 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9730": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1444,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 سپاه پاسداران تصاویری منتشر کرد که انفجار دو نفتکش متخلف در شرق تنگه هرمز را مستند می‌کند.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9730\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1444,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 سپاه پاسداران تصاویری منتشر کرد که انفجار دو نفتکش متخلف در شرق تنگه هرمز را مستند می‌کند.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9730\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9730,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "سپاه پاسداران تصاویری منتشر کرد که انفجار دو نفتکش متخلف در شرق تنگه هرمز را مستند می‌کند.\n\nThe IRGC releases footage documenting the explosion of two noncompliant oil tankers east of the Strait of Hormuz.",
-          "output_text": "سپاه پاسداران تصاویری منتشر کرد که انفجار دو نفتکش متخلف در شرق تنگه هرمز را مستند می‌کند.",
-          "last_edit_timestamp": 1796754013.9495213
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9730",
-      "sent_timestamp": 1796754014.5263052,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9730,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "سپاه پاسداران تصاویری منتشر کرد که انفجار دو نفتکش متخلف در شرق تنگه هرمز را مستند می‌کند.\n\nThe IRGC releases footage documenting the explosion of two noncompliant oil tankers east of the Strait of Hormuz.",
-      "output_text": "سپاه پاسداران تصاویری منتشر کرد که انفجار دو نفتکش متخلف در شرق تنگه هرمز را مستند می‌کند.",
-      "is_seismic": false
-    },
-    "Ali_bk_8_9736": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1445,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 شلیک موشک از ایران به سمت کشتی‌های متخلف و شنیده شدن صدای انفجارها در تنگه هرمز.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9736\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1445,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 شلیک موشک از ایران به سمت کشتی‌های متخلف و شنیده شدن صدای انفجارها در تنگه هرمز.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9736\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9736,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "شلیک موشک از ایران به سمت کشتی‌های متخلف و شنیده شدن صدای انفجارها در تنگه هرمز.\n\nMissiles launched from Iran toward noncompliant ships, with explosions heard in the Strait of Hormuz.",
-          "output_text": "شلیک موشک از ایران به سمت کشتی‌های متخلف و شنیده شدن صدای انفجارها در تنگه هرمز.",
-          "last_edit_timestamp": 1796754014.6042154
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9736",
-      "sent_timestamp": 1796754015.1187978,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9736,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "شلیک موشک از ایران به سمت کشتی‌های متخلف و شنیده شدن صدای انفجارها در تنگه هرمز.\n\nMissiles launched from Iran toward noncompliant ships, with explosions heard in the Strait of Hormuz.",
-      "output_text": "شلیک موشک از ایران به سمت کشتی‌های متخلف و شنیده شدن صدای انفجارها در تنگه هرمز.",
-      "is_seismic": false
-    },
     "Ali_bk_8_9741": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1446,
@@ -136,5 +68,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-08T19:12:38.666968+00:00"
+  "updated_at": "2026-12-08T19:39:13.023593+00:00"
 }
