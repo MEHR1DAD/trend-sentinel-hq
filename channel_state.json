@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-08 19:36:56 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9761,
-      "last_read_time": "2026-12-08 23:07:53 UTC"
+      "last_read_id": 9762,
+      "last_read_time": "2026-12-08 23:24:21 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79407,
@@ -30,147 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_9752": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1449,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 حمله یمن در حال هدف قرار دادن پایتخت عربستان است.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9752\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1449,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 حمله یمن در حال هدف قرار دادن پایتخت عربستان است.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9752\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9752,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "حمله یمن در حال هدف قرار دادن پایتخت عربستان است.\n\nA Yemeni attack is targeting the Saudi capital now.",
-          "output_text": "حمله یمن در حال هدف قرار دادن پایتخت عربستان است.",
-          "last_edit_timestamp": 1796768248.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9752",
-      "sent_timestamp": 1796768189.137075,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9752,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "حمله یمن در حال هدف قرار دادن پایتخت عربستان است.\n\nA Yemeni attack is targeting the Saudi capital now.",
-      "output_text": "حمله یمن در حال هدف قرار دادن پایتخت عربستان است.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796768248.0
-    },
-    "Ali_bk_8_9753": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1450,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 صدای یک انفجار مهیب در ریاض شنیده می‌شود.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9753\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1450,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 صدای یک انفجار مهیب در ریاض شنیده می‌شود.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9753\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9753,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "صدای یک انفجار مهیب در ریاض شنیده می‌شود.\n\nA massive explosion is heard in Riyadh.",
-          "output_text": "صدای یک انفجار مهیب در ریاض شنیده می‌شود.",
-          "last_edit_timestamp": 1796768625.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9753",
-      "sent_timestamp": 1796768329.7146382,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9753,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "صدای یک انفجار مهیب در ریاض شنیده می‌شود.\n\nA massive explosion is heard in Riyadh.",
-      "output_text": "صدای یک انفجار مهیب در ریاض شنیده می‌شود.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796768625.0
-    },
-    "Ali_bk_8_9756": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1451,
-      "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 منابع ما تأیید می‌کنند که هم‌اکنون صدای چهارمین انفجار در پایتخت عربستان سعودی، ریاض، شنیده شده است.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9756\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1451,
-          "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 منابع ما تأیید می‌کنند که هم‌اکنون صدای چهارمین انفجار در پایتخت عربستان سعودی، ریاض، شنیده شده است.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9756\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9756,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "منابع ما تأیید می‌کنند که هم‌اکنون صدای چهارمین انفجار در پایتخت عربستان سعودی، ریاض، شنیده شده است.\n\nOur sources confirm that a fourth explosion has been heard in the Saudi capital, Riyadh, now.",
-          "output_text": "منابع ما تأیید می‌کنند که هم‌اکنون صدای چهارمین انفجار در پایتخت عربستان سعودی، ریاض، شنیده شده است.",
-          "last_edit_timestamp": 1796768602.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9756",
-      "sent_timestamp": 1796768595.3270335,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9756,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "منابع ما تأیید می‌کنند که هم‌اکنون صدای چهارمین انفجار در پایتخت عربستان سعودی، ریاض، شنیده شده است.\n\nOur sources confirm that a fourth explosion has been heard in the Saudi capital, Riyadh, now.",
-      "output_text": "منابع ما تأیید می‌کنند که هم‌اکنون صدای چهارمین انفجار در پایتخت عربستان سعودی، ریاض، شنیده شده است.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796768602.0
-    },
-    "Ali_bk_8_9754": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1452,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 تصاویری از شلیک موشک‌های پدافند هوایی در آسمان پایتخت عربستان سعودی، ریاض.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9754\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1452,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 تصاویری از شلیک موشک‌های پدافند هوایی در آسمان پایتخت عربستان سعودی، ریاض.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9754\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9754,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "تصاویری از شلیک موشک‌های پدافند هوایی در آسمان پایتخت عربستان سعودی، ریاض.\n\nFootage of air defense missiles being launched over the Saudi capital, Riyadh.",
-          "output_text": "تصاویری از شلیک موشک‌های پدافند هوایی در آسمان پایتخت عربستان سعودی، ریاض.",
-          "last_edit_timestamp": 1796769056.1284997
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9754",
-      "sent_timestamp": 1796769056.7646427,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9754,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "تصاویری از شلیک موشک‌های پدافند هوایی در آسمان پایتخت عربستان سعودی، ریاض.\n\nFootage of air defense missiles being launched over the Saudi capital, Riyadh.",
-      "output_text": "تصاویری از شلیک موشک‌های پدافند هوایی در آسمان پایتخت عربستان سعودی، ریاض.",
-      "is_seismic": false
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {
     "Ali_bk_8_9759": {
       "source_node": "Ali_bk_8",
@@ -179,5 +39,5 @@
       "grouped_id": null
     }
   },
-  "updated_at": "2026-12-08T23:10:38.753127+00:00"
+  "updated_at": "2026-12-08T23:37:02.236370+00:00"
 }
