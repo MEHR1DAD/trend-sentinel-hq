@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29734,
-      "last_read_time": "2026-12-08 16:44:05 UTC"
+      "last_read_id": 29735,
+      "last_read_time": "2026-12-08 17:08:36 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9726,
-      "last_read_time": "2026-12-08 16:55:12 UTC"
+      "last_read_id": 9729,
+      "last_read_time": "2026-12-08 17:19:58 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79407,
@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9719": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1441,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 نیروی دریایی ایران از وقوع آتش‌سوزی در یک نفتکش در شرق تنگه هرمز خبر داد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9719\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1441,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 نیروی دریایی ایران از وقوع آتش‌سوزی در یک نفتکش در شرق تنگه هرمز خبر داد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9719\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9719,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "نیروی دریایی ایران از وقوع آتش‌سوزی در یک نفتکش در شرق تنگه هرمز خبر داد.\n\nThe Iranian Navy announces that a fire has broken out aboard an oil tanker east of the Strait of Hormuz.",
-          "output_text": "نیروی دریایی ایران از وقوع آتش‌سوزی در یک نفتکش در شرق تنگه هرمز خبر داد.",
-          "last_edit_timestamp": 1796745794.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9719",
-      "sent_timestamp": 1796745752.1789072,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9719,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "نیروی دریایی ایران از وقوع آتش‌سوزی در یک نفتکش در شرق تنگه هرمز خبر داد.\n\nThe Iranian Navy announces that a fire has broken out aboard an oil tanker east of the Strait of Hormuz.",
-      "output_text": "نیروی دریایی ایران از وقوع آتش‌سوزی در یک نفتکش در شرق تنگه هرمز خبر داد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796745794.0
-    },
     "VahidOnline_79407": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1442,
@@ -135,8 +100,43 @@
       "output_text": "تظاهرات حامیان مقاومت در بیروت، پایتخت لبنان، آغاز شد.",
       "is_seismic": false,
       "last_edit_timestamp": 1796748481.0
+    },
+    "Ali_bk_8_9727": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1443,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 سپاه پاسداران از انفجار و آتش‌سوزی دو نفتکش در شرق تنگه هرمز در پی برخورد آن‌ها با مین‌های دریایی خبر داد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9727\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1443,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 سپاه پاسداران از انفجار و آتش‌سوزی دو نفتکش در شرق تنگه هرمز در پی برخورد آن‌ها با مین‌های دریایی خبر داد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9727\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9727,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "سپاه پاسداران از انفجار و آتش‌سوزی دو نفتکش در شرق تنگه هرمز در پی برخورد آن‌ها با مین‌های دریایی خبر داد.\n\nThe IRGC announces that two oil tankers exploded and caught fire east of the Strait of Hormuz after striking naval mines.",
+          "output_text": "سپاه پاسداران از انفجار و آتش‌سوزی دو نفتکش در شرق تنگه هرمز در پی برخورد آن‌ها با مین‌های دریایی خبر داد.",
+          "last_edit_timestamp": 1796749468.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9727",
+      "sent_timestamp": 1796749427.1510196,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9727,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "سپاه پاسداران از انفجار و آتش‌سوزی دو نفتکش در شرق تنگه هرمز در پی برخورد آن‌ها با مین‌های دریایی خبر داد.\n\nThe IRGC announces that two oil tankers exploded and caught fire east of the Strait of Hormuz after striking naval mines.",
+      "output_text": "سپاه پاسداران از انفجار و آتش‌سوزی دو نفتکش در شرق تنگه هرمز در پی برخورد آن‌ها با مین‌های دریایی خبر داد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796749468.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-08T16:57:40.008378+00:00"
+  "updated_at": "2026-12-08T17:24:07.137173+00:00"
 }
