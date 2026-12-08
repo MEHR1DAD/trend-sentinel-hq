@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-08 18:45:00 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9740,
-      "last_read_time": "2026-12-08 18:40:15 UTC"
+      "last_read_id": 9741,
+      "last_read_time": "2026-12-08 18:55:42 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79407,
@@ -98,8 +98,43 @@
       "raw_text": "شلیک موشک از ایران به سمت کشتی‌های متخلف و شنیده شدن صدای انفجارها در تنگه هرمز.\n\nMissiles launched from Iran toward noncompliant ships, with explosions heard in the Strait of Hormuz.",
       "output_text": "شلیک موشک از ایران به سمت کشتی‌های متخلف و شنیده شدن صدای انفجارها در تنگه هرمز.",
       "is_seismic": false
+    },
+    "Ali_bk_8_9741": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1446,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 پهپادهای ایرانی به‌سمت تنگه هرمز حرکت می‌کنند.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9741\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1446,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 پهپادهای ایرانی به‌سمت تنگه هرمز حرکت می‌کنند.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9741\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9741,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "پهپادهای ایرانی به‌سمت تنگه هرمز حرکت می‌کنند.\n\nIranian drones head towards the Strait of Hormuz.",
+          "output_text": "پهپادهای ایرانی به‌سمت تنگه هرمز حرکت می‌کنند.",
+          "last_edit_timestamp": 1796756193.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9741",
+      "sent_timestamp": 1796756173.1880507,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9741,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "پهپادهای ایرانی به‌سمت تنگه هرمز حرکت می‌کنند.\n\nIranian drones head towards the Strait of Hormuz.",
+      "output_text": "پهپادهای ایرانی به‌سمت تنگه هرمز حرکت می‌کنند.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796756193.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-08T18:46:10.804595+00:00"
+  "updated_at": "2026-12-08T19:12:38.666968+00:00"
 }
