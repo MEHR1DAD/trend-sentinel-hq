@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "withyashar_29754": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1454,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 انفجار شدید ، نجف آباد اصفهان\n\n📷 <a href=\"https://t.me/withyashar/29754\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1454,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 انفجار شدید ، نجف آباد اصفهان\n\n📷 <a href=\"https://t.me/withyashar/29754\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29754,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "انفجار شدید ، نجف آباد اصفهان\n@WarRoom",
-          "output_text": "انفجار شدید ، نجف آباد اصفهان\n@WarRoom",
-          "last_edit_timestamp": 1796807888.5347798
-        }
-      ],
-      "active_text_source": "withyashar_29754",
-      "sent_timestamp": 1796807889.15065,
-      "source_node": "withyashar",
-      "msg_id": 29754,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "انفجار شدید ، نجف آباد اصفهان\n@WarRoom",
-      "output_text": "انفجار شدید ، نجف آباد اصفهان\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796807839.0
-    },
     "Ali_bk_8_9811": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1455,
@@ -103,5 +68,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-09T10:14:57.976822+00:00"
+  "updated_at": "2026-12-09T10:41:28.029072+00:00"
 }
