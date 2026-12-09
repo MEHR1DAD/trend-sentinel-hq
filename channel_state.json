@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29756,
-      "last_read_time": "2026-12-09 09:58:54 UTC"
+      "last_read_id": 29757,
+      "last_read_time": "2026-12-09 11:01:04 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9811,
-      "last_read_time": "2026-12-09 10:02:40 UTC"
+      "last_read_id": 9815,
+      "last_read_time": "2026-12-09 10:41:20 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79407,
@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_9811": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1455,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 یک موشک ایرانی به سمت تنگه هرمز شلیک شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9811\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1455,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 یک موشک ایرانی به سمت تنگه هرمز شلیک شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9811\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9811,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "یک موشک ایرانی به سمت تنگه هرمز شلیک شد.\n\nAn Iranian missile launched toward the Strait of Hormuz.",
-          "output_text": "یک موشک ایرانی به سمت تنگه هرمز شلیک شد.",
-          "last_edit_timestamp": 1796810626.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9811",
-      "sent_timestamp": 1796810577.7360601,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9811,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "یک موشک ایرانی به سمت تنگه هرمز شلیک شد.\n\nAn Iranian missile launched toward the Strait of Hormuz.",
-      "output_text": "یک موشک ایرانی به سمت تنگه هرمز شلیک شد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796810626.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-09T10:41:28.029072+00:00"
+  "updated_at": "2026-12-09T11:07:56.859448+00:00"
 }
