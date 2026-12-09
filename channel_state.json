@@ -31,13 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {},
-  "pending_translations": {
-    "Ali_bk_8_9759": {
-      "source_node": "Ali_bk_8",
-      "msg_id": 9759,
-      "timestamp": 1796771176.726242,
-      "grouped_id": null
-    }
-  },
-  "updated_at": "2026-12-09T00:03:26.362572+00:00"
+  "pending_translations": {},
+  "updated_at": "2026-12-09T00:29:49.761346+00:00"
 }
