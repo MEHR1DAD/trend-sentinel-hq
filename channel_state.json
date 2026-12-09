@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29793,
-      "last_read_time": "2026-12-09 19:29:03 UTC"
+      "last_read_id": 29797,
+      "last_read_time": "2026-12-09 20:26:17 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 9846,
@@ -30,78 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_9841": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1460,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 شلیک موشک به سمت کشتی‌های متخلف و شنیده‌شدن دوباره صدای انفجارها در تنگه هرمز.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9841\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1460,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 شلیک موشک به سمت کشتی‌های متخلف و شنیده‌شدن دوباره صدای انفجارها در تنگه هرمز.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9841\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9841,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "شلیک موشک به سمت کشتی‌های متخلف و شنیده‌شدن دوباره صدای انفجارها در تنگه هرمز.\n\nMissiles launched toward noncompliant vessels, with explosions heard again in the Strait of Hormuz.",
-          "output_text": "شلیک موشک به سمت کشتی‌های متخلف و شنیده‌شدن دوباره صدای انفجارها در تنگه هرمز.",
-          "last_edit_timestamp": 1796842834.9170601
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9841",
-      "sent_timestamp": 1796842835.3442404,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9841,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "شلیک موشک به سمت کشتی‌های متخلف و شنیده‌شدن دوباره صدای انفجارها در تنگه هرمز.\n\nMissiles launched toward noncompliant vessels, with explosions heard again in the Strait of Hormuz.",
-      "output_text": "شلیک موشک به سمت کشتی‌های متخلف و شنیده‌شدن دوباره صدای انفجارها در تنگه هرمز.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796842820.0
-    },
-    "withyashar_29788": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1461,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 مارکو روبیو، وزیر خارجه آمریکا: «موشک‌هایی که جمهوری اسلامی در حال ساخت آن‌هاست، توجیه نظامی مشخصی ندارند؛ مگر اینکه تهران در آینده قصد داشته باشد کلاهک هسته‌ای روی آن‌ها نصب کند.»\n\n🎥 <a href=\"https://t.me/withyashar/29788\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1461,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 مارکو روبیو، وزیر خارجه آمریکا: «موشک‌هایی که جمهوری اسلامی در حال ساخت آن‌هاست، توجیه نظامی مشخصی ندارند؛ مگر اینکه تهران در آینده قصد داشته باشد کلاهک هسته‌ای روی آن‌ها نصب کند.»\n\n🎥 <a href=\"https://t.me/withyashar/29788\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29788,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "مارکو روبیو، وزیر خارجه آمریکا: «موشک‌هایی که جمهوری اسلامی در حال ساخت آن‌هاست، توجیه نظامی مشخصی ندارند؛ مگر اینکه تهران در آینده قصد داشته باشد کلاهک هسته‌ای روی آن‌ها نصب کند.»\n@WarRoom",
-          "output_text": "مارکو روبیو، وزیر خارجه آمریکا: «موشک‌هایی که جمهوری اسلامی در حال ساخت آن‌هاست، توجیه نظامی مشخصی ندارند؛ مگر اینکه تهران در آینده قصد داشته باشد کلاهک هسته‌ای روی آن‌ها نصب کند.»\n@WarRoom",
-          "last_edit_timestamp": 1796843230.0
-        }
-      ],
-      "active_text_source": "withyashar_29788",
-      "sent_timestamp": 1796843229.414054,
-      "source_node": "withyashar",
-      "msg_id": 29788,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "مارکو روبیو، وزیر خارجه آمریکا: «موشک‌هایی که جمهوری اسلامی در حال ساخت آن‌هاست، توجیه نظامی مشخصی ندارند؛ مگر اینکه تهران در آینده قصد داشته باشد کلاهک هسته‌ای روی آن‌ها نصب کند.»\n@WarRoom",
-      "output_text": "مارکو روبیو، وزیر خارجه آمریکا: «موشک‌هایی که جمهوری اسلامی در حال ساخت آن‌هاست، توجیه نظامی مشخصی ندارند؛ مگر اینکه تهران در آینده قصد داشته باشد کلاهک هسته‌ای روی آن‌ها نصب کند.»\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1796843230.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-09T20:00:25.468546+00:00"
+  "updated_at": "2026-12-09T20:26:51.808674+00:00"
 }
