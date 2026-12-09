@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29777,
-      "last_read_time": "2026-12-09 17:14:37 UTC"
+      "last_read_id": 29778,
+      "last_read_time": "2026-12-09 17:36:21 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 9836,
@@ -30,7 +30,42 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_9837": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1459,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 شلیک موشک به‌سمت کشتی‌های متخلف در تنگه هرمز.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9837\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1459,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 شلیک موشک به‌سمت کشتی‌های متخلف در تنگه هرمز.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9837\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9837,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "شلیک موشک به‌سمت کشتی‌های متخلف در تنگه هرمز.\n\nMissiles launched toward non-compliant ships in the Strait of Hormuz.",
+          "output_text": "شلیک موشک به‌سمت کشتی‌های متخلف در تنگه هرمز.",
+          "last_edit_timestamp": 1796837714.4137232
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9837",
+      "sent_timestamp": 1796837715.0665083,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9837,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "شلیک موشک به‌سمت کشتی‌های متخلف در تنگه هرمز.\n\nMissiles launched toward non-compliant ships in the Strait of Hormuz.",
+      "output_text": "شلیک موشک به‌سمت کشتی‌های متخلف در تنگه هرمز.",
+      "is_seismic": false
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-09T17:21:24.295029+00:00"
+  "updated_at": "2026-12-09T17:48:12.663631+00:00"
 }
