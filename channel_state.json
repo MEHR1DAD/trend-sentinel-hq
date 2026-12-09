@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-09 15:26:03 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9834,
-      "last_read_time": "2026-12-09 15:02:30 UTC"
+      "last_read_id": 9835,
+      "last_read_time": "2026-12-09 15:53:37 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79411,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_9835": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1458,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 نیروی دریایی سپاه پاسداران:\n\nدو نفتکش متخلف هنگام انجام عملیات انتقال نفت خام از یک کشتی به کشتی دیگر (STS)، در منطقه شرقی تنگه هرمز دچار دو انفجار شدند و آتش گرفتند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9835\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1458,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 نیروی دریایی سپاه پاسداران:\n\nدو نفتکش متخلف هنگام انجام عملیات انتقال نفت خام از یک کشتی به کشتی دیگر (STS)، در منطقه شرقی تنگه هرمز دچار دو انفجار شدند و آتش گرفتند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9835\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9835,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "نیروی دریایی سپاه پاسداران:\n\nدو نفتکش متخلف هنگام انجام عملیات انتقال نفت خام از یک کشتی به کشتی دیگر (STS)، در منطقه شرقی تنگه هرمز دچار دو انفجار شدند و آتش گرفتند.\n\nIRGC Navy:\n\nTwo non-compliant oil tankers were hit by explosions and caught fire in the eastern part of the Strait of Hormuz while carrying out a ship-to-ship (STS) crude oil transfer operation.",
+          "output_text": "نیروی دریایی سپاه پاسداران:\n\nدو نفتکش متخلف هنگام انجام عملیات انتقال نفت خام از یک کشتی به کشتی دیگر (STS)، در منطقه شرقی تنگه هرمز دچار دو انفجار شدند و آتش گرفتند.",
+          "last_edit_timestamp": 1796831731.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9835",
+      "sent_timestamp": 1796831624.5300212,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9835,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "نیروی دریایی سپاه پاسداران:\n\nدو نفتکش متخلف هنگام انجام عملیات انتقال نفت خام از یک کشتی به کشتی دیگر (STS)، در منطقه شرقی تنگه هرمز دچار دو انفجار شدند و آتش گرفتند.\n\nIRGC Navy:\n\nTwo non-compliant oil tankers were hit by explosions and caught fire in the eastern part of the Strait of Hormuz while carrying out a ship-to-ship (STS) crude oil transfer operation.",
+      "output_text": "نیروی دریایی سپاه پاسداران:\n\nدو نفتکش متخلف هنگام انجام عملیات انتقال نفت خام از یک کشتی به کشتی دیگر (STS)، در منطقه شرقی تنگه هرمز دچار دو انفجار شدند و آتش گرفتند.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796831731.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-09T15:32:18.184149+00:00"
+  "updated_at": "2026-12-09T15:58:44.378383+00:00"
 }
