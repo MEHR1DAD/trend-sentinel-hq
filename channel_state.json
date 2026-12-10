@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29812,
-      "last_read_time": "2026-12-10 06:36:18 UTC"
+      "last_read_id": 29813,
+      "last_read_time": "2026-12-10 06:37:59 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9851,
-      "last_read_time": "2026-12-10 06:17:43 UTC"
+      "last_read_id": 9852,
+      "last_read_time": "2026-12-10 06:51:28 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79414,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_9852": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1464,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 هم‌اکنون دو موشک به سمت تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9852\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1464,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 هم‌اکنون دو موشک به سمت تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9852\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9852,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "هم‌اکنون دو موشک به سمت تنگه هرمز شلیک شدند.\n\nTwo missiles launched toward the Strait of Hormuz now.",
+          "output_text": "هم‌اکنون دو موشک به سمت تنگه هرمز شلیک شدند.",
+          "last_edit_timestamp": 1796885499.3689885
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9852",
+      "sent_timestamp": 1796885499.7307136,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9852,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "هم‌اکنون دو موشک به سمت تنگه هرمز شلیک شدند.\n\nTwo missiles launched toward the Strait of Hormuz now.",
+      "output_text": "هم‌اکنون دو موشک به سمت تنگه هرمز شلیک شدند.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796885495.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-10T06:37:14.450907+00:00"
+  "updated_at": "2026-12-10T07:03:39.646086+00:00"
 }
