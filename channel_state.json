@@ -1,16 +1,16 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29831,
-      "last_read_time": "2026-12-10 13:43:44 UTC"
+      "last_read_id": 29888,
+      "last_read_time": "2026-12-10 21:15:59 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9865,
-      "last_read_time": "2026-12-10 13:09:10 UTC"
+      "last_read_id": 9893,
+      "last_read_time": "2026-12-10 21:07:28 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79414,
-      "last_read_time": "2026-12-09 23:02:58 UTC"
+      "last_read_id": 79423,
+      "last_read_time": "2026-12-10 21:22:50 UTC"
     },
     "iliaen": {
       "last_read_id": 4760,
@@ -30,7 +30,77 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_9889": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1465,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 مهم‌ترین دستاوردهایی که پس از جنگ علیه ایران با هدف سرنگونی نظام اسلامی محقق شدند:\n\n• بسته‌شدن کامل تنگه هرمز\n\n• شکست حزب جمهوری‌خواه (ترامپ) در انتخابات میان‌دوره‌ای\n\n• سقوط نتانیاهو و کناره‌گیری او از انتخابات\n\n📷 <a href=\"https://t.me/Ali_bk_8/9889\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1465,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 مهم‌ترین دستاوردهایی که پس از جنگ علیه ایران با هدف سرنگونی نظام اسلامی محقق شدند:\n\n• بسته‌شدن کامل تنگه هرمز\n\n• شکست حزب جمهوری‌خواه (ترامپ) در انتخابات میان‌دوره‌ای\n\n• سقوط نتانیاهو و کناره‌گیری او از انتخابات\n\n📷 <a href=\"https://t.me/Ali_bk_8/9889\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9889,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "مهم‌ترین دستاوردهایی که پس از جنگ علیه ایران با هدف سرنگونی نظام اسلامی محقق شدند:\n\n• بسته‌شدن کامل تنگه هرمز\n\n• شکست حزب جمهوری‌خواه (ترامپ) در انتخابات میان‌دوره‌ای\n\n• سقوط نتانیاهو و کناره‌گیری او از انتخابات\n\nThe most notable achievements following the war on Iran, which aimed to overthrow the Islamic regime:\n\n• The complete closure of the Strait of Hormuz\n\n• The Republican Party (Trump) losing the midterm elections\n\n• Netanyahu's downfall and his withdrawal from the elections",
+          "output_text": "مهم‌ترین دستاوردهایی که پس از جنگ علیه ایران با هدف سرنگونی نظام اسلامی محقق شدند:\n\n• بسته‌شدن کامل تنگه هرمز\n\n• شکست حزب جمهوری‌خواه (ترامپ) در انتخابات میان‌دوره‌ای\n\n• سقوط نتانیاهو و کناره‌گیری او از انتخابات",
+          "last_edit_timestamp": 1796936528.4039416
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9889",
+      "sent_timestamp": 1796936529.0384588,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9889,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "مهم‌ترین دستاوردهایی که پس از جنگ علیه ایران با هدف سرنگونی نظام اسلامی محقق شدند:\n\n• بسته‌شدن کامل تنگه هرمز\n\n• شکست حزب جمهوری‌خواه (ترامپ) در انتخابات میان‌دوره‌ای\n\n• سقوط نتانیاهو و کناره‌گیری او از انتخابات\n\nThe most notable achievements following the war on Iran, which aimed to overthrow the Islamic regime:\n\n• The complete closure of the Strait of Hormuz\n\n• The Republican Party (Trump) losing the midterm elections\n\n• Netanyahu's downfall and his withdrawal from the elections",
+      "output_text": "مهم‌ترین دستاوردهایی که پس از جنگ علیه ایران با هدف سرنگونی نظام اسلامی محقق شدند:\n\n• بسته‌شدن کامل تنگه هرمز\n\n• شکست حزب جمهوری‌خواه (ترامپ) در انتخابات میان‌دوره‌ای\n\n• سقوط نتانیاهو و کناره‌گیری او از انتخابات",
+      "is_seismic": false
+    },
+    "Ali_bk_8_9892": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1466,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 ارتش ایران از سرنگونی یک پهپاد آمریکایی از نوع MQM-170 با استفاده از یک سامانه پیشرفته جنگ الکترونیک خبر داد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9892\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1466,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 ارتش ایران از سرنگونی یک پهپاد آمریکایی از نوع MQM-170 با استفاده از یک سامانه پیشرفته جنگ الکترونیک خبر داد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9892\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9892,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "ارتش ایران از سرنگونی یک پهپاد آمریکایی از نوع MQM-170 با استفاده از یک سامانه پیشرفته جنگ الکترونیک خبر داد.\n\nThe Iranian army announces the downing of a US MQM-170 drone using an advanced electronic warfare system.",
+          "output_text": "ارتش ایران از سرنگونی یک پهپاد آمریکایی از نوع MQM-170 با استفاده از یک سامانه پیشرفته جنگ الکترونیک خبر داد.",
+          "last_edit_timestamp": 1796936552.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9892",
+      "sent_timestamp": 1796936529.7082684,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9892,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "ارتش ایران از سرنگونی یک پهپاد آمریکایی از نوع MQM-170 با استفاده از یک سامانه پیشرفته جنگ الکترونیک خبر داد.\n\nThe Iranian army announces the downing of a US MQM-170 drone using an advanced electronic warfare system.",
+      "output_text": "ارتش ایران از سرنگونی یک پهپاد آمریکایی از نوع MQM-170 با استفاده از یک سامانه پیشرفته جنگ الکترونیک خبر داد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796936552.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-10T13:44:43.620578+00:00"
+  "updated_at": "2026-12-10T21:28:05.233241+00:00"
 }
