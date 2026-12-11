@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29944,
-      "last_read_time": "2026-12-11 17:59:21 UTC"
+      "last_read_id": 29945,
+      "last_read_time": "2026-12-11 18:07:04 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9924,
-      "last_read_time": "2026-12-11 17:50:29 UTC"
+      "last_read_id": 9927,
+      "last_read_time": "2026-12-11 18:24:43 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79426,
@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9921": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1476,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 هم‌زمان با شلیک موشک‌ها به سمت تنگه هرمز، سپاه پاسداران هم‌اکنون در حال انجام آزمایش‌های موشکی است.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9921\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1476,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 هم‌زمان با شلیک موشک‌ها به سمت تنگه هرمز، سپاه پاسداران هم‌اکنون در حال انجام آزمایش‌های موشکی است.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9921\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9921,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "هم‌زمان با شلیک موشک‌ها به سمت تنگه هرمز، سپاه پاسداران هم‌اکنون در حال انجام آزمایش‌های موشکی است.\n\nAs missiles are launched toward the Strait of Hormuz, the IRGC is conducting missile tests now.",
-          "output_text": "هم‌زمان با شلیک موشک‌ها به سمت تنگه هرمز، سپاه پاسداران هم‌اکنون در حال انجام آزمایش‌های موشکی است.",
-          "last_edit_timestamp": 1797009369.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9921",
-      "sent_timestamp": 1797009050.1493144,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9921,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "هم‌زمان با شلیک موشک‌ها به سمت تنگه هرمز، سپاه پاسداران هم‌اکنون در حال انجام آزمایش‌های موشکی است.\n\nAs missiles are launched toward the Strait of Hormuz, the IRGC is conducting missile tests now.",
-      "output_text": "هم‌زمان با شلیک موشک‌ها به سمت تنگه هرمز، سپاه پاسداران هم‌اکنون در حال انجام آزمایش‌های موشکی است.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797009369.0
-    },
     "Ali_bk_8_9922": {
       "target_channel": "@DidehbanEghtesad",
       "bot_msg_id": 162,
@@ -138,5 +103,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-11T18:01:14.875478+00:00"
+  "updated_at": "2026-12-11T18:27:40.333436+00:00"
 }
