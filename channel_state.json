@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-11 00:11:07 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9900,
-      "last_read_time": "2026-12-10 22:34:51 UTC"
+      "last_read_id": 9902,
+      "last_read_time": "2026-12-11 06:01:46 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79426,
@@ -30,7 +30,42 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_9901": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1471,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 لحظاتی پیش وقوع آتش‌سوزی در نزدیکی سواحل عمان در تنگه هرمز مشاهده شد.\n\n📷🎥 <a href=\"https://t.me/Ali_bk_8/9901\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1471,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 لحظاتی پیش وقوع آتش‌سوزی در نزدیکی سواحل عمان در تنگه هرمز مشاهده شد.\n\n📷🎥 <a href=\"https://t.me/Ali_bk_8/9901\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9901,
+          "media_icons": "📷🎥",
+          "grouped_id": 14375751254366658,
+          "raw_text": "لحظاتی پیش وقوع آتش‌سوزی در نزدیکی سواحل عمان در تنگه هرمز مشاهده شد.\n\nA fire was spotted off the Omani coast in the Strait of Hormuz a short while ago.",
+          "output_text": "لحظاتی پیش وقوع آتش‌سوزی در نزدیکی سواحل عمان در تنگه هرمز مشاهده شد.",
+          "last_edit_timestamp": 1796968968.3781734
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9901",
+      "sent_timestamp": 1796968968.951739,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9901,
+      "media_icons": "📷🎥",
+      "grouped_id": 14375751254366658,
+      "raw_text": "لحظاتی پیش وقوع آتش‌سوزی در نزدیکی سواحل عمان در تنگه هرمز مشاهده شد.\n\nA fire was spotted off the Omani coast in the Strait of Hormuz a short while ago.",
+      "output_text": "لحظاتی پیش وقوع آتش‌سوزی در نزدیکی سواحل عمان در تنگه هرمز مشاهده شد.",
+      "is_seismic": false
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-11T05:15:08.943054+00:00"
+  "updated_at": "2026-12-11T06:07:47.295229+00:00"
 }
