@@ -3,7 +3,7 @@
 - **Uptime:** 26 minutes
 - **Messages Processed:** 0
 - **Alerts Dispatched:** 0
-- **Alerts Edited:** 6
+- **Alerts Edited:** 1
 - **Alerts Deleted:** 0
 - **Active VIP Nodes:** 6 channels
 - **Last Message Text:** None
@@ -18,9 +18,9 @@
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 28m ago
-- `@DidehbanEghtesad`: Last loud alert 12141m ago
-- `@DidebanEterazat`: Last loud alert 46844m ago
+- `@DidebanJang`: Last loud alert 54m ago
+- `@DidehbanEghtesad`: Last loud alert 12167m ago
+- `@DidebanEterazat`: Last loud alert 46871m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
-- `VahidOnline_79426` -> @DidebanJang (#1470) (📷, 28m ago)
+- `VahidOnline_79426` -> @DidebanJang (#1470) (📷, 54m ago)
