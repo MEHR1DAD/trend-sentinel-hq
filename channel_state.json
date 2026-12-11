@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-11 15:48:04 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9916,
-      "last_read_time": "2026-12-11 15:04:08 UTC"
+      "last_read_id": 9917,
+      "last_read_time": "2026-12-11 16:12:17 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79426,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_9917": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1475,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 شلیک موشک به‌سمت کشتی‌های متخلف در تنگه هرمز.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9917\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1475,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 شلیک موشک به‌سمت کشتی‌های متخلف در تنگه هرمز.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9917\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9917,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "شلیک موشک به‌سمت کشتی‌های متخلف در تنگه هرمز.\n\nMissiles launched toward noncompliant ships in the Strait of Hormuz.",
+          "output_text": "شلیک موشک به‌سمت کشتی‌های متخلف در تنگه هرمز.",
+          "last_edit_timestamp": 1797005594.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9917",
+      "sent_timestamp": 1797005552.3022768,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9917,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "شلیک موشک به‌سمت کشتی‌های متخلف در تنگه هرمز.\n\nMissiles launched toward noncompliant ships in the Strait of Hormuz.",
+      "output_text": "شلیک موشک به‌سمت کشتی‌های متخلف در تنگه هرمز.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797005594.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-11T15:49:09.567559+00:00"
+  "updated_at": "2026-12-11T16:15:31.539981+00:00"
 }
