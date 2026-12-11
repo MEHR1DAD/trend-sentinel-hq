@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29962,
-      "last_read_time": "2026-12-11 21:21:21 UTC"
+      "last_read_id": 29965,
+      "last_read_time": "2026-12-11 21:43:13 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 9954,
@@ -31,155 +31,6 @@
     "@DidebanEterazat": 1797018852.676187
   },
   "sent_alerts_map": {
-    "withyashar_29957": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1484,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 گزارش‌ها از فعالیت پدافند ارومیه\n\n📝 <a href=\"https://t.me/withyashar/29957\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1484,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 گزارش‌ها از فعالیت پدافند ارومیه\n\n📝 <a href=\"https://t.me/withyashar/29957\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29957,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "گزارش‌ها از فعالیت پدافند ارومیه\n@WarRoom",
-          "output_text": "گزارش‌ها از فعالیت پدافند ارومیه\n@WarRoom",
-          "last_edit_timestamp": 1797022532.0
-        }
-      ],
-      "active_text_source": "withyashar_29957",
-      "sent_timestamp": 1797021247.9084554,
-      "source_node": "withyashar",
-      "msg_id": 29957,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "گزارش‌ها از فعالیت پدافند ارومیه\n@WarRoom",
-      "output_text": "گزارش‌ها از فعالیت پدافند ارومیه\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797022532.0
-    },
-    "withyashar_29959": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1485,
-      "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 گزارش‌ها فعالیت پدافند پارچین\n\n📝 <a href=\"https://t.me/withyashar/29959\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1485,
-          "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 گزارش‌ها فعالیت پدافند پارچین\n\n📝 <a href=\"https://t.me/withyashar/29959\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 29959,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "گزارش‌ها فعالیت پدافند پارچین\n@WarRoom",
-          "output_text": "گزارش‌ها فعالیت پدافند پارچین\n@WarRoom",
-          "last_edit_timestamp": 1797021398.7562118
-        }
-      ],
-      "active_text_source": "withyashar_29959",
-      "sent_timestamp": 1797021399.3097935,
-      "source_node": "withyashar",
-      "msg_id": 29959,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "گزارش‌ها فعالیت پدافند پارچین\n@WarRoom",
-      "output_text": "گزارش‌ها فعالیت پدافند پارچین\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797021397.0
-    },
-    "Ali_bk_8_9946": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1486,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 کشته شدن استوار یکم قاسم یزید در پی بمباران یمن که روز پنجشنبه اردوگاهی را در استان جیزان در جنوب غربی عربستان سعودی هدف قرار داد، اعلام شد.\n\nاستوار یکم بالاترین درجه در میان نیروهای رده‌درجه‌دار و درجه‌داران در نیروهای مسلح عربستان سعودی است.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9946\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1486,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 کشته شدن استوار یکم قاسم یزید در پی بمباران یمن که روز پنجشنبه اردوگاهی را در استان جیزان در جنوب غربی عربستان سعودی هدف قرار داد، اعلام شد.\n\nاستوار یکم بالاترین درجه در میان نیروهای رده‌درجه‌دار و درجه‌داران در نیروهای مسلح عربستان سعودی است.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9946\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9946,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "کشته شدن استوار یکم قاسم یزید در پی بمباران یمن که روز پنجشنبه اردوگاهی را در استان جیزان در جنوب غربی عربستان سعودی هدف قرار داد، اعلام شد.\n\nاستوار یکم بالاترین درجه در میان نیروهای رده‌درجه‌دار و درجه‌داران در نیروهای مسلح عربستان سعودی است.\n\nThe death of First Sergeant Qasim Yazid was announced following a Yemeni bombardment targeting a camp in Jizan Province, southwestern Saudi Arabia, on Thursday.\n\nFirst Sergeant is the highest rank among enlisted personnel and non-commissioned officers in the Saudi armed forces.",
-          "output_text": "کشته شدن استوار یکم قاسم یزید در پی بمباران یمن که روز پنجشنبه اردوگاهی را در استان جیزان در جنوب غربی عربستان سعودی هدف قرار داد، اعلام شد.\n\nاستوار یکم بالاترین درجه در میان نیروهای رده‌درجه‌دار و درجه‌داران در نیروهای مسلح عربستان سعودی است.",
-          "last_edit_timestamp": 1797022316.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9946",
-      "sent_timestamp": 1797022311.2338917,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9946,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "کشته شدن استوار یکم قاسم یزید در پی بمباران یمن که روز پنجشنبه اردوگاهی را در استان جیزان در جنوب غربی عربستان سعودی هدف قرار داد، اعلام شد.\n\nاستوار یکم بالاترین درجه در میان نیروهای رده‌درجه‌دار و درجه‌داران در نیروهای مسلح عربستان سعودی است.\n\nThe death of First Sergeant Qasim Yazid was announced following a Yemeni bombardment targeting a camp in Jizan Province, southwestern Saudi Arabia, on Thursday.\n\nFirst Sergeant is the highest rank among enlisted personnel and non-commissioned officers in the Saudi armed forces.",
-      "output_text": "کشته شدن استوار یکم قاسم یزید در پی بمباران یمن که روز پنجشنبه اردوگاهی را در استان جیزان در جنوب غربی عربستان سعودی هدف قرار داد، اعلام شد.\n\nاستوار یکم بالاترین درجه در میان نیروهای رده‌درجه‌دار و درجه‌داران در نیروهای مسلح عربستان سعودی است.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797022316.0
-    },
-    "Ali_bk_8_9947": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1487,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 موشک‌ها در آسمان پایتخت عربستان سعودی، ریاض.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9948\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1487,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 موشک‌ها در آسمان پایتخت عربستان سعودی، ریاض.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9948\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9947,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "موشک‌ها در آسمان پایتخت عربستان سعودی، ریاض.\n\nMissiles over the Saudi capital, Riyadh.",
-          "output_text": "موشک‌ها در آسمان پایتخت عربستان سعودی، ریاض.",
-          "last_edit_timestamp": 1797022329.526397
-        },
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9948,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "موشک‌های یمنی در آسمان پایتخت عربستان سعودی، ریاض.\n\nYemeni missiles over the Saudi capital, Riyadh.",
-          "output_text": "موشک‌های یمنی در آسمان پایتخت عربستان سعودی، ریاض.",
-          "last_edit_timestamp": 1797022478.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9947",
-      "sent_timestamp": 1797022329.908527,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9947,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "موشک‌ها در آسمان پایتخت عربستان سعودی، ریاض.\n\nMissiles over the Saudi capital, Riyadh.",
-      "output_text": "موشک‌ها در آسمان پایتخت عربستان سعودی، ریاض.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797022478.0
-    },
     "withyashar_29962": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1488,
@@ -252,5 +103,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-11T21:33:33.196732+00:00"
+  "updated_at": "2026-12-11T21:59:57.160442+00:00"
 }
