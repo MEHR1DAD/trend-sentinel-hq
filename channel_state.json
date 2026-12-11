@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29931,
-      "last_read_time": "2026-12-11 13:39:39 UTC"
+      "last_read_id": 29932,
+      "last_read_time": "2026-12-11 14:22:24 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9912,
-      "last_read_time": "2026-12-11 13:47:58 UTC"
+      "last_read_id": 9913,
+      "last_read_time": "2026-12-11 14:27:03 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79426,
@@ -26,47 +26,82 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1796950650.2590153,
+    "@DidebanJang": 1796998973.522363,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9911": {
+    "withyashar_29932": {
       "target_channel": "@DidebanJang",
-      "bot_msg_id": 1473,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 در پی شلیک موشک‌های ایرانی در حال حاضر، صدای انفجارهایی در تنگه هرمز شنیده می‌شود.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9911\">@Ali_bk_8</a>",
+      "bot_msg_id": 1474,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 ‏یسرائیل کاتز، وزیر دفاع سابق اسرائیل، در حساب کاربری خود در ایکس نوشت که آویگدور لیبرمن، وزیر دفاع جدید اسرائیل، هنوز برای برگزاری جلسه‌ای فوری به‌منظور بررسی و تصویب عملیات برنامه‌ریزی‌شده ارتش اسرائیل که برای حمله به ایران و رفع تهدیدهای بسیار جدی در حال شکل‌گیری آماده اجراست، اقدامی نکرده‌ است.\n\n📝 <a href=\"https://t.me/withyashar/29932\">@withyashar</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
-          "bot_msg_id": 1473,
+          "bot_msg_id": 1474,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 ‏یسرائیل کاتز، وزیر دفاع سابق اسرائیل، در حساب کاربری خود در ایکس نوشت که آویگدور لیبرمن، وزیر دفاع جدید اسرائیل، هنوز برای برگزاری جلسه‌ای فوری به‌منظور بررسی و تصویب عملیات برنامه‌ریزی‌شده ارتش اسرائیل که برای حمله به ایران و رفع تهدیدهای بسیار جدی در حال شکل‌گیری آماده اجراست، اقدامی نکرده‌ است.\n\n📝 <a href=\"https://t.me/withyashar/29932\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 29932,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "‏یسرائیل کاتز، وزیر دفاع سابق اسرائیل، در حساب کاربری خود در ایکس نوشت که آویگدور لیبرمن، وزیر دفاع جدید اسرائیل، هنوز برای برگزاری جلسه‌ای فوری به‌منظور بررسی و تصویب عملیات برنامه‌ریزی‌شده ارتش اسرائیل که برای حمله به ایران و رفع تهدیدهای بسیار جدی در حال شکل‌گیری آماده اجراست، اقدامی نکرده‌ است.\n@WarRoom",
+          "output_text": "‏یسرائیل کاتز، وزیر دفاع سابق اسرائیل، در حساب کاربری خود در ایکس نوشت که آویگدور لیبرمن، وزیر دفاع جدید اسرائیل، هنوز برای برگزاری جلسه‌ای فوری به‌منظور بررسی و تصویب عملیات برنامه‌ریزی‌شده ارتش اسرائیل که برای حمله به ایران و رفع تهدیدهای بسیار جدی در حال شکل‌گیری آماده اجراست، اقدامی نکرده‌ است.\n@WarRoom",
+          "last_edit_timestamp": 1796998973.5223598
+        }
+      ],
+      "active_text_source": "withyashar_29932",
+      "sent_timestamp": 1796998973.9904454,
+      "source_node": "withyashar",
+      "msg_id": 29932,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "‏یسرائیل کاتز، وزیر دفاع سابق اسرائیل، در حساب کاربری خود در ایکس نوشت که آویگدور لیبرمن، وزیر دفاع جدید اسرائیل، هنوز برای برگزاری جلسه‌ای فوری به‌منظور بررسی و تصویب عملیات برنامه‌ریزی‌شده ارتش اسرائیل که برای حمله به ایران و رفع تهدیدهای بسیار جدی در حال شکل‌گیری آماده اجراست، اقدامی نکرده‌ است.\n@WarRoom",
+      "output_text": "‏یسرائیل کاتز، وزیر دفاع سابق اسرائیل، در حساب کاربری خود در ایکس نوشت که آویگدور لیبرمن، وزیر دفاع جدید اسرائیل، هنوز برای برگزاری جلسه‌ای فوری به‌منظور بررسی و تصویب عملیات برنامه‌ریزی‌شده ارتش اسرائیل که برای حمله به ایران و رفع تهدیدهای بسیار جدی در حال شکل‌گیری آماده اجراست، اقدامی نکرده‌ است.\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796998962.0
+    },
+    "Ali_bk_8_9913": {
+      "target_channel": "@DidehbanEghtesad",
+      "bot_msg_id": 161,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 نیروی دریایی بریتانیا:\n\nیک قایق کوچک حامل 5 نفر هنگام عبور یک نفتکش از خلیج عدن، در فاصله 60 مایل دریایی جنوب غربی عدن، به آن نزدیک شد. این قایق کوچک چندین گلوله به سمت نفتکش شلیک کرد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9913\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidehbanEghtesad",
+          "bot_msg_id": 161,
           "status_icon": "🔕",
-          "last_formatted_text": "🔕 در پی شلیک موشک‌های ایرانی در حال حاضر، صدای انفجارهایی در تنگه هرمز شنیده می‌شود.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9911\">@Ali_bk_8</a>"
+          "last_formatted_text": "🔕 نیروی دریایی بریتانیا:\n\nیک قایق کوچک حامل 5 نفر هنگام عبور یک نفتکش از خلیج عدن، در فاصله 60 مایل دریایی جنوب غربی عدن، به آن نزدیک شد. این قایق کوچک چندین گلوله به سمت نفتکش شلیک کرد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9913\">@Ali_bk_8</a>"
         }
       ],
       "sources": [
         {
           "source_node": "Ali_bk_8",
-          "msg_id": 9911,
+          "msg_id": 9913,
           "media_icons": "📝",
           "grouped_id": null,
-          "raw_text": "در پی شلیک موشک‌های ایرانی در حال حاضر، صدای انفجارهایی در تنگه هرمز شنیده می‌شود.\n\nExplosions are heard in the Strait of Hormuz as Iranian missiles are being launched now.",
-          "output_text": "در پی شلیک موشک‌های ایرانی در حال حاضر، صدای انفجارهایی در تنگه هرمز شنیده می‌شود.",
-          "last_edit_timestamp": 1796994360.0
+          "raw_text": "نیروی دریایی بریتانیا:\n\nیک قایق کوچک حامل 5 نفر هنگام عبور یک نفتکش از خلیج عدن، در فاصله 60 مایل دریایی جنوب غربی عدن، به آن نزدیک شد. این قایق کوچک چندین گلوله به سمت نفتکش شلیک کرد.\n\nThe British Navy:\n\nA small boat carrying 5 people approached a tanker as it was sailing through the Gulf of Aden, 60 nautical miles southwest of Aden. The small boat fired several shots at the tanker.",
+          "output_text": "نیروی دریایی بریتانیا:\n\nیک قایق کوچک حامل 5 نفر هنگام عبور یک نفتکش از خلیج عدن، در فاصله 60 مایل دریایی جنوب غربی عدن، به آن نزدیک شد. این قایق کوچک چندین گلوله به سمت نفتکش شلیک کرد.",
+          "last_edit_timestamp": 1796999273.0
         }
       ],
-      "active_text_source": "Ali_bk_8_9911",
-      "sent_timestamp": 1796994340.5233774,
+      "active_text_source": "Ali_bk_8_9913",
+      "sent_timestamp": 1796999247.8386083,
       "source_node": "Ali_bk_8",
-      "msg_id": 9911,
+      "msg_id": 9913,
       "media_icons": "📝",
       "grouped_id": null,
-      "raw_text": "در پی شلیک موشک‌های ایرانی در حال حاضر، صدای انفجارهایی در تنگه هرمز شنیده می‌شود.\n\nExplosions are heard in the Strait of Hormuz as Iranian missiles are being launched now.",
-      "output_text": "در پی شلیک موشک‌های ایرانی در حال حاضر، صدای انفجارهایی در تنگه هرمز شنیده می‌شود.",
+      "raw_text": "نیروی دریایی بریتانیا:\n\nیک قایق کوچک حامل 5 نفر هنگام عبور یک نفتکش از خلیج عدن، در فاصله 60 مایل دریایی جنوب غربی عدن، به آن نزدیک شد. این قایق کوچک چندین گلوله به سمت نفتکش شلیک کرد.\n\nThe British Navy:\n\nA small boat carrying 5 people approached a tanker as it was sailing through the Gulf of Aden, 60 nautical miles southwest of Aden. The small boat fired several shots at the tanker.",
+      "output_text": "نیروی دریایی بریتانیا:\n\nیک قایق کوچک حامل 5 نفر هنگام عبور یک نفتکش از خلیج عدن، در فاصله 60 مایل دریایی جنوب غربی عدن، به آن نزدیک شد. این قایق کوچک چندین گلوله به سمت نفتکش شلیک کرد.",
       "is_seismic": false,
-      "last_edit_timestamp": 1796994360.0
+      "last_edit_timestamp": 1796999273.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-11T14:03:27.348677+00:00"
+  "updated_at": "2026-12-11T14:29:52.968154+00:00"
 }
