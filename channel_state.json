@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29928,
-      "last_read_time": "2026-12-11 12:34:24 UTC"
+      "last_read_id": 29930,
+      "last_read_time": "2026-12-11 12:58:57 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9909,
-      "last_read_time": "2026-12-11 12:26:21 UTC"
+      "last_read_id": 9911,
+      "last_read_time": "2026-12-11 13:05:37 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79426,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1794141668.1579325
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_9911": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1473,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 در پی شلیک موشک‌های ایرانی در حال حاضر، صدای انفجارهایی در تنگه هرمز شنیده می‌شود.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9911\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1473,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 در پی شلیک موشک‌های ایرانی در حال حاضر، صدای انفجارهایی در تنگه هرمز شنیده می‌شود.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9911\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9911,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "در پی شلیک موشک‌های ایرانی در حال حاضر، صدای انفجارهایی در تنگه هرمز شنیده می‌شود.\n\nExplosions are heard in the Strait of Hormuz as Iranian missiles are being launched now.",
+          "output_text": "در پی شلیک موشک‌های ایرانی در حال حاضر، صدای انفجارهایی در تنگه هرمز شنیده می‌شود.",
+          "last_edit_timestamp": 1796994360.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9911",
+      "sent_timestamp": 1796994340.5233774,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9911,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "در پی شلیک موشک‌های ایرانی در حال حاضر، صدای انفجارهایی در تنگه هرمز شنیده می‌شود.\n\nExplosions are heard in the Strait of Hormuz as Iranian missiles are being launched now.",
+      "output_text": "در پی شلیک موشک‌های ایرانی در حال حاضر، صدای انفجارهایی در تنگه هرمز شنیده می‌شود.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1796994360.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-11T12:44:16.635724+00:00"
+  "updated_at": "2026-12-11T13:10:40.322961+00:00"
 }
