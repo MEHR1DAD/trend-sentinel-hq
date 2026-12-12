@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29987,
-      "last_read_time": "2026-12-12 15:53:55 UTC"
+      "last_read_id": 29988,
+      "last_read_time": "2026-12-12 16:23:11 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9972,
-      "last_read_time": "2026-12-12 15:35:24 UTC"
+      "last_read_id": 9974,
+      "last_read_time": "2026-12-12 16:33:59 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79448,
@@ -26,45 +26,11 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1797021247.3979778,
+    "@DidebanJang": 1797092424.2659996,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797018852.676187
   },
   "sent_alerts_map": {
-    "Ali_bk_8_9970": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1492,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 نفتکش ثبت‌شده در یونان با نام «کاپیتان لئون» که در 11 دسامبر هدف حمله قرار گرفت، سیگنال AIS خود را دستکاری می‌کرد و به‌گونه‌ای نمایش داده می‌شد که گویی در اروپا قرار دارد، در حالی که در واقع در تنگه هرمز در حال دریانوردی بود.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9970\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1492,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 نفتکش ثبت‌شده در یونان با نام «کاپیتان لئون» که در 11 دسامبر هدف حمله قرار گرفت، سیگنال AIS خود را دستکاری می‌کرد و به‌گونه‌ای نمایش داده می‌شد که گویی در اروپا قرار دارد، در حالی که در واقع در تنگه هرمز در حال دریانوردی بود.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9970\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9970,
-          "media_icons": "📷",
-          "grouped_id": 14376717791528514,
-          "raw_text": "نفتکش ثبت‌شده در یونان با نام «کاپیتان لئون» که در 11 دسامبر هدف حمله قرار گرفت، سیگنال AIS خود را دستکاری می‌کرد و به‌گونه‌ای نمایش داده می‌شد که گویی در اروپا قرار دارد، در حالی که در واقع در تنگه هرمز در حال دریانوردی بود.\n\nThe Greek-registered oil tanker \"Captain Leon\", which was attacked on December 11, was manipulating its AIS signal, making it appear to be in Europe while it was actually sailing in the Strait of Hormuz.",
-          "output_text": "نفتکش ثبت‌شده در یونان با نام «کاپیتان لئون» که در 11 دسامبر هدف حمله قرار گرفت، سیگنال AIS خود را دستکاری می‌کرد و به‌گونه‌ای نمایش داده می‌شد که گویی در اروپا قرار دارد، در حالی که در واقع در تنگه هرمز در حال دریانوردی بود.",
-          "last_edit_timestamp": 1797089760.0080168
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9970",
-      "sent_timestamp": 1797089760.5536103,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9970,
-      "media_icons": "📷",
-      "grouped_id": 14376717791528514,
-      "raw_text": "نفتکش ثبت‌شده در یونان با نام «کاپیتان لئون» که در 11 دسامبر هدف حمله قرار گرفت، سیگنال AIS خود را دستکاری می‌کرد و به‌گونه‌ای نمایش داده می‌شد که گویی در اروپا قرار دارد، در حالی که در واقع در تنگه هرمز در حال دریانوردی بود.\n\nThe Greek-registered oil tanker \"Captain Leon\", which was attacked on December 11, was manipulating its AIS signal, making it appear to be in Europe while it was actually sailing in the Strait of Hormuz.",
-      "output_text": "نفتکش ثبت‌شده در یونان با نام «کاپیتان لئون» که در 11 دسامبر هدف حمله قرار گرفت، سیگنال AIS خود را دستکاری می‌کرد و به‌گونه‌ای نمایش داده می‌شد که گویی در اروپا قرار دارد، در حالی که در واقع در تنگه هرمز در حال دریانوردی بود.",
-      "is_seismic": false
-    },
     "withyashar_29987": {
       "target_channel": "@DidebanEterazat",
       "bot_msg_id": 110,
@@ -99,8 +65,78 @@
       "output_text": "اتاق جنگ با یاشار :امروز ۲۱ آذر🇮🇷\n۲۱ آذر ۱۳۰۴: تشکیل رسمی سلطنت پهلوی و واگذاری سلطنت به رضاشاه پهلوی توسط مجلس مؤسسان \n۲۱ آذر ۱۳۲۵: بازگشت آذربایجان به حاکمیت ایران توسط ارتش شاهنشاهی و پایان حکومت فرقه دموکرات به رهبری پیشه‌وری \n۲۱ آذر ۱۴۰۱: سالگرد اعدام جاویدنام مجیدرضا رهنورد \n۲۱ آذر ۱۴۰۱: سالگرد ناپدیدشدن و قتل جاویدنام آیدا رستمی\n@WarRoom",
       "is_seismic": false,
       "last_edit_timestamp": 1797090847.0
+    },
+    "Ali_bk_8_9973": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1493,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 سپاه پاسداران از سرنگونی پهپاد پیشرفته MQ-9 آمریکا به شماره 59 در جنوب استان بوشهر ایران خبر داد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9973\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1493,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 سپاه پاسداران از سرنگونی پهپاد پیشرفته MQ-9 آمریکا به شماره 59 در جنوب استان بوشهر ایران خبر داد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9973\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9973,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "سپاه پاسداران از سرنگونی پهپاد پیشرفته MQ-9 آمریکا به شماره 59 در جنوب استان بوشهر ایران خبر داد.\n\nThe IRGC announces the downing of the advanced U.S. MQ-9 drone No. 59 in southern Iran's Bushehr province.",
+          "output_text": "سپاه پاسداران از سرنگونی پهپاد پیشرفته MQ-9 آمریکا به شماره 59 در جنوب استان بوشهر ایران خبر داد.",
+          "last_edit_timestamp": 1797092576.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9973",
+      "sent_timestamp": 1797092424.827093,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9973,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "سپاه پاسداران از سرنگونی پهپاد پیشرفته MQ-9 آمریکا به شماره 59 در جنوب استان بوشهر ایران خبر داد.\n\nThe IRGC announces the downing of the advanced U.S. MQ-9 drone No. 59 in southern Iran's Bushehr province.",
+      "output_text": "سپاه پاسداران از سرنگونی پهپاد پیشرفته MQ-9 آمریکا به شماره 59 در جنوب استان بوشهر ایران خبر داد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797092576.0
+    },
+    "Ali_bk_8_9974": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1494,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 هم‌اکنون صدای انفجارهایی در تنگه هرمز شنیده می‌شود.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9974\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1494,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 هم‌اکنون صدای انفجارهایی در تنگه هرمز شنیده می‌شود.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9974\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9974,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "هم‌اکنون صدای انفجارهایی در تنگه هرمز شنیده می‌شود.\n\nExplosions heard in the Strait of Hormuz now.",
+          "output_text": "هم‌اکنون صدای انفجارهایی در تنگه هرمز شنیده می‌شود.",
+          "last_edit_timestamp": 1797093246.508069
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9974",
+      "sent_timestamp": 1797093247.0257828,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9974,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "هم‌اکنون صدای انفجارهایی در تنگه هرمز شنیده می‌شود.\n\nExplosions heard in the Strait of Hormuz now.",
+      "output_text": "هم‌اکنون صدای انفجارهایی در تنگه هرمز شنیده می‌شود.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797093246.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-12T16:15:26.049838+00:00"
+  "updated_at": "2026-12-12T16:41:49.003427+00:00"
 }
