@@ -2,15 +2,15 @@
 
 - **Uptime:** 26 minutes
 - **Messages Processed:** 1
-- **Alerts Dispatched:** 1
+- **Alerts Dispatched:** 0
 - **Alerts Edited:** 0
 - **Alerts Deleted:** 0
 - **Active VIP Nodes:** 6 channels
-- **Last Message Text:** هم‌زمان با شنیده شدن صدای انفجار، موشکی به سمت تنگه هرمز شلیک شد.  A missile has been launched toward the Strait of Horm
-- **Last Message Time:** 2026-12-12 09:07:51 UTC
+- **Last Message Text:** رویترز: سنای آمریکا با ۸۲ رأی موافق در برابر ۱۴ مخالف، لایحه تأمین مالی موقت دولت را تصویب کرد. این لایحه بودجه بیشتر نه
+- **Last Message Time:** 2026-12-12 09:32:19 UTC
 
 ### 📌 حافظه وضعیت کانال‌ها (Channel Last Read Memory):
-- `@withyashar`: #29972 (2026-12-12 08:37:11 UTC)
+- `@withyashar`: #29973 (2026-12-12 09:32:19 UTC)
 - `@Ali_bk_8`: #9957 (2026-12-12 09:07:51 UTC)
 - `@VahidOnline`: #79434 (2026-12-11 20:04:13 UTC)
 - `@iliaen`: #4760 (2026-11-24 14:12:55 UTC)
@@ -18,9 +18,9 @@
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 766m ago
-- `@DidehbanEghtesad`: Last loud alert 14056m ago
-- `@DidebanEterazat`: Last loud alert 806m ago
+- `@DidebanJang`: Last loud alert 792m ago
+- `@DidehbanEghtesad`: Last loud alert 14082m ago
+- `@DidebanEterazat`: Last loud alert 832m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
-- `Ali_bk_8_9957` -> @DidebanJang (#1490) (📝, 11m ago)
+- `Ali_bk_8_9957` -> @DidebanJang (#1490) (📝, 38m ago)
