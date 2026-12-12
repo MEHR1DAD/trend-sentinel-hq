@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29975,
-      "last_read_time": "2026-12-12 10:02:43 UTC"
+      "last_read_id": 29976,
+      "last_read_time": "2026-12-12 10:46:13 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9961,
-      "last_read_time": "2026-12-12 10:17:34 UTC"
+      "last_read_id": 9962,
+      "last_read_time": "2026-12-12 11:03:21 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79434,
@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797018852.676187
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_9959": {
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 نیروی دریایی سپاه پاسداران:\n\nانفجار و آتش‌سوزی یک نفتکش بزرگ متخلف در جنوب تنگه هرمز.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9959\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1491,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 نیروی دریایی سپاه پاسداران:\n\nانفجار و آتش‌سوزی یک نفتکش بزرگ متخلف در جنوب تنگه هرمز.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/9959\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 9959,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "نیروی دریایی سپاه پاسداران:\n\nانفجار و آتش‌سوزی یک نفتکش بزرگ متخلف در جنوب تنگه هرمز.\n\nIRGC Navy:\n\nA large oil tanker involved in violations exploded and caught fire south of the Strait of Hormuz.",
-          "output_text": "نیروی دریایی سپاه پاسداران:\n\nانفجار و آتش‌سوزی یک نفتکش بزرگ متخلف در جنوب تنگه هرمز.",
-          "last_edit_timestamp": 1797069749.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_9959",
-      "sent_timestamp": 1797069358.287861,
-      "source_node": "Ali_bk_8",
-      "msg_id": 9959,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "نیروی دریایی سپاه پاسداران:\n\nانفجار و آتش‌سوزی یک نفتکش بزرگ متخلف در جنوب تنگه هرمز.\n\nIRGC Navy:\n\nA large oil tanker involved in violations exploded and caught fire south of the Strait of Hormuz.",
-      "output_text": "نیروی دریایی سپاه پاسداران:\n\nانفجار و آتش‌سوزی یک نفتکش بزرگ متخلف در جنوب تنگه هرمز.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797069749.0,
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1491
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-12T10:39:48.083503+00:00"
+  "updated_at": "2026-12-12T11:06:19.072138+00:00"
 }
