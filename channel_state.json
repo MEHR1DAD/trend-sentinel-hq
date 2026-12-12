@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-12 15:21:51 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 9969,
-      "last_read_time": "2026-12-12 14:22:37 UTC"
+      "last_read_id": 9972,
+      "last_read_time": "2026-12-12 15:35:24 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79448,
@@ -30,7 +30,42 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797018852.676187
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_9970": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1492,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 نفتکش ثبت‌شده در یونان با نام «کاپیتان لئون» که در 11 دسامبر هدف حمله قرار گرفت، سیگنال AIS خود را دستکاری می‌کرد و به‌گونه‌ای نمایش داده می‌شد که گویی در اروپا قرار دارد، در حالی که در واقع در تنگه هرمز در حال دریانوردی بود.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9970\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1492,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 نفتکش ثبت‌شده در یونان با نام «کاپیتان لئون» که در 11 دسامبر هدف حمله قرار گرفت، سیگنال AIS خود را دستکاری می‌کرد و به‌گونه‌ای نمایش داده می‌شد که گویی در اروپا قرار دارد، در حالی که در واقع در تنگه هرمز در حال دریانوردی بود.\n\n📷 <a href=\"https://t.me/Ali_bk_8/9970\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9970,
+          "media_icons": "📷",
+          "grouped_id": 14376717791528514,
+          "raw_text": "نفتکش ثبت‌شده در یونان با نام «کاپیتان لئون» که در 11 دسامبر هدف حمله قرار گرفت، سیگنال AIS خود را دستکاری می‌کرد و به‌گونه‌ای نمایش داده می‌شد که گویی در اروپا قرار دارد، در حالی که در واقع در تنگه هرمز در حال دریانوردی بود.\n\nThe Greek-registered oil tanker \"Captain Leon\", which was attacked on December 11, was manipulating its AIS signal, making it appear to be in Europe while it was actually sailing in the Strait of Hormuz.",
+          "output_text": "نفتکش ثبت‌شده در یونان با نام «کاپیتان لئون» که در 11 دسامبر هدف حمله قرار گرفت، سیگنال AIS خود را دستکاری می‌کرد و به‌گونه‌ای نمایش داده می‌شد که گویی در اروپا قرار دارد، در حالی که در واقع در تنگه هرمز در حال دریانوردی بود.",
+          "last_edit_timestamp": 1797089760.0080168
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9970",
+      "sent_timestamp": 1797089760.5536103,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9970,
+      "media_icons": "📷",
+      "grouped_id": 14376717791528514,
+      "raw_text": "نفتکش ثبت‌شده در یونان با نام «کاپیتان لئون» که در 11 دسامبر هدف حمله قرار گرفت، سیگنال AIS خود را دستکاری می‌کرد و به‌گونه‌ای نمایش داده می‌شد که گویی در اروپا قرار دارد، در حالی که در واقع در تنگه هرمز در حال دریانوردی بود.\n\nThe Greek-registered oil tanker \"Captain Leon\", which was attacked on December 11, was manipulating its AIS signal, making it appear to be in Europe while it was actually sailing in the Strait of Hormuz.",
+      "output_text": "نفتکش ثبت‌شده در یونان با نام «کاپیتان لئون» که در 11 دسامبر هدف حمله قرار گرفت، سیگنال AIS خود را دستکاری می‌کرد و به‌گونه‌ای نمایش داده می‌شد که گویی در اروپا قرار دارد، در حالی که در واقع در تنگه هرمز در حال دریانوردی بود.",
+      "is_seismic": false
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-12T15:22:29.866898+00:00"
+  "updated_at": "2026-12-12T15:48:58.630105+00:00"
 }
