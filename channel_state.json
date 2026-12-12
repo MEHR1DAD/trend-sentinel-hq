@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 29992,
-      "last_read_time": "2026-12-12 17:56:53 UTC"
+      "last_read_id": 29995,
+      "last_read_time": "2026-12-12 18:24:54 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 9982,
@@ -30,7 +30,42 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797018852.676187
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_9983": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1496,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 هم‌اکنون موشک‌هایی از ایران به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9983\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1496,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 هم‌اکنون موشک‌هایی از ایران به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/9983\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 9983,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "هم‌اکنون موشک‌هایی از ایران به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\nMissiles launched from Iran at noncompliant vessels in the Strait of Hormuz now.",
+          "output_text": "هم‌اکنون موشک‌هایی از ایران به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.",
+          "last_edit_timestamp": 1797098544.1430843
+        }
+      ],
+      "active_text_source": "Ali_bk_8_9983",
+      "sent_timestamp": 1797098544.584865,
+      "source_node": "Ali_bk_8",
+      "msg_id": 9983,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "هم‌اکنون موشک‌هایی از ایران به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\nMissiles launched from Iran at noncompliant vessels in the Strait of Hormuz now.",
+      "output_text": "هم‌اکنون موشک‌هایی از ایران به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.",
+      "is_seismic": false
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-12T18:01:00.288339+00:00"
+  "updated_at": "2026-12-12T18:27:23.504009+00:00"
 }
