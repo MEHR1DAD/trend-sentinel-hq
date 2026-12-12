@@ -11,16 +11,16 @@
 
 ### 📌 حافظه وضعیت کانال‌ها (Channel Last Read Memory):
 - `@withyashar`: #29967 (2026-12-12 06:10:03 UTC)
-- `@Ali_bk_8`: #9954 (2026-12-11 21:26:08 UTC)
+- `@Ali_bk_8`: #9956 (2026-12-12 07:59:39 UTC)
 - `@VahidOnline`: #79434 (2026-12-11 20:04:13 UTC)
 - `@iliaen`: #4760 (2026-11-24 14:12:55 UTC)
 - `@netblocks`: #1590 (2026-12-09 12:43:16 UTC)
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 660m ago
-- `@DidehbanEghtesad`: Last loud alert 13950m ago
-- `@DidebanEterazat`: Last loud alert 700m ago
+- `@DidebanJang`: Last loud alert 687m ago
+- `@DidehbanEghtesad`: Last loud alert 13976m ago
+- `@DidebanEterazat`: Last loud alert 727m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
 - *(No active posts in 60m edit/delete window)*
