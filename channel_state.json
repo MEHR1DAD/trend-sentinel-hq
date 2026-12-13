@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-13 08:45:09 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10008,
-      "last_read_time": "2026-12-13 08:53:59 UTC"
+      "last_read_id": 10009,
+      "last_read_time": "2026-12-13 09:09:27 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79449,
@@ -30,78 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797018852.676187
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_10006": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1503,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 رسانه‌های نزدیک به حزب دموکرات کردستان اعلام کردند که بامداد امروز، استان اربیل در شمال عراق هدف حمله پهپادی قرار گرفت.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10006\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1503,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 رسانه‌های نزدیک به حزب دموکرات کردستان اعلام کردند که بامداد امروز، استان اربیل در شمال عراق هدف حمله پهپادی قرار گرفت.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10006\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10006,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "رسانه‌های نزدیک به حزب دموکرات کردستان اعلام کردند که بامداد امروز، استان اربیل در شمال عراق هدف حمله پهپادی قرار گرفت.\n\nMedia outlets close to the Kurdistan Democratic Party report that Erbil province in northern Iraq was attacked by a drone early this morning.",
-          "output_text": "رسانه‌های نزدیک به حزب دموکرات کردستان اعلام کردند که بامداد امروز، استان اربیل در شمال عراق هدف حمله پهپادی قرار گرفت.",
-          "last_edit_timestamp": 1797149970.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10006",
-      "sent_timestamp": 1797149962.4336555,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10006,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "رسانه‌های نزدیک به حزب دموکرات کردستان اعلام کردند که بامداد امروز، استان اربیل در شمال عراق هدف حمله پهپادی قرار گرفت.\n\nMedia outlets close to the Kurdistan Democratic Party report that Erbil province in northern Iraq was attacked by a drone early this morning.",
-      "output_text": "رسانه‌های نزدیک به حزب دموکرات کردستان اعلام کردند که بامداد امروز، استان اربیل در شمال عراق هدف حمله پهپادی قرار گرفت.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797149970.0
-    },
-    "Ali_bk_8_10007": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1504,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 سپاه پاسداران اعلام کرد 3 نفتکش پس از تلاش برای عبور غیرقانونی از تنگه هرمز با مین‌های دریایی برخورد کردند. همچنین از سرنگونی یک پهپاد دیگر از نوع MQ-9 خبر داد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10007\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1504,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 سپاه پاسداران اعلام کرد 3 نفتکش پس از تلاش برای عبور غیرقانونی از تنگه هرمز با مین‌های دریایی برخورد کردند. همچنین از سرنگونی یک پهپاد دیگر از نوع MQ-9 خبر داد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10007\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10007,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "سپاه پاسداران اعلام کرد 3 نفتکش پس از تلاش برای عبور غیرقانونی از تنگه هرمز با مین‌های دریایی برخورد کردند. همچنین از سرنگونی یک پهپاد دیگر از نوع MQ-9 خبر داد.\n\nThe IRGC announces that 3 oil tankers struck naval mines in the Strait of Hormuz after attempting to cross illegally. It also announces the downing of another MQ-9 drone.",
-          "output_text": "سپاه پاسداران اعلام کرد 3 نفتکش پس از تلاش برای عبور غیرقانونی از تنگه هرمز با مین‌های دریایی برخورد کردند. همچنین از سرنگونی یک پهپاد دیگر از نوع MQ-9 خبر داد.",
-          "last_edit_timestamp": 1797150215.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10007",
-      "sent_timestamp": 1797150021.485897,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10007,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "سپاه پاسداران اعلام کرد 3 نفتکش پس از تلاش برای عبور غیرقانونی از تنگه هرمز با مین‌های دریایی برخورد کردند. همچنین از سرنگونی یک پهپاد دیگر از نوع MQ-9 خبر داد.\n\nThe IRGC announces that 3 oil tankers struck naval mines in the Strait of Hormuz after attempting to cross illegally. It also announces the downing of another MQ-9 drone.",
-      "output_text": "سپاه پاسداران اعلام کرد 3 نفتکش پس از تلاش برای عبور غیرقانونی از تنگه هرمز با مین‌های دریایی برخورد کردند. همچنین از سرنگونی یک پهپاد دیگر از نوع MQ-9 خبر داد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797150215.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-13T08:59:43.019753+00:00"
+  "updated_at": "2026-12-13T09:26:05.924694+00:00"
 }
