@@ -1,16 +1,16 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30042,
-      "last_read_time": "2026-12-13 18:12:50 UTC"
+      "last_read_id": 30044,
+      "last_read_time": "2026-12-13 18:21:32 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10030,
-      "last_read_time": "2026-12-13 17:30:10 UTC"
+      "last_read_id": 10032,
+      "last_read_time": "2026-12-13 18:29:24 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79463,
-      "last_read_time": "2026-12-13 15:25:06 UTC"
+      "last_read_id": 79464,
+      "last_read_time": "2026-12-13 18:29:55 UTC"
     },
     "iliaen": {
       "last_read_id": 4760,
@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797018852.676187
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_10028": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1509,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 هم‌اکنون صدای انفجارهای شدیدی در تنگه هرمز شنیده می‌شود.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10028\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1509,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 هم‌اکنون صدای انفجارهای شدیدی در تنگه هرمز شنیده می‌شود.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10028\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10028,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "هم‌اکنون صدای انفجارهای شدیدی در تنگه هرمز شنیده می‌شود.\n\nLoud explosions heard in the Strait of Hormuz now.",
-          "output_text": "هم‌اکنون صدای انفجارهای شدیدی در تنگه هرمز شنیده می‌شود.",
-          "last_edit_timestamp": 1797182479.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10028",
-      "sent_timestamp": 1797182470.6292052,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10028,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "هم‌اکنون صدای انفجارهای شدیدی در تنگه هرمز شنیده می‌شود.\n\nLoud explosions heard in the Strait of Hormuz now.",
-      "output_text": "هم‌اکنون صدای انفجارهای شدیدی در تنگه هرمز شنیده می‌شود.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797182479.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-13T18:14:26.335358+00:00"
+  "updated_at": "2026-12-13T18:40:52.989961+00:00"
 }
