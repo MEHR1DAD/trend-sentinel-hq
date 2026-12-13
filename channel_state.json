@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30039,
-      "last_read_time": "2026-12-13 17:19:06 UTC"
+      "last_read_id": 30041,
+      "last_read_time": "2026-12-13 17:46:23 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10028,
-      "last_read_time": "2026-12-13 17:21:00 UTC"
+      "last_read_id": 10030,
+      "last_read_time": "2026-12-13 17:30:10 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79463,
@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1797018852.676187
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10027": {
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 سپاه پاسداران:\n\nدر ساعات گذشته، دو نفتکش متخلف در آب‌های سرزمینی تنگه هرمز بر اثر برخورد با مین‌های دریایی منفجر شدند و آتش گرفتند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10027\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidehbanEghtesad",
-          "bot_msg_id": 167,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 سپاه پاسداران:\n\nدر ساعات گذشته، دو نفتکش متخلف در آب‌های سرزمینی تنگه هرمز بر اثر برخورد با مین‌های دریایی منفجر شدند و آتش گرفتند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10027\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10027,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "سپاه پاسداران:\n\nدر ساعات گذشته، دو نفتکش متخلف در آب‌های سرزمینی تنگه هرمز بر اثر برخورد با مین‌های دریایی منفجر شدند و آتش گرفتند.\n\nThe IRGC:\n\nOver the past few hours, two noncompliant oil tankers exploded and caught fire in the territorial waters of the Strait of Hormuz after striking naval mines.",
-          "output_text": "سپاه پاسداران:\n\nدر ساعات گذشته، دو نفتکش متخلف در آب‌های سرزمینی تنگه هرمز بر اثر برخورد با مین‌های دریایی منفجر شدند و آتش گرفتند.",
-          "last_edit_timestamp": 1797182117.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10027",
-      "sent_timestamp": 1797182015.731646,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10027,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "سپاه پاسداران:\n\nدر ساعات گذشته، دو نفتکش متخلف در آب‌های سرزمینی تنگه هرمز بر اثر برخورد با مین‌های دریایی منفجر شدند و آتش گرفتند.\n\nThe IRGC:\n\nOver the past few hours, two noncompliant oil tankers exploded and caught fire in the territorial waters of the Strait of Hormuz after striking naval mines.",
-      "output_text": "سپاه پاسداران:\n\nدر ساعات گذشته، دو نفتکش متخلف در آب‌های سرزمینی تنگه هرمز بر اثر برخورد با مین‌های دریایی منفجر شدند و آتش گرفتند.",
-      "is_seismic": false,
-      "target_channel": "@DidehbanEghtesad",
-      "bot_msg_id": 167,
-      "last_edit_timestamp": 1797182117.0
-    },
     "Ali_bk_8_10028": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1509,
@@ -103,5 +68,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-13T17:21:32.659317+00:00"
+  "updated_at": "2026-12-13T17:47:56.300328+00:00"
 }
