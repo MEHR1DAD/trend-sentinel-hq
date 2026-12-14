@@ -5,12 +5,12 @@
       "last_read_time": "2026-12-14 14:57:52 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10061,
-      "last_read_time": "2026-12-14 14:52:16 UTC"
+      "last_read_id": 10063,
+      "last_read_time": "2026-12-14 15:38:40 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79469,
-      "last_read_time": "2026-12-14 15:21:09 UTC"
+      "last_read_id": 79470,
+      "last_read_time": "2026-12-14 15:22:04 UTC"
     },
     "iliaen": {
       "last_read_id": 4760,
@@ -100,8 +100,78 @@
       "output_text": "نسیم غلامی سیمیاری، زندانی سیاسی و از بازداشت‌شدگان مرتبط با خیزش «زن، زندگی، آزادی»، پس از تحمل سه سال و هفت ماه حبس بدون برخورداری از حتی یک روز مرخصی، با تودیع وثیقه ۱۰ میلیارد تومانی از زندان اوین آزاد شد.\n@VahidHeadline\n\n📡 @VahidOnline",
       "is_seismic": false,
       "last_edit_timestamp": 1797261675.0
+    },
+    "Ali_bk_8_10062": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1519,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک می‌شود.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10062\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1519,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک می‌شود.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10062\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10062,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک می‌شود.\n\nMissiles are being launched toward noncompliant ships in the Strait of Hormuz now.",
+          "output_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک می‌شود.",
+          "last_edit_timestamp": 1797262317.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10062",
+      "sent_timestamp": 1797262187.0073686,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10062,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک می‌شود.\n\nMissiles are being launched toward noncompliant ships in the Strait of Hormuz now.",
+      "output_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف در تنگه هرمز شلیک می‌شود.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797262317.0
+    },
+    "Ali_bk_8_10063": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1520,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 شنیده شدن صدای انفجار در تنگه هرمز در پی هدف قرار گرفتن کشتی‌های متخلف\n\n📝 <a href=\"https://t.me/Ali_bk_8/10063\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1520,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 شنیده شدن صدای انفجار در تنگه هرمز در پی هدف قرار گرفتن کشتی‌های متخلف\n\n📝 <a href=\"https://t.me/Ali_bk_8/10063\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10063,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "شنیده شدن صدای انفجار در تنگه هرمز در پی هدف قرار گرفتن کشتی‌های متخلف\n\nExplosions heard in the Strait of Hormuz following the targeting of noncompliant vessels",
+          "output_text": "شنیده شدن صدای انفجار در تنگه هرمز در پی هدف قرار گرفتن کشتی‌های متخلف",
+          "last_edit_timestamp": 1797262755.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10063",
+      "sent_timestamp": 1797262727.0307913,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10063,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "شنیده شدن صدای انفجار در تنگه هرمز در پی هدف قرار گرفتن کشتی‌های متخلف\n\nExplosions heard in the Strait of Hormuz following the targeting of noncompliant vessels",
+      "output_text": "شنیده شدن صدای انفجار در تنگه هرمز در پی هدف قرار گرفتن کشتی‌های متخلف",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797262755.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-14T15:22:25.909549+00:00"
+  "updated_at": "2026-12-14T15:48:46.111438+00:00"
 }
