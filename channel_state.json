@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30100,
-      "last_read_time": "2026-12-14 19:28:35 UTC"
+      "last_read_id": 30102,
+      "last_read_time": "2026-12-14 19:54:41 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10080,
-      "last_read_time": "2026-12-14 19:06:04 UTC"
+      "last_read_id": 10081,
+      "last_read_time": "2026-12-14 19:48:59 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79472,
@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1797018852.676187
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10078": {
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 سپاه پاسداران از انفجار دو نفتکش در اثر برخورد با مین‌های دریایی خبر داد؛ این دو نفتکش هنگام تلاش برای خروج از تنگه هرمز تحت حفاظت شدید ناوگان هوایی آمریکا بودند و هر دو کشتی متوقف شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10078\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1526,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 سپاه پاسداران از انفجار دو نفتکش در اثر برخورد با مین‌های دریایی خبر داد؛ این دو نفتکش هنگام تلاش برای خروج از تنگه هرمز تحت حفاظت شدید ناوگان هوایی آمریکا بودند و هر دو کشتی متوقف شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10078\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10078,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "سپاه پاسداران از انفجار دو نفتکش در اثر برخورد با مین‌های دریایی خبر داد؛ این دو نفتکش هنگام تلاش برای خروج از تنگه هرمز تحت حفاظت شدید ناوگان هوایی آمریکا بودند و هر دو کشتی متوقف شدند.\n\nThe IRGC announces that two oil tankers exploded after hitting naval mines while attempting to leave the Strait of Hormuz under heavy protection from the US air fleet. Both vessels came to a halt.",
-          "output_text": "سپاه پاسداران از انفجار دو نفتکش در اثر برخورد با مین‌های دریایی خبر داد؛ این دو نفتکش هنگام تلاش برای خروج از تنگه هرمز تحت حفاظت شدید ناوگان هوایی آمریکا بودند و هر دو کشتی متوقف شدند.",
-          "last_edit_timestamp": 1797274580.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10078",
-      "sent_timestamp": 1797274454.1943867,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10078,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "سپاه پاسداران از انفجار دو نفتکش در اثر برخورد با مین‌های دریایی خبر داد؛ این دو نفتکش هنگام تلاش برای خروج از تنگه هرمز تحت حفاظت شدید ناوگان هوایی آمریکا بودند و هر دو کشتی متوقف شدند.\n\nThe IRGC announces that two oil tankers exploded after hitting naval mines while attempting to leave the Strait of Hormuz under heavy protection from the US air fleet. Both vessels came to a halt.",
-      "output_text": "سپاه پاسداران از انفجار دو نفتکش در اثر برخورد با مین‌های دریایی خبر داد؛ این دو نفتکش هنگام تلاش برای خروج از تنگه هرمز تحت حفاظت شدید ناوگان هوایی آمریکا بودند و هر دو کشتی متوقف شدند.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797274580.0,
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1526
-    },
     "withyashar_30100": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1527,
@@ -100,8 +65,43 @@
       "output_text": "دیدبان اتاق جنگ : پرتاب چهار موشک ضدکشتی از بندرلنگه بندرملو\n@WarRoom",
       "is_seismic": false,
       "last_edit_timestamp": 1797276526.0
+    },
+    "Ali_bk_8_10081": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1528,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 هم‌اکنون موشک‌هایی از ایران به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10081\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1528,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 هم‌اکنون موشک‌هایی از ایران به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10081\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10081,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "هم‌اکنون موشک‌هایی از ایران به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\nMissiles launched from Iran toward noncompliant vessels in the Strait of Hormuz now.",
+          "output_text": "هم‌اکنون موشک‌هایی از ایران به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.",
+          "last_edit_timestamp": 1797277817.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10081",
+      "sent_timestamp": 1797277741.0085368,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10081,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "هم‌اکنون موشک‌هایی از ایران به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.\n\nMissiles launched from Iran toward noncompliant vessels in the Strait of Hormuz now.",
+      "output_text": "هم‌اکنون موشک‌هایی از ایران به سمت کشتی‌های متخلف در تنگه هرمز شلیک شدند.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797277817.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-14T19:46:36.525741+00:00"
+  "updated_at": "2026-12-14T20:12:59.855771+00:00"
 }
