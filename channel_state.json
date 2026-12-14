@@ -9,8 +9,8 @@
       "last_read_time": "2026-12-14 17:23:08 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79470,
-      "last_read_time": "2026-12-14 15:22:04 UTC"
+      "last_read_id": 79472,
+      "last_read_time": "2026-12-14 18:09:10 UTC"
     },
     "iliaen": {
       "last_read_id": 4760,
@@ -26,82 +26,47 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1797252835.2261467,
+    "@DidebanJang": 1797271464.2174737,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797018852.676187
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10070": {
+    "Ali_bk_8_10075": {
       "target_channel": "@DidebanJang",
-      "bot_msg_id": 1522,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 هم‌اکنون صدای انفجارهای شدیدی در تنگه هرمز شنیده می‌شود.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10070\">@Ali_bk_8</a>",
+      "bot_msg_id": 1524,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 شبکه ۱۴ عبری:\n\n«همه نشانه‌ها حاکی از حمله به ایران پیش از تغییر کنگره است.»\n\nشرکت‌های هواپیمایی عربی پروازهای خود را از روز ۱۸ لغو می‌کنند؛ در فضایی که احتمال رویارویی نظامی را مطرح می‌کند و ترامپ در پی فیصله دادن به آن است.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10075\">@Ali_bk_8</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
-          "bot_msg_id": 1522,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 هم‌اکنون صدای انفجارهای شدیدی در تنگه هرمز شنیده می‌شود.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10070\">@Ali_bk_8</a>"
+          "bot_msg_id": 1524,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 شبکه ۱۴ عبری:\n\n«همه نشانه‌ها حاکی از حمله به ایران پیش از تغییر کنگره است.»\n\nشرکت‌های هواپیمایی عربی پروازهای خود را از روز ۱۸ لغو می‌کنند؛ در فضایی که احتمال رویارویی نظامی را مطرح می‌کند و ترامپ در پی فیصله دادن به آن است.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10075\">@Ali_bk_8</a>"
         }
       ],
       "sources": [
         {
           "source_node": "Ali_bk_8",
-          "msg_id": 10070,
-          "media_icons": "📝",
+          "msg_id": 10075,
+          "media_icons": "🎥",
           "grouped_id": null,
-          "raw_text": "هم‌اکنون صدای انفجارهای شدیدی در تنگه هرمز شنیده می‌شود.\n\nLoud explosions heard in the Strait of Hormuz now.",
-          "output_text": "هم‌اکنون صدای انفجارهای شدیدی در تنگه هرمز شنیده می‌شود.",
-          "last_edit_timestamp": 1797267784.6565607
+          "raw_text": "شبکه ۱۴ عبری:\n\n«همه نشانه‌ها حاکی از حمله به ایران پیش از تغییر کنگره است.»\n\nشرکت‌های هواپیمایی عربی پروازهای خود را از روز ۱۸ لغو می‌کنند؛ در فضایی که احتمال رویارویی نظامی را مطرح می‌کند و ترامپ در پی فیصله دادن به آن است.\n\nHebrew Channel 14:\n\n\"All indications point to an attack on Iran before Congress changes.\"\n\nArab airlines are canceling flights starting on the 18th, amid an atmosphere suggesting the possibility of a military confrontation that Trump is seeking to bring to a decisive conclusion.",
+          "output_text": "شبکه ۱۴ عبری:\n\n«همه نشانه‌ها حاکی از حمله به ایران پیش از تغییر کنگره است.»\n\nشرکت‌های هواپیمایی عربی پروازهای خود را از روز ۱۸ لغو می‌کنند؛ در فضایی که احتمال رویارویی نظامی را مطرح می‌کند و ترامپ در پی فیصله دادن به آن است.",
+          "last_edit_timestamp": 1797271661.0
         }
       ],
-      "active_text_source": "Ali_bk_8_10070",
-      "sent_timestamp": 1797267785.065577,
+      "active_text_source": "Ali_bk_8_10075",
+      "sent_timestamp": 1797271464.7128456,
       "source_node": "Ali_bk_8",
-      "msg_id": 10070,
-      "media_icons": "📝",
+      "msg_id": 10075,
+      "media_icons": "🎥",
       "grouped_id": null,
-      "raw_text": "هم‌اکنون صدای انفجارهای شدیدی در تنگه هرمز شنیده می‌شود.\n\nLoud explosions heard in the Strait of Hormuz now.",
-      "output_text": "هم‌اکنون صدای انفجارهای شدیدی در تنگه هرمز شنیده می‌شود.",
+      "raw_text": "شبکه ۱۴ عبری:\n\n«همه نشانه‌ها حاکی از حمله به ایران پیش از تغییر کنگره است.»\n\nشرکت‌های هواپیمایی عربی پروازهای خود را از روز ۱۸ لغو می‌کنند؛ در فضایی که احتمال رویارویی نظامی را مطرح می‌کند و ترامپ در پی فیصله دادن به آن است.\n\nHebrew Channel 14:\n\n\"All indications point to an attack on Iran before Congress changes.\"\n\nArab airlines are canceling flights starting on the 18th, amid an atmosphere suggesting the possibility of a military confrontation that Trump is seeking to bring to a decisive conclusion.",
+      "output_text": "شبکه ۱۴ عبری:\n\n«همه نشانه‌ها حاکی از حمله به ایران پیش از تغییر کنگره است.»\n\nشرکت‌های هواپیمایی عربی پروازهای خود را از روز ۱۸ لغو می‌کنند؛ در فضایی که احتمال رویارویی نظامی را مطرح می‌کند و ترامپ در پی فیصله دادن به آن است.",
       "is_seismic": false,
-      "last_edit_timestamp": 1797267769.0
-    },
-    "Ali_bk_8_10074": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1523,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 ارتش ایران از وقوع آتش‌سوزی در ششمین نفتکش در شرق تنگه هرمز خبر داد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10074\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1523,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 ارتش ایران از وقوع آتش‌سوزی در ششمین نفتکش در شرق تنگه هرمز خبر داد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10074\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10074,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "ارتش ایران از وقوع آتش‌سوزی در ششمین نفتکش در شرق تنگه هرمز خبر داد.\n\nThe Iranian army announces that a fire has broken out on a sixth oil tanker in the eastern Strait of Hormuz.",
-          "output_text": "ارتش ایران از وقوع آتش‌سوزی در ششمین نفتکش در شرق تنگه هرمز خبر داد.",
-          "last_edit_timestamp": 1797269050.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10074",
-      "sent_timestamp": 1797269010.426065,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10074,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "ارتش ایران از وقوع آتش‌سوزی در ششمین نفتکش در شرق تنگه هرمز خبر داد.\n\nThe Iranian army announces that a fire has broken out on a sixth oil tanker in the eastern Strait of Hormuz.",
-      "output_text": "ارتش ایران از وقوع آتش‌سوزی در ششمین نفتکش در شرق تنگه هرمز خبر داد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797269050.0
+      "last_edit_timestamp": 1797271661.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-14T18:00:57.007821+00:00"
+  "updated_at": "2026-12-14T18:27:20.779932+00:00"
 }
