@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-14 17:58:00 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10077,
-      "last_read_time": "2026-12-14 18:43:25 UTC"
+      "last_read_id": 10080,
+      "last_read_time": "2026-12-14 19:06:04 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79472,
@@ -31,42 +31,42 @@
     "@DidebanEterazat": 1797018852.676187
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10075": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1524,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 شبکه ۱۴ عبری:\n\n«همه نشانه‌ها حاکی از حمله به ایران پیش از تغییر کنگره است.»\n\nشرکت‌های هواپیمایی عربی پروازهای خود را از روز ۱۸ لغو می‌کنند؛ در فضایی که احتمال رویارویی نظامی را مطرح می‌کند و ترامپ در پی فیصله دادن به آن است.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10075\">@Ali_bk_8</a>",
+    "Ali_bk_8_10078": {
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 سپاه پاسداران از انفجار دو نفتکش در اثر برخورد با مین‌های دریایی خبر داد؛ این دو نفتکش هنگام تلاش برای خروج از تنگه هرمز تحت حفاظت شدید ناوگان هوایی آمریکا بودند و هر دو کشتی متوقف شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10078\">@Ali_bk_8</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
-          "bot_msg_id": 1524,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 شبکه ۱۴ عبری:\n\n«همه نشانه‌ها حاکی از حمله به ایران پیش از تغییر کنگره است.»\n\nشرکت‌های هواپیمایی عربی پروازهای خود را از روز ۱۸ لغو می‌کنند؛ در فضایی که احتمال رویارویی نظامی را مطرح می‌کند و ترامپ در پی فیصله دادن به آن است.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10075\">@Ali_bk_8</a>"
+          "bot_msg_id": 1526,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 سپاه پاسداران از انفجار دو نفتکش در اثر برخورد با مین‌های دریایی خبر داد؛ این دو نفتکش هنگام تلاش برای خروج از تنگه هرمز تحت حفاظت شدید ناوگان هوایی آمریکا بودند و هر دو کشتی متوقف شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10078\">@Ali_bk_8</a>"
         }
       ],
       "sources": [
         {
           "source_node": "Ali_bk_8",
-          "msg_id": 10075,
-          "media_icons": "🎥",
+          "msg_id": 10078,
+          "media_icons": "📝",
           "grouped_id": null,
-          "raw_text": "شبکه ۱۴ عبری:\n\n«همه نشانه‌ها حاکی از حمله به ایران پیش از تغییر کنگره است.»\n\nشرکت‌های هواپیمایی عربی پروازهای خود را از روز ۱۸ لغو می‌کنند؛ در فضایی که احتمال رویارویی نظامی را مطرح می‌کند و ترامپ در پی فیصله دادن به آن است.\n\nHebrew Channel 14:\n\n\"All indications point to an attack on Iran before Congress changes.\"\n\nArab airlines are canceling flights starting on the 18th, amid an atmosphere suggesting the possibility of a military confrontation that Trump is seeking to bring to a decisive conclusion.",
-          "output_text": "شبکه ۱۴ عبری:\n\n«همه نشانه‌ها حاکی از حمله به ایران پیش از تغییر کنگره است.»\n\nشرکت‌های هواپیمایی عربی پروازهای خود را از روز ۱۸ لغو می‌کنند؛ در فضایی که احتمال رویارویی نظامی را مطرح می‌کند و ترامپ در پی فیصله دادن به آن است.",
-          "last_edit_timestamp": 1797271661.0
+          "raw_text": "سپاه پاسداران از انفجار دو نفتکش در اثر برخورد با مین‌های دریایی خبر داد؛ این دو نفتکش هنگام تلاش برای خروج از تنگه هرمز تحت حفاظت شدید ناوگان هوایی آمریکا بودند و هر دو کشتی متوقف شدند.\n\nThe IRGC announces that two oil tankers exploded after hitting naval mines while attempting to leave the Strait of Hormuz under heavy protection from the US air fleet. Both vessels came to a halt.",
+          "output_text": "سپاه پاسداران از انفجار دو نفتکش در اثر برخورد با مین‌های دریایی خبر داد؛ این دو نفتکش هنگام تلاش برای خروج از تنگه هرمز تحت حفاظت شدید ناوگان هوایی آمریکا بودند و هر دو کشتی متوقف شدند.",
+          "last_edit_timestamp": 1797274580.0
         }
       ],
-      "active_text_source": "Ali_bk_8_10075",
-      "sent_timestamp": 1797271464.7128456,
+      "active_text_source": "Ali_bk_8_10078",
+      "sent_timestamp": 1797274454.1943867,
       "source_node": "Ali_bk_8",
-      "msg_id": 10075,
-      "media_icons": "🎥",
+      "msg_id": 10078,
+      "media_icons": "📝",
       "grouped_id": null,
-      "raw_text": "شبکه ۱۴ عبری:\n\n«همه نشانه‌ها حاکی از حمله به ایران پیش از تغییر کنگره است.»\n\nشرکت‌های هواپیمایی عربی پروازهای خود را از روز ۱۸ لغو می‌کنند؛ در فضایی که احتمال رویارویی نظامی را مطرح می‌کند و ترامپ در پی فیصله دادن به آن است.\n\nHebrew Channel 14:\n\n\"All indications point to an attack on Iran before Congress changes.\"\n\nArab airlines are canceling flights starting on the 18th, amid an atmosphere suggesting the possibility of a military confrontation that Trump is seeking to bring to a decisive conclusion.",
-      "output_text": "شبکه ۱۴ عبری:\n\n«همه نشانه‌ها حاکی از حمله به ایران پیش از تغییر کنگره است.»\n\nشرکت‌های هواپیمایی عربی پروازهای خود را از روز ۱۸ لغو می‌کنند؛ در فضایی که احتمال رویارویی نظامی را مطرح می‌کند و ترامپ در پی فیصله دادن به آن است.",
+      "raw_text": "سپاه پاسداران از انفجار دو نفتکش در اثر برخورد با مین‌های دریایی خبر داد؛ این دو نفتکش هنگام تلاش برای خروج از تنگه هرمز تحت حفاظت شدید ناوگان هوایی آمریکا بودند و هر دو کشتی متوقف شدند.\n\nThe IRGC announces that two oil tankers exploded after hitting naval mines while attempting to leave the Strait of Hormuz under heavy protection from the US air fleet. Both vessels came to a halt.",
+      "output_text": "سپاه پاسداران از انفجار دو نفتکش در اثر برخورد با مین‌های دریایی خبر داد؛ این دو نفتکش هنگام تلاش برای خروج از تنگه هرمز تحت حفاظت شدید ناوگان هوایی آمریکا بودند و هر دو کشتی متوقف شدند.",
       "is_seismic": false,
-      "last_edit_timestamp": 1797271661.0
+      "last_edit_timestamp": 1797274580.0,
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1526
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-14T18:53:45.680775+00:00"
+  "updated_at": "2026-12-14T19:20:11.657583+00:00"
 }
