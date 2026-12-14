@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30085,
-      "last_read_time": "2026-12-14 11:17:06 UTC"
+      "last_read_id": 30090,
+      "last_read_time": "2026-12-14 12:39:16 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 10055,
@@ -26,47 +26,47 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1797194243.4688275,
+    "@DidebanJang": 1797251908.5620196,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797018852.676187
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10055": {
+    "withyashar_30089": {
       "target_channel": "@DidebanJang",
-      "bot_msg_id": 1514,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 نیروهای یمن از سرنگونی یک پهپاد شناسایی مسلح ترکیه‌ای از نوع «بایراکتار آکینجی» متعلق به عربستان سعودی در آسمان استان الجوف خبر دادند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10055\">@Ali_bk_8</a>",
+      "bot_msg_id": 1515,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 گزارش‌‌های زیاد از صدای ۲ انفجار در‌ جاسک 🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/30089\">@withyashar</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
-          "bot_msg_id": 1514,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 نیروهای یمن از سرنگونی یک پهپاد شناسایی مسلح ترکیه‌ای از نوع «بایراکتار آکینجی» متعلق به عربستان سعودی در آسمان استان الجوف خبر دادند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10055\">@Ali_bk_8</a>"
+          "bot_msg_id": 1515,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 گزارش‌‌های زیاد از صدای ۲ انفجار در‌ جاسک 🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/30089\">@withyashar</a>"
         }
       ],
       "sources": [
         {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10055,
+          "source_node": "withyashar",
+          "msg_id": 30089,
           "media_icons": "📝",
           "grouped_id": null,
-          "raw_text": "نیروهای یمن از سرنگونی یک پهپاد شناسایی مسلح ترکیه‌ای از نوع «بایراکتار آکینجی» متعلق به عربستان سعودی در آسمان استان الجوف خبر دادند.\n\nYemeni forces announce the downing of a Turkish-made Bayraktar Akıncı armed reconnaissance drone belonging to Saudi Arabia over Al Jawf province.",
-          "output_text": "نیروهای یمن از سرنگونی یک پهپاد شناسایی مسلح ترکیه‌ای از نوع «بایراکتار آکینجی» متعلق به عربستان سعودی در آسمان استان الجوف خبر دادند.",
-          "last_edit_timestamp": 1797247396.0
+          "raw_text": "گزارش‌‌های زیاد از صدای ۲ انفجار در‌ جاسک\n@WarRoom 🚨🚨",
+          "output_text": "گزارش‌‌های زیاد از صدای ۲ انفجار در‌ جاسک\n@WarRoom 🚨🚨",
+          "last_edit_timestamp": 1797251908.5620162
         }
       ],
-      "active_text_source": "Ali_bk_8_10055",
-      "sent_timestamp": 1797247393.8063092,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10055,
+      "active_text_source": "withyashar_30089",
+      "sent_timestamp": 1797251908.9514794,
+      "source_node": "withyashar",
+      "msg_id": 30089,
       "media_icons": "📝",
       "grouped_id": null,
-      "raw_text": "نیروهای یمن از سرنگونی یک پهپاد شناسایی مسلح ترکیه‌ای از نوع «بایراکتار آکینجی» متعلق به عربستان سعودی در آسمان استان الجوف خبر دادند.\n\nYemeni forces announce the downing of a Turkish-made Bayraktar Akıncı armed reconnaissance drone belonging to Saudi Arabia over Al Jawf province.",
-      "output_text": "نیروهای یمن از سرنگونی یک پهپاد شناسایی مسلح ترکیه‌ای از نوع «بایراکتار آکینجی» متعلق به عربستان سعودی در آسمان استان الجوف خبر دادند.",
+      "raw_text": "گزارش‌‌های زیاد از صدای ۲ انفجار در‌ جاسک\n@WarRoom 🚨🚨",
+      "output_text": "گزارش‌‌های زیاد از صدای ۲ انفجار در‌ جاسک\n@WarRoom 🚨🚨",
       "is_seismic": false,
-      "last_edit_timestamp": 1797247396.0
+      "last_edit_timestamp": 1797251860.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-14T12:21:04.216057+00:00"
+  "updated_at": "2026-12-14T12:47:27.775134+00:00"
 }
