@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-14 17:01:40 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10071,
-      "last_read_time": "2026-12-14 17:04:51 UTC"
+      "last_read_id": 10074,
+      "last_read_time": "2026-12-14 17:23:08 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79470,
@@ -65,8 +65,43 @@
       "output_text": "هم‌اکنون صدای انفجارهای شدیدی در تنگه هرمز شنیده می‌شود.",
       "is_seismic": false,
       "last_edit_timestamp": 1797267769.0
+    },
+    "Ali_bk_8_10074": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1523,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 ارتش ایران از وقوع آتش‌سوزی در ششمین نفتکش در شرق تنگه هرمز خبر داد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10074\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1523,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 ارتش ایران از وقوع آتش‌سوزی در ششمین نفتکش در شرق تنگه هرمز خبر داد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10074\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10074,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "ارتش ایران از وقوع آتش‌سوزی در ششمین نفتکش در شرق تنگه هرمز خبر داد.\n\nThe Iranian army announces that a fire has broken out on a sixth oil tanker in the eastern Strait of Hormuz.",
+          "output_text": "ارتش ایران از وقوع آتش‌سوزی در ششمین نفتکش در شرق تنگه هرمز خبر داد.",
+          "last_edit_timestamp": 1797269050.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10074",
+      "sent_timestamp": 1797269010.426065,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10074,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "ارتش ایران از وقوع آتش‌سوزی در ششمین نفتکش در شرق تنگه هرمز خبر داد.\n\nThe Iranian army announces that a fire has broken out on a sixth oil tanker in the eastern Strait of Hormuz.",
+      "output_text": "ارتش ایران از وقوع آتش‌سوزی در ششمین نفتکش در شرق تنگه هرمز خبر داد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797269050.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-14T17:08:04.663924+00:00"
+  "updated_at": "2026-12-14T17:34:30.189623+00:00"
 }
