@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30138,
-      "last_read_time": "2026-12-15 16:26:55 UTC"
+      "last_read_id": 30139,
+      "last_read_time": "2026-12-15 17:38:45 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10116,
-      "last_read_time": "2026-12-15 17:10:31 UTC"
+      "last_read_id": 10118,
+      "last_read_time": "2026-12-15 17:20:23 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79477,
@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1797018852.676187
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10112": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1539,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 شلیک موشک در چارچوب رزمایش‌های نظامی در چندین شهر ایران.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10112\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1539,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 شلیک موشک در چارچوب رزمایش‌های نظامی در چندین شهر ایران.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10112\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10112,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "شلیک موشک در چارچوب رزمایش‌های نظامی در چندین شهر ایران.\n\nMissile launches during military exercises in several Iranian cities.",
-          "output_text": "شلیک موشک در چارچوب رزمایش‌های نظامی در چندین شهر ایران.",
-          "last_edit_timestamp": 1797352687.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10112",
-      "sent_timestamp": 1797352617.870856,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10112,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "شلیک موشک در چارچوب رزمایش‌های نظامی در چندین شهر ایران.\n\nMissile launches during military exercises in several Iranian cities.",
-      "output_text": "شلیک موشک در چارچوب رزمایش‌های نظامی در چندین شهر ایران.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797352687.0
-    },
     "Ali_bk_8_10113": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1540,
@@ -137,5 +102,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-15T17:13:25.170826+00:00"
+  "updated_at": "2026-12-15T17:39:54.235334+00:00"
 }
