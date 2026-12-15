@@ -1,16 +1,16 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30146,
-      "last_read_time": "2026-12-15 20:04:15 UTC"
+      "last_read_id": 30147,
+      "last_read_time": "2026-12-15 21:16:25 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 10131,
       "last_read_time": "2026-12-15 21:06:01 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79477,
-      "last_read_time": "2026-12-15 16:12:32 UTC"
+      "last_read_id": 79478,
+      "last_read_time": "2026-12-15 21:29:20 UTC"
     },
     "iliaen": {
       "last_read_id": 4760,
@@ -31,40 +31,6 @@
     "@DidebanEterazat": 1797018852.676187
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10129": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1544,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را در پی هدف قرار گرفتن یک کشتی دیگر نشان می‌دهند.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10129\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1544,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را در پی هدف قرار گرفتن یک کشتی دیگر نشان می‌دهند.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10129\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10129,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را در پی هدف قرار گرفتن یک کشتی دیگر نشان می‌دهند.\n\nSatellite images show a fire in the Strait of Hormuz following the targeting of another vessel.",
-          "output_text": "تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را در پی هدف قرار گرفتن یک کشتی دیگر نشان می‌دهند.",
-          "last_edit_timestamp": 1797366343.6626818
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10129",
-      "sent_timestamp": 1797366344.0671005,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10129,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را در پی هدف قرار گرفتن یک کشتی دیگر نشان می‌دهند.\n\nSatellite images show a fire in the Strait of Hormuz following the targeting of another vessel.",
-      "output_text": "تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را در پی هدف قرار گرفتن یک کشتی دیگر نشان می‌دهند.",
-      "is_seismic": false
-    },
     "Ali_bk_8_10131": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1545,
@@ -102,5 +68,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-15T21:11:08.224216+00:00"
+  "updated_at": "2026-12-15T21:37:31.612772+00:00"
 }
