@@ -6,21 +6,21 @@
 - **Alerts Edited:** 0
 - **Alerts Deleted:** 0
 - **Active VIP Nodes:** 6 channels
-- **Last Message Text:** روبیو در گفت‌وگو با شبکه العربیه: جمهوری اسلامی باید به تأمین مالی گروه‌های شبه‌نظامی در منطقه پایان دهد ، همچنین اضافه 
-- **Last Message Time:** 2026-12-15 14:23:48 UTC
+- **Last Message Text:** درگیری‌های شدیدی در جبهه‌های مختلف جبل صبر، منطقه‌ای راهبردی در استان تعز، جریان دارد و جنگنده‌های سعودی برای جلوگیری از
+- **Last Message Time:** 2026-12-15 14:54:38 UTC
 
 ### 📌 حافظه وضعیت کانال‌ها (Channel Last Read Memory):
 - `@withyashar`: #30131 (2026-12-15 14:23:48 UTC)
-- `@Ali_bk_8`: #10107 (2026-12-15 14:03:14 UTC)
+- `@Ali_bk_8`: #10108 (2026-12-15 14:54:38 UTC)
 - `@VahidOnline`: #79474 (2026-12-14 21:39:40 UTC)
 - `@iliaen`: #4760 (2026-11-24 14:12:55 UTC)
 - `@netblocks`: #1591 (2026-12-12 22:54:53 UTC)
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 77m ago
-- `@DidehbanEghtesad`: Last loud alert 18690m ago
-- `@DidebanEterazat`: Last loud alert 5440m ago
+- `@DidebanJang`: Last loud alert 104m ago
+- `@DidehbanEghtesad`: Last loud alert 18716m ago
+- `@DidebanEterazat`: Last loud alert 5467m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
-- `withyashar_30130` -> @DidebanJang (#1536) (🎥, 46m ago)
+- *(No active posts in 60m edit/delete window)*

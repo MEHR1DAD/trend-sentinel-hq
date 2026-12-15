@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-15 14:23:48 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10107,
-      "last_read_time": "2026-12-15 14:03:14 UTC"
+      "last_read_id": 10108,
+      "last_read_time": "2026-12-15 14:54:38 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79474,
@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797018852.676187
   },
-  "sent_alerts_map": {
-    "withyashar_30130": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1536,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 پهپاد شناسایی در کوهستک\n\n🎥 <a href=\"https://t.me/withyashar/30130\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1536,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 پهپاد شناسایی در کوهستک\n\n🎥 <a href=\"https://t.me/withyashar/30130\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 30130,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "پهپاد شناسایی در کوهستک\n@WarRoom",
-          "output_text": "پهپاد شناسایی در کوهستک\n@WarRoom",
-          "last_edit_timestamp": 1797342943.0
-        }
-      ],
-      "active_text_source": "withyashar_30130",
-      "sent_timestamp": 1797342505.4967055,
-      "source_node": "withyashar",
-      "msg_id": 30130,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "پهپاد شناسایی در کوهستک\n@WarRoom",
-      "output_text": "پهپاد شناسایی در کوهستک\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797342943.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {
     "Ali_bk_8_10107": {
       "source_node": "Ali_bk_8",
@@ -75,5 +39,5 @@
       "grouped_id": null
     }
   },
-  "updated_at": "2026-12-15T14:34:50.572819+00:00"
+  "updated_at": "2026-12-15T15:01:16.878746+00:00"
 }
