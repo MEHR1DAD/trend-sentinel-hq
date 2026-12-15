@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30113,
-      "last_read_time": "2026-12-14 22:35:38 UTC"
+      "last_read_id": 30114,
+      "last_read_time": "2026-12-15 07:10:28 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 10097,
@@ -30,42 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797018852.676187
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_10096": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1533,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 شرکت قطری «ناقلات» اعلام کرد که کشتی حمل گاز طبیعی مایع «الخرسعة» روز گذشته هنگام عبور از نزدیکی تنگه هرمز هدف قرار گرفت.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10096\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1533,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 شرکت قطری «ناقلات» اعلام کرد که کشتی حمل گاز طبیعی مایع «الخرسعة» روز گذشته هنگام عبور از نزدیکی تنگه هرمز هدف قرار گرفت.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10096\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10096,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "شرکت قطری «ناقلات» اعلام کرد که کشتی حمل گاز طبیعی مایع «الخرسعة» روز گذشته هنگام عبور از نزدیکی تنگه هرمز هدف قرار گرفت.\n\nQatar's Nakilat announces that the LNG carrier \"Al Kharsaah\" was hit while sailing near the Strait of Hormuz yesterday.",
-          "output_text": "شرکت قطری «ناقلات» اعلام کرد که کشتی حمل گاز طبیعی مایع «الخرسعة» روز گذشته هنگام عبور از نزدیکی تنگه هرمز هدف قرار گرفت.",
-          "last_edit_timestamp": 1797314892.4242153
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10096",
-      "sent_timestamp": 1797314892.9514792,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10096,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "شرکت قطری «ناقلات» اعلام کرد که کشتی حمل گاز طبیعی مایع «الخرسعة» روز گذشته هنگام عبور از نزدیکی تنگه هرمز هدف قرار گرفت.\n\nQatar's Nakilat announces that the LNG carrier \"Al Kharsaah\" was hit while sailing near the Strait of Hormuz yesterday.",
-      "output_text": "شرکت قطری «ناقلات» اعلام کرد که کشتی حمل گاز طبیعی مایع «الخرسعة» روز گذشته هنگام عبور از نزدیکی تنگه هرمز هدف قرار گرفت.",
-      "is_seismic": false
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-15T06:47:35.624791+00:00"
+  "updated_at": "2026-12-15T07:14:01.050356+00:00"
 }
