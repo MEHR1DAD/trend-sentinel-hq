@@ -9,8 +9,8 @@
       "last_read_time": "2026-12-15 23:01:52 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79478,
-      "last_read_time": "2026-12-15 21:29:20 UTC"
+      "last_read_id": 79479,
+      "last_read_time": "2026-12-15 23:48:21 UTC"
     },
     "iliaen": {
       "last_read_id": 4760,
@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797018852.676187
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_10132": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1546,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 فعال شدن پدافند هوایی در صنعا، پایتخت یمن.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10132\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1546,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 فعال شدن پدافند هوایی در صنعا، پایتخت یمن.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10132\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10132,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "فعال شدن پدافند هوایی در صنعا، پایتخت یمن.\n\nAir defenses activated in the Yemeni capital, Sanaa.",
-          "output_text": "فعال شدن پدافند هوایی در صنعا، پایتخت یمن.",
-          "last_edit_timestamp": 1797374825.6936586
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10132",
-      "sent_timestamp": 1797374826.211997,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10132,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "فعال شدن پدافند هوایی در صنعا، پایتخت یمن.\n\nAir defenses activated in the Yemeni capital, Sanaa.",
-      "output_text": "فعال شدن پدافند هوایی در صنعا، پایتخت یمن.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797374790.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-15T23:23:33.119746+00:00"
+  "updated_at": "2026-12-15T23:49:56.675331+00:00"
 }
