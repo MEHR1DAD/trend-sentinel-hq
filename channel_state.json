@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30131,
-      "last_read_time": "2026-12-15 14:23:48 UTC"
+      "last_read_id": 30135,
+      "last_read_time": "2026-12-15 15:53:28 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10108,
-      "last_read_time": "2026-12-15 14:54:38 UTC"
+      "last_read_id": 10111,
+      "last_read_time": "2026-12-15 15:45:59 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79474,
@@ -26,11 +26,47 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1797340616.5676537,
+    "@DidebanJang": 1797349748.4834812,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797018852.676187
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "withyashar_30134": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1537,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 ترامپ: ایران ۱۱ موشک به سمت ناو هواپیمابر ما شلیک کرد، اما ما تمام آن‌ها را منهدم کردیم. باورکردنی نیست!\n\n🎥 <a href=\"https://t.me/withyashar/30134\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1537,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 ترامپ: ایران ۱۱ موشک به سمت ناو هواپیمابر ما شلیک کرد، اما ما تمام آن‌ها را منهدم کردیم. باورکردنی نیست!\n\n🎥 <a href=\"https://t.me/withyashar/30134\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 30134,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "ترامپ: ایران ۱۱ موشک به سمت ناو هواپیمابر ما شلیک کرد، اما ما تمام آن‌ها را منهدم کردیم. باورکردنی نیست!\n@WarRoom",
+          "output_text": "ترامپ: ایران ۱۱ موشک به سمت ناو هواپیمابر ما شلیک کرد، اما ما تمام آن‌ها را منهدم کردیم. باورکردنی نیست!\n@WarRoom",
+          "last_edit_timestamp": 1797349748.483478
+        }
+      ],
+      "active_text_source": "withyashar_30134",
+      "sent_timestamp": 1797349748.8877203,
+      "source_node": "withyashar",
+      "msg_id": 30134,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "ترامپ: ایران ۱۱ موشک به سمت ناو هواپیمابر ما شلیک کرد، اما ما تمام آن‌ها را منهدم کردیم. باورکردنی نیست!\n@WarRoom",
+      "output_text": "ترامپ: ایران ۱۱ موشک به سمت ناو هواپیمابر ما شلیک کرد، اما ما تمام آن‌ها را منهدم کردیم. باورکردنی نیست!\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797349738.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-15T15:27:42.313618+00:00"
+  "updated_at": "2026-12-15T15:54:07.913491+00:00"
 }
