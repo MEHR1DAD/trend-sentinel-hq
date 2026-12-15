@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-15 20:04:15 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10127,
-      "last_read_time": "2026-12-15 20:12:30 UTC"
+      "last_read_id": 10128,
+      "last_read_time": "2026-12-15 20:23:00 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79477,
@@ -30,7 +30,42 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797018852.676187
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_10129": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1544,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را در پی هدف قرار گرفتن یک کشتی دیگر نشان می‌دهند.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10129\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1544,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را در پی هدف قرار گرفتن یک کشتی دیگر نشان می‌دهند.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10129\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10129,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را در پی هدف قرار گرفتن یک کشتی دیگر نشان می‌دهند.\n\nSatellite images show a fire in the Strait of Hormuz following the targeting of another vessel.",
+          "output_text": "تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را در پی هدف قرار گرفتن یک کشتی دیگر نشان می‌دهند.",
+          "last_edit_timestamp": 1797366343.6626818
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10129",
+      "sent_timestamp": 1797366344.0671005,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10129,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را در پی هدف قرار گرفتن یک کشتی دیگر نشان می‌دهند.\n\nSatellite images show a fire in the Strait of Hormuz following the targeting of another vessel.",
+      "output_text": "تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را در پی هدف قرار گرفتن یک کشتی دیگر نشان می‌دهند.",
+      "is_seismic": false
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-15T20:18:19.079617+00:00"
+  "updated_at": "2026-12-15T20:44:44.716236+00:00"
 }
