@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30136,
-      "last_read_time": "2026-12-15 16:09:11 UTC"
+      "last_read_id": 30138,
+      "last_read_time": "2026-12-15 16:26:55 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10111,
-      "last_read_time": "2026-12-15 15:45:59 UTC"
+      "last_read_id": 10112,
+      "last_read_time": "2026-12-15 16:36:51 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79477,
@@ -100,8 +100,43 @@
       "output_text": "گفته‌های مرتبط با ایران در نشست خبری ترامپ\n\nترجمه ماشین:\nنخست‌وزیر جدید [اسرائیل] اجازه نخواهد داد ایران به سلاح هسته‌ای دست پیدا کند. این را می‌توانم به شما بگویم. او [آیزنکوت] هم به همان اندازه [نتانیاهو] قاطع است. هر دو در این مورد موضع یکسانی دارند.\n---\n آنها نفتی ندارند. آنها اصلاً نفتی ندارند. کمتر از یک هفته برایشان باقی مانده است. در واقع، قرار است همین هفته تمام شود. چه کسی می‌داند؟ چه کسی می‌داند این به چه معناست؟ تعریف کردن آن بسیار دشوار است.\n---\nدرباره حمله به ناو لینکلن: با موجی از حملات مواجه شدیم؛ ۱۱ موشک از پیشرفته‌ترین نوع که با سرعتی حدود ۶ تا ۷ هزار مایل در ساعت حرکت می‌کردند. می‌دانید، سرعت بسیار زیادی است. موشک‌هایی از پیشرفته‌ترین نوع.\n۱۱ موشک در مدت بسیار کوتاهی، حدود ۱۷ دقیقه، به سمت یک کشتی می‌آمدند و از آن ۱۱ موشک، هر ۱۱ موشک سرنگون شدند.\n\n📡 @VahidOnline",
       "is_seismic": false,
       "last_edit_timestamp": 1797351339.0
+    },
+    "Ali_bk_8_10112": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1539,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 شلیک موشک در چارچوب رزمایش‌های نظامی در چندین شهر ایران.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10112\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1539,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 شلیک موشک در چارچوب رزمایش‌های نظامی در چندین شهر ایران.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10112\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10112,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "شلیک موشک در چارچوب رزمایش‌های نظامی در چندین شهر ایران.\n\nMissile launches during military exercises in several Iranian cities.",
+          "output_text": "شلیک موشک در چارچوب رزمایش‌های نظامی در چندین شهر ایران.",
+          "last_edit_timestamp": 1797352687.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10112",
+      "sent_timestamp": 1797352617.870856,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10112,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "شلیک موشک در چارچوب رزمایش‌های نظامی در چندین شهر ایران.\n\nMissile launches during military exercises in several Iranian cities.",
+      "output_text": "شلیک موشک در چارچوب رزمایش‌های نظامی در چندین شهر ایران.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797352687.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-15T16:20:30.889530+00:00"
+  "updated_at": "2026-12-15T16:46:57.579752+00:00"
 }
