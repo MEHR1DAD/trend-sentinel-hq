@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30181,
-      "last_read_time": "2026-12-16 15:51:01 UTC"
+      "last_read_id": 30183,
+      "last_read_time": "2026-12-16 15:59:53 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10153,
-      "last_read_time": "2026-12-16 15:37:36 UTC"
+      "last_read_id": 10154,
+      "last_read_time": "2026-12-16 16:16:39 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79479,
@@ -65,8 +65,43 @@
       "output_text": "هم‌اکنون صدای چندین انفجار پیاپی در تنگه هرمز شنیده می‌شود.",
       "is_seismic": false,
       "last_edit_timestamp": 1797435492.0
+    },
+    "withyashar_30183": {
+      "target_channel": "@DidebanEterazat",
+      "bot_msg_id": 118,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 گویا دیشب یکی میره نمایشگاه خیابان طالقانی اهواز که یه لندکروز ۲۰۲۶ بخره. همونو سوار میشه گازشو میگیره در میره. مالک همچنان به دنبال دزد و تا کنون خبری نشده.\n\n🎥 <a href=\"https://t.me/withyashar/30183\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanEterazat",
+          "bot_msg_id": 118,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 گویا دیشب یکی میره نمایشگاه خیابان طالقانی اهواز که یه لندکروز ۲۰۲۶ بخره. همونو سوار میشه گازشو میگیره در میره. مالک همچنان به دنبال دزد و تا کنون خبری نشده.\n\n🎥 <a href=\"https://t.me/withyashar/30183\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 30183,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "گویا دیشب یکی میره نمایشگاه خیابان طالقانی اهواز که یه لندکروز ۲۰۲۶ بخره. همونو سوار میشه گازشو میگیره در میره. مالک همچنان به دنبال دزد و تا کنون خبری نشده.\n@WarRoom",
+          "output_text": "گویا دیشب یکی میره نمایشگاه خیابان طالقانی اهواز که یه لندکروز ۲۰۲۶ بخره. همونو سوار میشه گازشو میگیره در میره. مالک همچنان به دنبال دزد و تا کنون خبری نشده.\n@WarRoom",
+          "last_edit_timestamp": 1797436815.3019273
+        }
+      ],
+      "active_text_source": "withyashar_30183",
+      "sent_timestamp": 1797436815.6773043,
+      "source_node": "withyashar",
+      "msg_id": 30183,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "گویا دیشب یکی میره نمایشگاه خیابان طالقانی اهواز که یه لندکروز ۲۰۲۶ بخره. همونو سوار میشه گازشو میگیره در میره. مالک همچنان به دنبال دزد و تا کنون خبری نشده.\n@WarRoom",
+      "output_text": "گویا دیشب یکی میره نمایشگاه خیابان طالقانی اهواز که یه لندکروز ۲۰۲۶ بخره. همونو سوار میشه گازشو میگیره در میره. مالک همچنان به دنبال دزد و تا کنون خبری نشده.\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797436805.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-16T15:57:49.822231+00:00"
+  "updated_at": "2026-12-16T16:24:16.165841+00:00"
 }
