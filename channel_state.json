@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1797018852.676187
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10138": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1549,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 نیروی دریایی ارتش ایران:\n\nیک نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10138\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1549,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 نیروی دریایی ارتش ایران:\n\nیک نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10138\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10138,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "نیروی دریایی ارتش ایران:\n\nیک نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شد.\n\nIranian Navy:\n\nA noncompliant oil tanker caught fire east of the Strait of Hormuz.",
-          "output_text": "نیروی دریایی ارتش ایران:\n\nیک نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شد.",
-          "last_edit_timestamp": 1797404330.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10138",
-      "sent_timestamp": 1797403982.808023,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10138,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "نیروی دریایی ارتش ایران:\n\nیک نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شد.\n\nIranian Navy:\n\nA noncompliant oil tanker caught fire east of the Strait of Hormuz.",
-      "output_text": "نیروی دریایی ارتش ایران:\n\nیک نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797404330.0
-    },
     "withyashar_30160": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1551,
@@ -103,5 +68,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-16T07:34:52.944178+00:00"
+  "updated_at": "2026-12-16T08:01:17.757339+00:00"
 }
