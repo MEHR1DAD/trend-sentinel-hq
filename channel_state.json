@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30193,
-      "last_read_time": "2026-12-16 18:58:52 UTC"
+      "last_read_id": 30195,
+      "last_read_time": "2026-12-16 20:24:26 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10177,
-      "last_read_time": "2026-12-16 19:50:27 UTC"
+      "last_read_id": 10180,
+      "last_read_time": "2026-12-16 20:24:18 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79488,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797410837.44837
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "withyashar_30195": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1560,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 اتاق جنگ با یاشار : یک فروند پی-8 پوسایدن شش سوخترسان و یک پهپاد MQ-4C آمریکایی همکنون در حال انجام مأموریت در منطقه تنگه هرمز و خلیج فارس میباشند. 🚨🚨🚨\n\n📷 <a href=\"https://t.me/withyashar/30195\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1560,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 اتاق جنگ با یاشار : یک فروند پی-8 پوسایدن شش سوخترسان و یک پهپاد MQ-4C آمریکایی همکنون در حال انجام مأموریت در منطقه تنگه هرمز و خلیج فارس میباشند. 🚨🚨🚨\n\n📷 <a href=\"https://t.me/withyashar/30195\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 30195,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "اتاق جنگ با یاشار : یک فروند پی-8 پوسایدن شش سوخترسان و یک پهپاد MQ-4C آمریکایی همکنون در حال انجام مأموریت در منطقه تنگه هرمز و خلیج فارس میباشند.\n@WarRoom 🚨🚨🚨",
+          "output_text": "اتاق جنگ با یاشار : یک فروند پی-8 پوسایدن شش سوخترسان و یک پهپاد MQ-4C آمریکایی همکنون در حال انجام مأموریت در منطقه تنگه هرمز و خلیج فارس میباشند.\n@WarRoom 🚨🚨🚨",
+          "last_edit_timestamp": 1797452694.7065077
+        }
+      ],
+      "active_text_source": "withyashar_30195",
+      "sent_timestamp": 1797452695.2503383,
+      "source_node": "withyashar",
+      "msg_id": 30195,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "اتاق جنگ با یاشار : یک فروند پی-8 پوسایدن شش سوخترسان و یک پهپاد MQ-4C آمریکایی همکنون در حال انجام مأموریت در منطقه تنگه هرمز و خلیج فارس میباشند.\n@WarRoom 🚨🚨🚨",
+      "output_text": "اتاق جنگ با یاشار : یک فروند پی-8 پوسایدن شش سوخترسان و یک پهپاد MQ-4C آمریکایی همکنون در حال انجام مأموریت در منطقه تنگه هرمز و خلیج فارس میباشند.\n@WarRoom 🚨🚨🚨",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797452677.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-16T20:14:26.220474+00:00"
+  "updated_at": "2026-12-16T20:40:53.492706+00:00"
 }
