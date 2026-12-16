@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797410837.44837
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_10143": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1553,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 هم‌اکنون موشکی به سمت تنگه هرمز شلیک شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10143\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1553,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 هم‌اکنون موشکی به سمت تنگه هرمز شلیک شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10143\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10143,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "هم‌اکنون موشکی به سمت تنگه هرمز شلیک شد.\n\nA missile has been launched toward the Strait of Hormuz now.",
-          "output_text": "هم‌اکنون موشکی به سمت تنگه هرمز شلیک شد.",
-          "last_edit_timestamp": 1797420063.4647317
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10143",
-      "sent_timestamp": 1797420063.963777,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10143,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "هم‌اکنون موشکی به سمت تنگه هرمز شلیک شد.\n\nA missile has been launched toward the Strait of Hormuz now.",
-      "output_text": "هم‌اکنون موشکی به سمت تنگه هرمز شلیک شد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797420046.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-16T11:59:33.400944+00:00"
+  "updated_at": "2026-12-16T12:26:01.039164+00:00"
 }
