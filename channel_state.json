@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797018852.676187
   },
-  "sent_alerts_map": {
-    "withyashar_30160": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1551,
-      "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 دیدبان اتاق جنگ : الان پرتاب موشک از پشت کوه صفه اصفهان\n\n🎥 <a href=\"https://t.me/withyashar/30160\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1551,
-          "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 دیدبان اتاق جنگ : الان پرتاب موشک از پشت کوه صفه اصفهان\n\n🎥 <a href=\"https://t.me/withyashar/30160\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 30160,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "دیدبان اتاق جنگ : الان پرتاب موشک از پشت کوه صفه اصفهان\n@WarRoom",
-          "output_text": "دیدبان اتاق جنگ : الان پرتاب موشک از پشت کوه صفه اصفهان\n@WarRoom",
-          "last_edit_timestamp": 1797405292.1117263
-        }
-      ],
-      "active_text_source": "withyashar_30160",
-      "sent_timestamp": 1797405292.6017795,
-      "source_node": "withyashar",
-      "msg_id": 30160,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "دیدبان اتاق جنگ : الان پرتاب موشک از پشت کوه صفه اصفهان\n@WarRoom",
-      "output_text": "دیدبان اتاق جنگ : الان پرتاب موشک از پشت کوه صفه اصفهان\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797405287.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-16T08:01:17.757339+00:00"
+  "updated_at": "2026-12-16T08:27:45.399683+00:00"
 }
