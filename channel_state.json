@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-17 09:56:29 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10196,
-      "last_read_time": "2026-12-17 11:24:57 UTC"
+      "last_read_id": 10201,
+      "last_read_time": "2026-12-17 12:01:12 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79493,
@@ -31,42 +31,42 @@
     "@DidebanEterazat": 1797410837.44837
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10194": {
+    "Ali_bk_8_10198": {
       "target_channel": "@DidebanJang",
-      "bot_msg_id": 1567,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 ارتش ایران:\n\nسامانه‌های جنگ الکترونیک یک پهپاد آمریکایی از نوع MQM-170 را در محدوده جنوب جزیره قشم و غرب تنگه هرمز سرنگون کردند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10194\">@Ali_bk_8</a>",
+      "bot_msg_id": 1568,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 هم‌اکنون 3 موشک به سمت تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10198\">@Ali_bk_8</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
-          "bot_msg_id": 1567,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 ارتش ایران:\n\nسامانه‌های جنگ الکترونیک یک پهپاد آمریکایی از نوع MQM-170 را در محدوده جنوب جزیره قشم و غرب تنگه هرمز سرنگون کردند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10194\">@Ali_bk_8</a>"
+          "bot_msg_id": 1568,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 هم‌اکنون 3 موشک به سمت تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10198\">@Ali_bk_8</a>"
         }
       ],
       "sources": [
         {
           "source_node": "Ali_bk_8",
-          "msg_id": 10194,
-          "media_icons": "📷",
+          "msg_id": 10198,
+          "media_icons": "📝",
           "grouped_id": null,
-          "raw_text": "ارتش ایران:\n\nسامانه‌های جنگ الکترونیک یک پهپاد آمریکایی از نوع MQM-170 را در محدوده جنوب جزیره قشم و غرب تنگه هرمز سرنگون کردند.\n\nThe Iranian Army:\n\nElectronic warfare systems shot down a US MQM-170 drone south of Qeshm Island and west of the Strait of Hormuz.",
-          "output_text": "ارتش ایران:\n\nسامانه‌های جنگ الکترونیک یک پهپاد آمریکایی از نوع MQM-170 را در محدوده جنوب جزیره قشم و غرب تنگه هرمز سرنگون کردند.",
-          "last_edit_timestamp": 1797505202.0
+          "raw_text": "هم‌اکنون 3 موشک به سمت تنگه هرمز شلیک شدند.\n\n3 missiles launched toward the Strait of Hormuz now.",
+          "output_text": "هم‌اکنون 3 موشک به سمت تنگه هرمز شلیک شدند.",
+          "last_edit_timestamp": 1797508722.0
         }
       ],
-      "active_text_source": "Ali_bk_8_10194",
-      "sent_timestamp": 1797505142.8059192,
+      "active_text_source": "Ali_bk_8_10198",
+      "sent_timestamp": 1797508718.8606198,
       "source_node": "Ali_bk_8",
-      "msg_id": 10194,
-      "media_icons": "📷",
+      "msg_id": 10198,
+      "media_icons": "📝",
       "grouped_id": null,
-      "raw_text": "ارتش ایران:\n\nسامانه‌های جنگ الکترونیک یک پهپاد آمریکایی از نوع MQM-170 را در محدوده جنوب جزیره قشم و غرب تنگه هرمز سرنگون کردند.\n\nThe Iranian Army:\n\nElectronic warfare systems shot down a US MQM-170 drone south of Qeshm Island and west of the Strait of Hormuz.",
-      "output_text": "ارتش ایران:\n\nسامانه‌های جنگ الکترونیک یک پهپاد آمریکایی از نوع MQM-170 را در محدوده جنوب جزیره قشم و غرب تنگه هرمز سرنگون کردند.",
+      "raw_text": "هم‌اکنون 3 موشک به سمت تنگه هرمز شلیک شدند.\n\n3 missiles launched toward the Strait of Hormuz now.",
+      "output_text": "هم‌اکنون 3 موشک به سمت تنگه هرمز شلیک شدند.",
       "is_seismic": false,
-      "last_edit_timestamp": 1797505202.0
+      "last_edit_timestamp": 1797508722.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-17T11:39:31.135942+00:00"
+  "updated_at": "2026-12-17T12:05:59.573273+00:00"
 }
