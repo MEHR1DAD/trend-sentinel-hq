@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30215,
-      "last_read_time": "2026-12-17 08:23:51 UTC"
+      "last_read_id": 30218,
+      "last_read_time": "2026-12-17 08:59:14 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10187,
-      "last_read_time": "2026-12-17 07:25:21 UTC"
+      "last_read_id": 10189,
+      "last_read_time": "2026-12-17 08:44:39 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79493,
@@ -26,11 +26,82 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1797476690.0202813,
+    "@DidebanJang": 1797496720.9925113,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797410837.44837
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "withyashar_30216": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1564,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 گزارش زیاد از انفجار شدید مهمات پرتقالی‌ها در بندر‌عباس\n\n📝 <a href=\"https://t.me/withyashar/30216\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1564,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 گزارش زیاد از انفجار شدید مهمات پرتقالی‌ها در بندر‌عباس\n\n📝 <a href=\"https://t.me/withyashar/30216\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 30216,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "گزارش زیاد از انفجار شدید مهمات پرتقالی‌ها در بندر‌عباس\n@WarRoom",
+          "output_text": "گزارش زیاد از انفجار شدید مهمات پرتقالی‌ها در بندر‌عباس\n@WarRoom",
+          "last_edit_timestamp": 1797496720.9925086
+        }
+      ],
+      "active_text_source": "withyashar_30216",
+      "sent_timestamp": 1797496721.3807786,
+      "source_node": "withyashar",
+      "msg_id": 30216,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "گزارش زیاد از انفجار شدید مهمات پرتقالی‌ها در بندر‌عباس\n@WarRoom",
+      "output_text": "گزارش زیاد از انفجار شدید مهمات پرتقالی‌ها در بندر‌عباس\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797496699.0
+    },
+    "withyashar_30217": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1565,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 گزارش شدید دو انفجار از مهمات باقی مانده از عملیات بازپسگیری اصفهان ، نبرد مورچه‌خورت با پیروزی نادر‌شاه افشار (ناپلئون شرق) بر اشرف افغان\n\n📝 <a href=\"https://t.me/withyashar/30217\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1565,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 گزارش شدید دو انفجار از مهمات باقی مانده از عملیات بازپسگیری اصفهان ، نبرد مورچه‌خورت با پیروزی نادر‌شاه افشار (ناپلئون شرق) بر اشرف افغان\n\n📝 <a href=\"https://t.me/withyashar/30217\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 30217,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "گزارش شدید دو انفجار از مهمات باقی مانده از عملیات بازپسگیری اصفهان ، نبرد مورچه‌خورت با پیروزی نادر‌شاه افشار (ناپلئون شرق) بر اشرف افغان\n@WarRoom",
+          "output_text": "گزارش شدید دو انفجار از مهمات باقی مانده از عملیات بازپسگیری اصفهان ، نبرد مورچه‌خورت با پیروزی نادر‌شاه افشار (ناپلئون شرق) بر اشرف افغان\n@WarRoom",
+          "last_edit_timestamp": 1797497409.3129613
+        }
+      ],
+      "active_text_source": "withyashar_30217",
+      "sent_timestamp": 1797497409.6939466,
+      "source_node": "withyashar",
+      "msg_id": 30217,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "گزارش شدید دو انفجار از مهمات باقی مانده از عملیات بازپسگیری اصفهان ، نبرد مورچه‌خورت با پیروزی نادر‌شاه افشار (ناپلئون شرق) بر اشرف افغان\n@WarRoom",
+      "output_text": "گزارش شدید دو انفجار از مهمات باقی مانده از عملیات بازپسگیری اصفهان ، نبرد مورچه‌خورت با پیروزی نادر‌شاه افشار (ناپلئون شرق) بر اشرف افغان\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797497402.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-17T08:34:18.326293+00:00"
+  "updated_at": "2026-12-17T09:00:40.253915+00:00"
 }
