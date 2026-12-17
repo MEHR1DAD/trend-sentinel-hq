@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-17 15:33:35 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10207,
-      "last_read_time": "2026-12-17 14:56:20 UTC"
+      "last_read_id": 10208,
+      "last_read_time": "2026-12-17 15:48:50 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79493,
@@ -65,8 +65,43 @@
       "output_text": "یک فروند هواپیمای باری IL-62MGr متعلق به شرکت هواپیمایی رادا ایرلاینز بلاروس، حامل محموله‌ای از شهر اورومچی چین، در تهران فرود آمد. این دومین پرواز از این نوع در هفته جاری است. بلاروس از جمله کشورهایی بود که به قطعنامه سازمان ملل در محکومیت نقض حقوق بشر در ایران رأی مخالف داد.\n@WarRoom",
       "is_seismic": false,
       "last_edit_timestamp": 1797521629.0
+    },
+    "Ali_bk_8_10208": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1569,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 هم‌اکنون دو موشک به سمت کشتی‌های متخلف در تنگه هرمز شلیک شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10208\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1569,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 هم‌اکنون دو موشک به سمت کشتی‌های متخلف در تنگه هرمز شلیک شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10208\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10208,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "هم‌اکنون دو موشک به سمت کشتی‌های متخلف در تنگه هرمز شلیک شد.\n\nTwo missiles have just been launched toward noncompliant vessels in the Strait of Hormuz.",
+          "output_text": "هم‌اکنون دو موشک به سمت کشتی‌های متخلف در تنگه هرمز شلیک شد.",
+          "last_edit_timestamp": 1797522565.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10208",
+      "sent_timestamp": 1797522549.7688277,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10208,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "هم‌اکنون دو موشک به سمت کشتی‌های متخلف در تنگه هرمز شلیک شد.\n\nTwo missiles have just been launched toward noncompliant vessels in the Strait of Hormuz.",
+      "output_text": "هم‌اکنون دو موشک به سمت کشتی‌های متخلف در تنگه هرمز شلیک شد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797522565.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-17T15:37:05.239004+00:00"
+  "updated_at": "2026-12-17T16:03:30.810263+00:00"
 }
