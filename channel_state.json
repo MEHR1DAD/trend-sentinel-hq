@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30203,
-      "last_read_time": "2026-12-16 22:57:42 UTC"
+      "last_read_id": 30204,
+      "last_read_time": "2026-12-17 06:10:56 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 10186,
@@ -30,42 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797410837.44837
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_10186": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1562,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 نیروی دریایی بریتانیا اعلام کرد یک کشتی در تنگه هرمز مورد حمله قرار گرفته است.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10186\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1562,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 نیروی دریایی بریتانیا اعلام کرد یک کشتی در تنگه هرمز مورد حمله قرار گرفته است.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10186\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10186,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "نیروی دریایی بریتانیا اعلام کرد یک کشتی در تنگه هرمز مورد حمله قرار گرفته است.\n\nThe British Navy announces that a vessel has come under attack in the Strait of Hormuz.",
-          "output_text": "نیروی دریایی بریتانیا اعلام کرد یک کشتی در تنگه هرمز مورد حمله قرار گرفته است.",
-          "last_edit_timestamp": 1797484810.9961872
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10186",
-      "sent_timestamp": 1797484811.3380308,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10186,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "نیروی دریایی بریتانیا اعلام کرد یک کشتی در تنگه هرمز مورد حمله قرار گرفته است.\n\nThe British Navy announces that a vessel has come under attack in the Strait of Hormuz.",
-      "output_text": "نیروی دریایی بریتانیا اعلام کرد یک کشتی در تنگه هرمز مورد حمله قرار گرفته است.",
-      "is_seismic": false
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-17T05:55:39.264400+00:00"
+  "updated_at": "2026-12-17T06:22:02.606452+00:00"
 }
