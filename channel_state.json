@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30303,
-      "last_read_time": "2026-12-18 19:45:44 UTC"
+      "last_read_id": 30304,
+      "last_read_time": "2026-12-18 20:06:04 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10269,
-      "last_read_time": "2026-12-18 19:40:27 UTC"
+      "last_read_id": 10270,
+      "last_read_time": "2026-12-18 20:01:47 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79510,
@@ -65,8 +65,43 @@
       "output_text": "ارتش ایران از وقوع آتش‌سوزی در یک نفتکش متخلف در شرق تنگه هرمز خبر داد.",
       "is_seismic": false,
       "last_edit_timestamp": 1797622107.0
+    },
+    "Ali_bk_8_10270": {
+      "target_channel": "@DidehbanEghtesad",
+      "bot_msg_id": 177,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 تصاویر جدید از یک نفتکش هدف‌قرارگرفته در تنگه هرمز.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10270\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidehbanEghtesad",
+          "bot_msg_id": 177,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 تصاویر جدید از یک نفتکش هدف‌قرارگرفته در تنگه هرمز.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10270\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10270,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "تصاویر جدید از یک نفتکش هدف‌قرارگرفته در تنگه هرمز.\n\nNew footage of an oil tanker targeted in the Strait of Hormuz.",
+          "output_text": "تصاویر جدید از یک نفتکش هدف‌قرارگرفته در تنگه هرمز.",
+          "last_edit_timestamp": 1797624153.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10270",
+      "sent_timestamp": 1797624109.131416,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10270,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "تصاویر جدید از یک نفتکش هدف‌قرارگرفته در تنگه هرمز.\n\nNew footage of an oil tanker targeted in the Strait of Hormuz.",
+      "output_text": "تصاویر جدید از یک نفتکش هدف‌قرارگرفته در تنگه هرمز.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797624153.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-18T19:48:56.239869+00:00"
+  "updated_at": "2026-12-18T20:15:40.249923+00:00"
 }
