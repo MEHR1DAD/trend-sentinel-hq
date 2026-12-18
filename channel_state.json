@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30284,
-      "last_read_time": "2026-12-18 13:12:59 UTC"
+      "last_read_id": 30285,
+      "last_read_time": "2026-12-18 13:22:50 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 10247,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797528556.785628
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "withyashar_30285": {
+      "target_channel": "@DidebanEterazat",
+      "bot_msg_id": 131,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 شیرین عبادی: درباره وضعیت وخیم جسمانی آرزو کشور، زندانی سیاسی محکوم به ۱۲ سال حبس در اصفهان، هشدار داد و خواستار آزادی فوری و فراهم‌شدن امکان درمان او شد.\n\n📝 <a href=\"https://t.me/withyashar/30285\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanEterazat",
+          "bot_msg_id": 131,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 شیرین عبادی: درباره وضعیت وخیم جسمانی آرزو کشور، زندانی سیاسی محکوم به ۱۲ سال حبس در اصفهان، هشدار داد و خواستار آزادی فوری و فراهم‌شدن امکان درمان او شد.\n\n📝 <a href=\"https://t.me/withyashar/30285\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 30285,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "شیرین عبادی: درباره وضعیت وخیم جسمانی آرزو کشور، زندانی سیاسی محکوم به ۱۲ سال حبس در اصفهان، هشدار داد و خواستار آزادی فوری و فراهم‌شدن امکان درمان او شد.\n@WarRoom",
+          "output_text": "شیرین عبادی: درباره وضعیت وخیم جسمانی آرزو کشور، زندانی سیاسی محکوم به ۱۲ سال حبس در اصفهان، هشدار داد و خواستار آزادی فوری و فراهم‌شدن امکان درمان او شد.\n@WarRoom",
+          "last_edit_timestamp": 1797600195.704066
+        }
+      ],
+      "active_text_source": "withyashar_30285",
+      "sent_timestamp": 1797600196.4464092,
+      "source_node": "withyashar",
+      "msg_id": 30285,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "شیرین عبادی: درباره وضعیت وخیم جسمانی آرزو کشور، زندانی سیاسی محکوم به ۱۲ سال حبس در اصفهان، هشدار داد و خواستار آزادی فوری و فراهم‌شدن امکان درمان او شد.\n@WarRoom",
+      "output_text": "شیرین عبادی: درباره وضعیت وخیم جسمانی آرزو کشور، زندانی سیاسی محکوم به ۱۲ سال حبس در اصفهان، هشدار داد و خواستار آزادی فوری و فراهم‌شدن امکان درمان او شد.\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797600186.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-18T13:21:40.972098+00:00"
+  "updated_at": "2026-12-18T13:48:15.167215+00:00"
 }
