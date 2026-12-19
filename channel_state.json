@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-19 21:00:59 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10314,
-      "last_read_time": "2026-12-19 21:01:18 UTC"
+      "last_read_id": 10316,
+      "last_read_time": "2026-12-19 21:24:42 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79514,
@@ -30,7 +30,78 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797528556.785628
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_10315": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1591,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف بیشتری در تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10315\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1591,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف بیشتری در تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10315\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10315,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف بیشتری در تنگه هرمز شلیک شدند.\n\nMissiles launched toward more noncompliant vessels in the Strait of Hormuz now.",
+          "output_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف بیشتری در تنگه هرمز شلیک شدند.",
+          "last_edit_timestamp": 1797715281.8770156
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10315",
+      "sent_timestamp": 1797715282.42611,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10315,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف بیشتری در تنگه هرمز شلیک شدند.\n\nMissiles launched toward more noncompliant vessels in the Strait of Hormuz now.",
+      "output_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف بیشتری در تنگه هرمز شلیک شدند.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797715249.0
+    },
+    "Ali_bk_8_10316": {
+      "target_channel": "@DidebanEterazat",
+      "bot_msg_id": 139,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در بزرگراه ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10316\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanEterazat",
+          "bot_msg_id": 139,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در بزرگراه ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10316\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10316,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در بزرگراه ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.\n\nBen-Gvir falls to the ground as police disperse protesters opposing Gadi Eisenkot's government on the Ayalon Highway using water cannon vehicles.",
+          "output_text": "بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در بزرگراه ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.",
+          "last_edit_timestamp": 1797715781.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10316",
+      "sent_timestamp": 1797715736.569215,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10316,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در بزرگراه ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.\n\nBen-Gvir falls to the ground as police disperse protesters opposing Gadi Eisenkot's government on the Ayalon Highway using water cannon vehicles.",
+      "output_text": "بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در بزرگراه ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797715781.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-19T21:01:35.677416+00:00"
+  "updated_at": "2026-12-19T21:32:22.070847+00:00"
 }
