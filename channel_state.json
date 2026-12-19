@@ -70,13 +70,13 @@
       "target_channel": "@DidebanEterazat",
       "bot_msg_id": 139,
       "status_icon": "🔕",
-      "last_formatted_text": "🔕 بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در بزرگراه ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10316\">@Ali_bk_8</a>",
+      "last_formatted_text": "🔕 بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در خیابان ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10316\">@Ali_bk_8</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanEterazat",
           "bot_msg_id": 139,
           "status_icon": "🔕",
-          "last_formatted_text": "🔕 بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در بزرگراه ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10316\">@Ali_bk_8</a>"
+          "last_formatted_text": "🔕 بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در خیابان ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10316\">@Ali_bk_8</a>"
         }
       ],
       "sources": [
@@ -85,9 +85,9 @@
           "msg_id": 10316,
           "media_icons": "🎥",
           "grouped_id": null,
-          "raw_text": "بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در بزرگراه ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.\n\nBen-Gvir falls to the ground as police disperse protesters opposing Gadi Eisenkot's government on the Ayalon Highway using water cannon vehicles.",
-          "output_text": "بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در بزرگراه ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.",
-          "last_edit_timestamp": 1797715781.0
+          "raw_text": "بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در خیابان ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.\n\nBen-Gvir falls to the ground as police disperse protesters opposing Gadi Eisenkot's government on Ayalon Street using water cannon vehicles.",
+          "output_text": "بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در خیابان ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.",
+          "last_edit_timestamp": 1797716214.0
         }
       ],
       "active_text_source": "Ali_bk_8_10316",
@@ -96,12 +96,12 @@
       "msg_id": 10316,
       "media_icons": "🎥",
       "grouped_id": null,
-      "raw_text": "بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در بزرگراه ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.\n\nBen-Gvir falls to the ground as police disperse protesters opposing Gadi Eisenkot's government on the Ayalon Highway using water cannon vehicles.",
-      "output_text": "بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در بزرگراه ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.",
+      "raw_text": "بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در خیابان ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.\n\nBen-Gvir falls to the ground as police disperse protesters opposing Gadi Eisenkot's government on Ayalon Street using water cannon vehicles.",
+      "output_text": "بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در خیابان ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.",
       "is_seismic": false,
-      "last_edit_timestamp": 1797715781.0
+      "last_edit_timestamp": 1797716214.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-19T21:32:22.070847+00:00"
+  "updated_at": "2026-12-19T21:58:52.234149+00:00"
 }
