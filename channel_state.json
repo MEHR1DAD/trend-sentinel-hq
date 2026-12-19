@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797528556.785628
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_10316": {
-      "target_channel": "@DidebanEterazat",
-      "bot_msg_id": 139,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در خیابان ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10316\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanEterazat",
-          "bot_msg_id": 139,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در خیابان ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10316\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10316,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در خیابان ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.\n\nBen-Gvir falls to the ground as police disperse protesters opposing Gadi Eisenkot's government on Ayalon Street using water cannon vehicles.",
-          "output_text": "بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در خیابان ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.",
-          "last_edit_timestamp": 1797716214.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10316",
-      "sent_timestamp": 1797715736.569215,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10316,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در خیابان ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.\n\nBen-Gvir falls to the ground as police disperse protesters opposing Gadi Eisenkot's government on Ayalon Street using water cannon vehicles.",
-      "output_text": "بن‌گویر هنگام متفرق کردن معترضان مخالف دولت گادی آیزنکوت در خیابان ایالون با استفاده از خودروهای آب‌پاش، به زمین می‌افتد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797716214.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-19T22:25:20.701125+00:00"
+  "updated_at": "2026-12-19T22:51:49.636593+00:00"
 }
