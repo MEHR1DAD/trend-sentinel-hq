@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30344,
-      "last_read_time": "2026-12-19 16:34:27 UTC"
+      "last_read_id": 30345,
+      "last_read_time": "2026-12-19 16:54:34 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10300,
-      "last_read_time": "2026-12-19 16:09:34 UTC"
+      "last_read_id": 10301,
+      "last_read_time": "2026-12-19 17:01:48 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79511,
@@ -30,78 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797528556.785628
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_10298": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1587,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 سپاه پاسداران از انفجار دو نفتکش متخلف در شرق تنگه هرمز خبر داد؛ شمار کشتی‌های آسیب‌دیده به چهار فروند افزایش یافت.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10298\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1587,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 سپاه پاسداران از انفجار دو نفتکش متخلف در شرق تنگه هرمز خبر داد؛ شمار کشتی‌های آسیب‌دیده به چهار فروند افزایش یافت.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10298\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10298,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "سپاه پاسداران از انفجار دو نفتکش متخلف در شرق تنگه هرمز خبر داد؛ شمار کشتی‌های آسیب‌دیده به چهار فروند افزایش یافت.\n\nThe IRGC announces the explosion of two non-compliant oil tankers east of the Strait of Hormuz, bringing the number of damaged vessels to four.",
-          "output_text": "سپاه پاسداران از انفجار دو نفتکش متخلف در شرق تنگه هرمز خبر داد؛ شمار کشتی‌های آسیب‌دیده به چهار فروند افزایش یافت.",
-          "last_edit_timestamp": 1797695110.4339435
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10298",
-      "sent_timestamp": 1797695110.838745,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10298,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "سپاه پاسداران از انفجار دو نفتکش متخلف در شرق تنگه هرمز خبر داد؛ شمار کشتی‌های آسیب‌دیده به چهار فروند افزایش یافت.\n\nThe IRGC announces the explosion of two non-compliant oil tankers east of the Strait of Hormuz, bringing the number of damaged vessels to four.",
-      "output_text": "سپاه پاسداران از انفجار دو نفتکش متخلف در شرق تنگه هرمز خبر داد؛ شمار کشتی‌های آسیب‌دیده به چهار فروند افزایش یافت.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797695095.0
-    },
-    "Ali_bk_8_10300": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1588,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 در پی شلیک موشک‌های جدید به کشتی‌های متخلف در تنگه هرمز، صدای انفجارهایی در جزیره قشم ایران شنیده شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10300\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1588,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 در پی شلیک موشک‌های جدید به کشتی‌های متخلف در تنگه هرمز، صدای انفجارهایی در جزیره قشم ایران شنیده شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10300\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10300,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "در پی شلیک موشک‌های جدید به کشتی‌های متخلف در تنگه هرمز، صدای انفجارهایی در جزیره قشم ایران شنیده شد.\n\nExplosions heard on Iran's Qeshm Island following the launch of new missiles at vessels violating regulations in the Strait of Hormuz.",
-          "output_text": "در پی شلیک موشک‌های جدید به کشتی‌های متخلف در تنگه هرمز، صدای انفجارهایی در جزیره قشم ایران شنیده شد.",
-          "last_edit_timestamp": 1797696586.1757393
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10300",
-      "sent_timestamp": 1797696588.0023143,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10300,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "در پی شلیک موشک‌های جدید به کشتی‌های متخلف در تنگه هرمز، صدای انفجارهایی در جزیره قشم ایران شنیده شد.\n\nExplosions heard on Iran's Qeshm Island following the launch of new missiles at vessels violating regulations in the Strait of Hormuz.",
-      "output_text": "در پی شلیک موشک‌های جدید به کشتی‌های متخلف در تنگه هرمز، صدای انفجارهایی در جزیره قشم ایران شنیده شد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797696584.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-19T16:38:33.402793+00:00"
+  "updated_at": "2026-12-19T17:18:04.874657+00:00"
 }
