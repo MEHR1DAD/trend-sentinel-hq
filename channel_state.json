@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-19 15:07:38 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10297,
-      "last_read_time": "2026-12-19 14:42:59 UTC"
+      "last_read_id": 10299,
+      "last_read_time": "2026-12-19 15:45:16 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79511,
@@ -65,8 +65,50 @@
       "output_text": "دیوان عالی کشور در پی فرجام‌خواهی وکیل ایلیا بن‌رشید، از بازداشت‌شدگان اعتراضات سراسری دی‌ماه ۱۴۰۴، حکم اعدام او را نقض کرد. بن‌رشید پیش‌تر از سوی شعبه پنجم دادگاه انقلاب اصفهان به اتهام «محاربه» به اعدام محکوم شده بود.\n@WarRoom",
       "is_seismic": false,
       "last_edit_timestamp": 1797691781.0
+    },
+    "Ali_bk_8_10298": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1587,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 سپاه پاسداران از انفجار دو نفتکش متخلف در شرق تنگه هرمز خبر داد؛ شمار کشتی‌های آسیب‌دیده به چهار فروند افزایش یافت.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10298\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1587,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 سپاه پاسداران از انفجار دو نفتکش متخلف در شرق تنگه هرمز خبر داد؛ شمار کشتی‌های آسیب‌دیده به چهار فروند افزایش یافت.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10298\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10298,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "سپاه پاسداران از انفجار دو نفتکش متخلف در شرق تنگه هرمز خبر داد؛ شمار کشتی‌های آسیب‌دیده به چهار فروند افزایش یافت.\n\nThe IRGC announces the explosion of two non-compliant oil tankers east of the Strait of Hormuz, bringing the number of damaged vessels to four.",
+          "output_text": "سپاه پاسداران از انفجار دو نفتکش متخلف در شرق تنگه هرمز خبر داد؛ شمار کشتی‌های آسیب‌دیده به چهار فروند افزایش یافت.",
+          "last_edit_timestamp": 1797695110.4339435
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10298",
+      "sent_timestamp": 1797695110.838745,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10298,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "سپاه پاسداران از انفجار دو نفتکش متخلف در شرق تنگه هرمز خبر داد؛ شمار کشتی‌های آسیب‌دیده به چهار فروند افزایش یافت.\n\nThe IRGC announces the explosion of two non-compliant oil tankers east of the Strait of Hormuz, bringing the number of damaged vessels to four.",
+      "output_text": "سپاه پاسداران از انفجار دو نفتکش متخلف در شرق تنگه هرمز خبر داد؛ شمار کشتی‌های آسیب‌دیده به چهار فروند افزایش یافت.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797695095.0
     }
   },
-  "pending_translations": {},
-  "updated_at": "2026-12-19T15:19:00.956062+00:00"
+  "pending_translations": {
+    "Ali_bk_8_10299": {
+      "source_node": "Ali_bk_8",
+      "msg_id": 10299,
+      "timestamp": 1797695130.3186707,
+      "grouped_id": null
+    }
+  },
+  "updated_at": "2026-12-19T15:45:30.865153+00:00"
 }
