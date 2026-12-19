@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1797528556.785628
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10315": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1591,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف بیشتری در تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10315\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1591,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف بیشتری در تنگه هرمز شلیک شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10315\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10315,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف بیشتری در تنگه هرمز شلیک شدند.\n\nMissiles launched toward more noncompliant vessels in the Strait of Hormuz now.",
-          "output_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف بیشتری در تنگه هرمز شلیک شدند.",
-          "last_edit_timestamp": 1797715281.8770156
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10315",
-      "sent_timestamp": 1797715282.42611,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10315,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف بیشتری در تنگه هرمز شلیک شدند.\n\nMissiles launched toward more noncompliant vessels in the Strait of Hormuz now.",
-      "output_text": "هم‌اکنون موشک‌هایی به سمت کشتی‌های متخلف بیشتری در تنگه هرمز شلیک شدند.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797715249.0
-    },
     "Ali_bk_8_10316": {
       "target_channel": "@DidebanEterazat",
       "bot_msg_id": 139,
@@ -103,5 +68,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-19T21:58:52.234149+00:00"
+  "updated_at": "2026-12-19T22:25:20.701125+00:00"
 }
