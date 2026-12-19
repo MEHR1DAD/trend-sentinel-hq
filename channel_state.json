@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30320,
-      "last_read_time": "2026-12-19 07:31:37 UTC"
+      "last_read_id": 30323,
+      "last_read_time": "2026-12-19 09:45:33 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10287,
-      "last_read_time": "2026-12-19 08:24:02 UTC"
+      "last_read_id": 10289,
+      "last_read_time": "2026-12-19 09:48:32 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79511,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797528556.785628
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_10289": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1586,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 وحشت و هراس کودکان را در یکی از مدارس صنعا، پایتخت یمن، پس از حمله سعودی در نزدیکی مدرسه فراگرفته است.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10289\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1586,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 وحشت و هراس کودکان را در یکی از مدارس صنعا، پایتخت یمن، پس از حمله سعودی در نزدیکی مدرسه فراگرفته است.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10289\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10289,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "وحشت و هراس کودکان را در یکی از مدارس صنعا، پایتخت یمن، پس از حمله سعودی در نزدیکی مدرسه فراگرفته است.\n\nPanic and fear grip children at a school in the Yemeni capital, Sanaa, after a Saudi strike near the school.",
+          "output_text": "وحشت و هراس کودکان را در یکی از مدارس صنعا، پایتخت یمن، پس از حمله سعودی در نزدیکی مدرسه فراگرفته است.",
+          "last_edit_timestamp": 1797673889.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10289",
+      "sent_timestamp": 1797673825.5140958,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10289,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "وحشت و هراس کودکان را در یکی از مدارس صنعا، پایتخت یمن، پس از حمله سعودی در نزدیکی مدرسه فراگرفته است.\n\nPanic and fear grip children at a school in the Yemeni capital, Sanaa, after a Saudi strike near the school.",
+      "output_text": "وحشت و هراس کودکان را در یکی از مدارس صنعا، پایتخت یمن، پس از حمله سعودی در نزدیکی مدرسه فراگرفته است.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797673889.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-19T09:11:47.746871+00:00"
+  "updated_at": "2026-12-19T10:12:51.956429+00:00"
 }
