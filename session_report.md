@@ -2,15 +2,15 @@
 
 - **Uptime:** 26 minutes
 - **Messages Processed:** 1
-- **Alerts Dispatched:** 1
+- **Alerts Dispatched:** 0
 - **Alerts Edited:** 0
 - **Alerts Deleted:** 0
 - **Active VIP Nodes:** 6 channels
-- **Last Message Text:** ‏زلزله ای به بزرگی ۴.۲ حوالی الوان استان خوزستان را لرزاند. @WarRoom
-- **Last Message Time:** 2026-12-20 05:14:35 UTC
+- **Last Message Text:** مارکو روبیو، وزیر خارجه آمریکا، درباره تنگه هرمز: خبر خوب این است که جریان عبور از این شریان حیاتی برای بسیاری از مناطق 
+- **Last Message Time:** 2026-12-20 05:31:50 UTC
 
 ### 📌 حافظه وضعیت کانال‌ها (Channel Last Read Memory):
-- `@withyashar`: #30373 (2026-12-20 05:14:35 UTC)
+- `@withyashar`: #30374 (2026-12-20 05:31:50 UTC)
 - `@Ali_bk_8`: #10320 (2026-12-19 23:02:15 UTC)
 - `@VahidOnline`: #79515 (2026-12-19 23:58:09 UTC)
 - `@iliaen`: #4760 (2026-11-24 14:12:55 UTC)
@@ -18,9 +18,9 @@
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 14m ago
-- `@DidehbanEghtesad`: Last loud alert 25345m ago
-- `@DidebanEterazat`: Last loud alert 3600m ago
+- `@DidebanJang`: Last loud alert 40m ago
+- `@DidehbanEghtesad`: Last loud alert 25371m ago
+- `@DidebanEterazat`: Last loud alert 3626m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
-- `withyashar_30373` -> @DidebanJang (#1593) (📝, 13m ago)
+- `withyashar_30373` -> @DidebanJang (#1593) (📝, 40m ago)
