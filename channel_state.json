@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30426,
-      "last_read_time": "2026-12-20 20:32:13 UTC"
+      "last_read_id": 30427,
+      "last_read_time": "2026-12-20 20:49:20 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10382,
-      "last_read_time": "2026-12-20 19:43:56 UTC"
+      "last_read_id": 10385,
+      "last_read_time": "2026-12-20 20:46:22 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79524,
@@ -31,75 +31,6 @@
     "@DidebanEterazat": 1797759903.5709198
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10380": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1613,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 هم‌اکنون 4 موشک به سمت کشتی‌های متخلف در تنگه هرمز شلیک شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10380\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1613,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 هم‌اکنون 4 موشک به سمت کشتی‌های متخلف در تنگه هرمز شلیک شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10380\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10380,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "هم‌اکنون 4 موشک به سمت کشتی‌های متخلف در تنگه هرمز شلیک شد.\n\n4 missiles launched toward non-compliant ships in the Strait of Hormuz now.",
-          "output_text": "هم‌اکنون 4 موشک به سمت کشتی‌های متخلف در تنگه هرمز شلیک شد.",
-          "last_edit_timestamp": 1797795702.0242655
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10380",
-      "sent_timestamp": 1797795702.5783997,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10380,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "هم‌اکنون 4 موشک به سمت کشتی‌های متخلف در تنگه هرمز شلیک شد.\n\n4 missiles launched toward non-compliant ships in the Strait of Hormuz now.",
-      "output_text": "هم‌اکنون 4 موشک به سمت کشتی‌های متخلف در تنگه هرمز شلیک شد.",
-      "is_seismic": false
-    },
-    "Ali_bk_8_10381": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1614,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 پس از شلیک 4 موشک از ایران به سمت کشتی‌های متخلف لحظاتی پیش، صدای انفجارهای شدیدی در تنگه هرمز شنیده شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10381\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1614,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 پس از شلیک 4 موشک از ایران به سمت کشتی‌های متخلف لحظاتی پیش، صدای انفجارهای شدیدی در تنگه هرمز شنیده شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10381\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10381,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "پس از شلیک 4 موشک از ایران به سمت کشتی‌های متخلف لحظاتی پیش، صدای انفجارهای شدیدی در تنگه هرمز شنیده شد.\n\nLoud explosions heard in the Strait of Hormuz after 4 missiles were launched from Iran toward non-compliant ships a short while ago.",
-          "output_text": "پس از شلیک 4 موشک از ایران به سمت کشتی‌های متخلف لحظاتی پیش، صدای انفجارهای شدیدی در تنگه هرمز شنیده شد.",
-          "last_edit_timestamp": 1797795921.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10381",
-      "sent_timestamp": 1797795882.5334773,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10381,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "پس از شلیک 4 موشک از ایران به سمت کشتی‌های متخلف لحظاتی پیش، صدای انفجارهای شدیدی در تنگه هرمز شنیده شد.\n\nLoud explosions heard in the Strait of Hormuz after 4 missiles were launched from Iran toward non-compliant ships a short while ago.",
-      "output_text": "پس از شلیک 4 موشک از ایران به سمت کشتی‌های متخلف لحظاتی پیش، صدای انفجارهای شدیدی در تنگه هرمز شنیده شد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797795921.0
-    },
     "withyashar_30426": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1615,
@@ -137,5 +68,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-20T20:38:39.623350+00:00"
+  "updated_at": "2026-12-20T21:05:05.637287+00:00"
 }
