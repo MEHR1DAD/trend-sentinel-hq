@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_10373": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1609,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 سپاه پاسداران از انفجار دو نفتکش متخلف در غرب تنگه هرمز و شمال جزیره غنم خبر داد. هشدارهای دریایی تشریفاتی نیستند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10373\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1609,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 سپاه پاسداران از انفجار دو نفتکش متخلف در غرب تنگه هرمز و شمال جزیره غنم خبر داد. هشدارهای دریایی تشریفاتی نیستند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10373\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10373,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "سپاه پاسداران از انفجار دو نفتکش متخلف در غرب تنگه هرمز و شمال جزیره غنم خبر داد. هشدارهای دریایی تشریفاتی نیستند.\n\nThe IRGC announces that two noncompliant oil tankers exploded west of the Strait of Hormuz and north of Ghanam Island. Maritime warnings are not merely formalities.",
+          "output_text": "سپاه پاسداران از انفجار دو نفتکش متخلف در غرب تنگه هرمز و شمال جزیره غنم خبر داد. هشدارهای دریایی تشریفاتی نیستند.",
+          "last_edit_timestamp": 1797785565.1573987
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10373",
+      "sent_timestamp": 1797785565.5108235,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10373,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "سپاه پاسداران از انفجار دو نفتکش متخلف در غرب تنگه هرمز و شمال جزیره غنم خبر داد. هشدارهای دریایی تشریفاتی نیستند.\n\nThe IRGC announces that two noncompliant oil tankers exploded west of the Strait of Hormuz and north of Ghanam Island. Maritime warnings are not merely formalities.",
+      "output_text": "سپاه پاسداران از انفجار دو نفتکش متخلف در غرب تنگه هرمز و شمال جزیره غنم خبر داد. هشدارهای دریایی تشریفاتی نیستند.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797785557.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-20T16:45:16.121474+00:00"
+  "updated_at": "2026-12-20T16:52:45.876730+00:00"
 }
