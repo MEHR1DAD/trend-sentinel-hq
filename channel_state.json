@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30432,
-      "last_read_time": "2026-12-20 21:44:11 UTC"
+      "last_read_id": 30444,
+      "last_read_time": "2026-12-20 22:34:53 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10388,
-      "last_read_time": "2026-12-20 21:29:49 UTC"
+      "last_read_id": 10389,
+      "last_read_time": "2026-12-20 22:43:14 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79524,
@@ -26,82 +26,47 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1797788704.1426988,
+    "@DidebanJang": 1797806148.634871,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10387": {
-      "target_channel": "@DidehbanEghtesad",
-      "bot_msg_id": 180,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 ارتش ایران:\n\nیک نفتکش متخلف پس از ورود به منطقه ممنوعه در شرق تنگه هرمز، به‌دنبال خاموش کردن سامانه‌های راداری و بی‌توجهی به هشدارهای قبلی، دچار آتش‌سوزی شد؛ این نفتکش با یک مین دریایی برخورد کرد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10387\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidehbanEghtesad",
-          "bot_msg_id": 180,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 ارتش ایران:\n\nیک نفتکش متخلف پس از ورود به منطقه ممنوعه در شرق تنگه هرمز، به‌دنبال خاموش کردن سامانه‌های راداری و بی‌توجهی به هشدارهای قبلی، دچار آتش‌سوزی شد؛ این نفتکش با یک مین دریایی برخورد کرد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10387\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10387,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "ارتش ایران:\n\nیک نفتکش متخلف پس از ورود به منطقه ممنوعه در شرق تنگه هرمز، به‌دنبال خاموش کردن سامانه‌های راداری و بی‌توجهی به هشدارهای قبلی، دچار آتش‌سوزی شد؛ این نفتکش با یک مین دریایی برخورد کرد.\n\nIranian Army:\n\nA non-compliant oil tanker caught fire after entering the restricted zone east of the Strait of Hormuz, following the shutdown of its radar systems and disregard for previous warnings, causing it to strike a naval mine.",
-          "output_text": "ارتش ایران:\n\nیک نفتکش متخلف پس از ورود به منطقه ممنوعه در شرق تنگه هرمز، به‌دنبال خاموش کردن سامانه‌های راداری و بی‌توجهی به هشدارهای قبلی، دچار آتش‌سوزی شد؛ این نفتکش با یک مین دریایی برخورد کرد.",
-          "last_edit_timestamp": 1797800750.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10387",
-      "sent_timestamp": 1797800737.122956,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10387,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "ارتش ایران:\n\nیک نفتکش متخلف پس از ورود به منطقه ممنوعه در شرق تنگه هرمز، به‌دنبال خاموش کردن سامانه‌های راداری و بی‌توجهی به هشدارهای قبلی، دچار آتش‌سوزی شد؛ این نفتکش با یک مین دریایی برخورد کرد.\n\nIranian Army:\n\nA non-compliant oil tanker caught fire after entering the restricted zone east of the Strait of Hormuz, following the shutdown of its radar systems and disregard for previous warnings, causing it to strike a naval mine.",
-      "output_text": "ارتش ایران:\n\nیک نفتکش متخلف پس از ورود به منطقه ممنوعه در شرق تنگه هرمز، به‌دنبال خاموش کردن سامانه‌های راداری و بی‌توجهی به هشدارهای قبلی، دچار آتش‌سوزی شد؛ این نفتکش با یک مین دریایی برخورد کرد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797800750.0
-    },
-    "Ali_bk_8_10388": {
+    "withyashar_30444": {
       "target_channel": "@DidebanJang",
-      "bot_msg_id": 1616,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را ثبت کرده‌اند. به نظر می‌رسد یک کشتی دیگر هدف قرار گرفته است.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10388\">@Ali_bk_8</a>",
+      "bot_msg_id": 1617,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 گزارش صدای انفجار در قشم 🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/30444\">@withyashar</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
-          "bot_msg_id": 1616,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را ثبت کرده‌اند. به نظر می‌رسد یک کشتی دیگر هدف قرار گرفته است.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10388\">@Ali_bk_8</a>"
+          "bot_msg_id": 1617,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 گزارش صدای انفجار در قشم 🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/30444\">@withyashar</a>"
         }
       ],
       "sources": [
         {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10388,
-          "media_icons": "🎥",
+          "source_node": "withyashar",
+          "msg_id": 30444,
+          "media_icons": "📝",
           "grouped_id": null,
-          "raw_text": "تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را ثبت کرده‌اند. به نظر می‌رسد یک کشتی دیگر هدف قرار گرفته است.\n\nSatellite images show a fire in the Strait of Hormuz. It appears another vessel has been targeted.",
-          "output_text": "تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را ثبت کرده‌اند. به نظر می‌رسد یک کشتی دیگر هدف قرار گرفته است.",
-          "last_edit_timestamp": 1797802224.0
+          "raw_text": "گزارش صدای انفجار در قشم\n@WarRoom 🚨🚨🚨",
+          "output_text": "گزارش صدای انفجار در قشم\n@WarRoom 🚨🚨🚨",
+          "last_edit_timestamp": 1797806148.634868
         }
       ],
-      "active_text_source": "Ali_bk_8_10388",
-      "sent_timestamp": 1797802194.926241,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10388,
-      "media_icons": "🎥",
+      "active_text_source": "withyashar_30444",
+      "sent_timestamp": 1797806149.1885357,
+      "source_node": "withyashar",
+      "msg_id": 30444,
+      "media_icons": "📝",
       "grouped_id": null,
-      "raw_text": "تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را ثبت کرده‌اند. به نظر می‌رسد یک کشتی دیگر هدف قرار گرفته است.\n\nSatellite images show a fire in the Strait of Hormuz. It appears another vessel has been targeted.",
-      "output_text": "تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را ثبت کرده‌اند. به نظر می‌رسد یک کشتی دیگر هدف قرار گرفته است.",
+      "raw_text": "گزارش صدای انفجار در قشم\n@WarRoom 🚨🚨🚨",
+      "output_text": "گزارش صدای انفجار در قشم\n@WarRoom 🚨🚨🚨",
       "is_seismic": false,
-      "last_edit_timestamp": 1797802224.0
+      "last_edit_timestamp": 1797806100.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-20T21:48:55.188160+00:00"
+  "updated_at": "2026-12-20T22:49:49.057445+00:00"
 }
