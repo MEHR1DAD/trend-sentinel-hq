@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-20 20:49:20 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10385,
-      "last_read_time": "2026-12-20 20:46:22 UTC"
+      "last_read_id": 10387,
+      "last_read_time": "2026-12-20 21:05:16 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79524,
@@ -65,8 +65,43 @@
       "output_text": "اتاق جنگ با یاشار: وضعیت اضطراری در تنگه هرمز. هم‌اکنون ۶ فروند سوخترسان آمریکایی یک فروند پی-۸ پوسایدن، یک پهپاد و جنگنده‌های بسیار در منطقه حضور دارند\n@WarRoom 🚨🚨🚨🚨🚨🚨",
       "is_seismic": false,
       "last_edit_timestamp": 1797798744.0
+    },
+    "Ali_bk_8_10387": {
+      "target_channel": "@DidehbanEghtesad",
+      "bot_msg_id": 180,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 ارتش ایران:\n\nیک نفتکش متخلف پس از ورود به منطقه ممنوعه در شرق تنگه هرمز، به‌دنبال خاموش کردن سامانه‌های راداری و بی‌توجهی به هشدارهای قبلی، دچار آتش‌سوزی شد؛ این نفتکش با یک مین دریایی برخورد کرد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10387\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidehbanEghtesad",
+          "bot_msg_id": 180,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 ارتش ایران:\n\nیک نفتکش متخلف پس از ورود به منطقه ممنوعه در شرق تنگه هرمز، به‌دنبال خاموش کردن سامانه‌های راداری و بی‌توجهی به هشدارهای قبلی، دچار آتش‌سوزی شد؛ این نفتکش با یک مین دریایی برخورد کرد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10387\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10387,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "ارتش ایران:\n\nیک نفتکش متخلف پس از ورود به منطقه ممنوعه در شرق تنگه هرمز، به‌دنبال خاموش کردن سامانه‌های راداری و بی‌توجهی به هشدارهای قبلی، دچار آتش‌سوزی شد؛ این نفتکش با یک مین دریایی برخورد کرد.\n\nIranian Army:\n\nA non-compliant oil tanker caught fire after entering the restricted zone east of the Strait of Hormuz, following the shutdown of its radar systems and disregard for previous warnings, causing it to strike a naval mine.",
+          "output_text": "ارتش ایران:\n\nیک نفتکش متخلف پس از ورود به منطقه ممنوعه در شرق تنگه هرمز، به‌دنبال خاموش کردن سامانه‌های راداری و بی‌توجهی به هشدارهای قبلی، دچار آتش‌سوزی شد؛ این نفتکش با یک مین دریایی برخورد کرد.",
+          "last_edit_timestamp": 1797800750.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10387",
+      "sent_timestamp": 1797800737.122956,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10387,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "ارتش ایران:\n\nیک نفتکش متخلف پس از ورود به منطقه ممنوعه در شرق تنگه هرمز، به‌دنبال خاموش کردن سامانه‌های راداری و بی‌توجهی به هشدارهای قبلی، دچار آتش‌سوزی شد؛ این نفتکش با یک مین دریایی برخورد کرد.\n\nIranian Army:\n\nA non-compliant oil tanker caught fire after entering the restricted zone east of the Strait of Hormuz, following the shutdown of its radar systems and disregard for previous warnings, causing it to strike a naval mine.",
+      "output_text": "ارتش ایران:\n\nیک نفتکش متخلف پس از ورود به منطقه ممنوعه در شرق تنگه هرمز، به‌دنبال خاموش کردن سامانه‌های راداری و بی‌توجهی به هشدارهای قبلی، دچار آتش‌سوزی شد؛ این نفتکش با یک مین دریایی برخورد کرد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797800750.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-20T21:05:05.637287+00:00"
+  "updated_at": "2026-12-20T21:06:08.431716+00:00"
 }
