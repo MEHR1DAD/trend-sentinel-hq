@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30377,
-      "last_read_time": "2026-12-20 08:49:33 UTC"
+      "last_read_id": 30379,
+      "last_read_time": "2026-12-20 09:53:18 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10328,
-      "last_read_time": "2026-12-20 08:56:37 UTC"
+      "last_read_id": 10330,
+      "last_read_time": "2026-12-20 09:50:48 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79515,
@@ -26,11 +26,87 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1797743733.4391975,
+    "@DidebanJang": 1797759904.1244607,
     "@DidehbanEghtesad": 1796223873.642365,
-    "@DidebanEterazat": 1797528556.785628
+    "@DidebanEterazat": 1797759903.5709198
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "withyashar_30378": {
+      "target_channel": "@DidebanEterazat",
+      "bot_msg_id": 141,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 روزنامه شرق: در پی غیرحضوری شدن مدارس، فقر، قطعی برق و اختلال اینترنت موجب توقف عملی آموزش در بسیاری از روستاهای ایران شده است. برخی دانش‌آموزان به جای تحصیل، به کارگری و چوپانی روی آورده‌اند.\n\n📝 <a href=\"https://t.me/withyashar/30378\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanEterazat",
+          "bot_msg_id": 141,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 روزنامه شرق: در پی غیرحضوری شدن مدارس، فقر، قطعی برق و اختلال اینترنت موجب توقف عملی آموزش در بسیاری از روستاهای ایران شده است. برخی دانش‌آموزان به جای تحصیل، به کارگری و چوپانی روی آورده‌اند.\n\n📝 <a href=\"https://t.me/withyashar/30378\">@withyashar</a>"
+        },
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1594,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 روزنامه شرق: در پی غیرحضوری شدن مدارس، فقر، قطعی برق و اختلال اینترنت موجب توقف عملی آموزش در بسیاری از روستاهای ایران شده است. برخی دانش‌آموزان به جای تحصیل، به کارگری و چوپانی روی آورده‌اند.\n\n📝 <a href=\"https://t.me/withyashar/30378\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 30378,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "روزنامه شرق: در پی غیرحضوری شدن مدارس، فقر، قطعی برق و اختلال اینترنت موجب توقف عملی آموزش در بسیاری از روستاهای ایران شده است. برخی دانش‌آموزان به جای تحصیل، به کارگری و چوپانی روی آورده‌اند.\n@WarRoom",
+          "output_text": "روزنامه شرق: در پی غیرحضوری شدن مدارس، فقر، قطعی برق و اختلال اینترنت موجب توقف عملی آموزش در بسیاری از روستاهای ایران شده است. برخی دانش‌آموزان به جای تحصیل، به کارگری و چوپانی روی آورده‌اند.\n@WarRoom",
+          "last_edit_timestamp": 1797759903.5709171
+        }
+      ],
+      "active_text_source": "withyashar_30378",
+      "sent_timestamp": 1797759904.7069547,
+      "source_node": "withyashar",
+      "msg_id": 30378,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "روزنامه شرق: در پی غیرحضوری شدن مدارس، فقر، قطعی برق و اختلال اینترنت موجب توقف عملی آموزش در بسیاری از روستاهای ایران شده است. برخی دانش‌آموزان به جای تحصیل، به کارگری و چوپانی روی آورده‌اند.\n@WarRoom",
+      "output_text": "روزنامه شرق: در پی غیرحضوری شدن مدارس، فقر، قطعی برق و اختلال اینترنت موجب توقف عملی آموزش در بسیاری از روستاهای ایران شده است. برخی دانش‌آموزان به جای تحصیل، به کارگری و چوپانی روی آورده‌اند.\n@WarRoom",
+      "is_seismic": false
+    },
+    "withyashar_30379": {
+      "target_channel": "@DidebanEterazat",
+      "bot_msg_id": 142,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 العربی الجدید: پس از رایزنی‌های وزیر خارجه افغانستان در تهران، ۱۹ شهروند افغانستانی محکوم به اعدام در ایران مشمول عفو شدند.\n\n📝 <a href=\"https://t.me/withyashar/30379\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanEterazat",
+          "bot_msg_id": 142,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 العربی الجدید: پس از رایزنی‌های وزیر خارجه افغانستان در تهران، ۱۹ شهروند افغانستانی محکوم به اعدام در ایران مشمول عفو شدند.\n\n📝 <a href=\"https://t.me/withyashar/30379\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 30379,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "العربی الجدید: پس از رایزنی‌های وزیر خارجه افغانستان در تهران، ۱۹ شهروند افغانستانی محکوم به اعدام در ایران مشمول عفو شدند.\n@WarRoom",
+          "output_text": "العربی الجدید: پس از رایزنی‌های وزیر خارجه افغانستان در تهران، ۱۹ شهروند افغانستانی محکوم به اعدام در ایران مشمول عفو شدند.\n@WarRoom",
+          "last_edit_timestamp": 1797760415.0
+        }
+      ],
+      "active_text_source": "withyashar_30379",
+      "sent_timestamp": 1797760407.6972136,
+      "source_node": "withyashar",
+      "msg_id": 30379,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "العربی الجدید: پس از رایزنی‌های وزیر خارجه افغانستان در تهران، ۱۹ شهروند افغانستانی محکوم به اعدام در ایران مشمول عفو شدند.\n@WarRoom",
+      "output_text": "العربی الجدید: پس از رایزنی‌های وزیر خارجه افغانستان در تهران، ۱۹ شهروند افغانستانی محکوم به اعدام در ایران مشمول عفو شدند.\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797760415.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-20T09:01:58.255868+00:00"
+  "updated_at": "2026-12-20T10:11:01.858769+00:00"
 }
