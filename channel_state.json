@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30444,
-      "last_read_time": "2026-12-20 22:34:53 UTC"
+      "last_read_id": 30445,
+      "last_read_time": "2026-12-20 23:05:49 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 10389,
@@ -26,7 +26,7 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1797806148.634871,
+    "@DidebanJang": 1797807960.661227,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
@@ -65,8 +65,43 @@
       "output_text": "گزارش صدای انفجار در قشم\n@WarRoom 🚨🚨🚨",
       "is_seismic": false,
       "last_edit_timestamp": 1797806100.0
+    },
+    "withyashar_30445": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1618,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 باز هم صدای انفجار از قشم 🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/30445\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1618,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 باز هم صدای انفجار از قشم 🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/30445\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 30445,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "باز هم صدای انفجار از قشم\n@WarRoom 🚨🚨🚨",
+          "output_text": "باز هم صدای انفجار از قشم\n@WarRoom 🚨🚨🚨",
+          "last_edit_timestamp": 1797807960.6612244
+        }
+      ],
+      "active_text_source": "withyashar_30445",
+      "sent_timestamp": 1797807961.1974385,
+      "source_node": "withyashar",
+      "msg_id": 30445,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "باز هم صدای انفجار از قشم\n@WarRoom 🚨🚨🚨",
+      "output_text": "باز هم صدای انفجار از قشم\n@WarRoom 🚨🚨🚨",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797807956.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-20T22:49:49.057445+00:00"
+  "updated_at": "2026-12-20T23:16:34.483385+00:00"
 }
