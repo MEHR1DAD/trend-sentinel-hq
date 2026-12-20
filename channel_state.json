@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30372,
-      "last_read_time": "2026-12-19 21:00:59 UTC"
+      "last_read_id": 30373,
+      "last_read_time": "2026-12-20 05:14:35 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 10320,
@@ -26,11 +26,47 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1797696586.175742,
+    "@DidebanJang": 1797743733.4391975,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797528556.785628
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "withyashar_30373": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1593,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 ‏زلزله ای به بزرگی ۴.۲ حوالی الوان استان خوزستان را لرزاند.\n\n📝 <a href=\"https://t.me/withyashar/30373\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1593,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 ‏زلزله ای به بزرگی ۴.۲ حوالی الوان استان خوزستان را لرزاند.\n\n📝 <a href=\"https://t.me/withyashar/30373\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 30373,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "‏زلزله ای به بزرگی ۴.۲ حوالی الوان استان خوزستان را لرزاند.\n@WarRoom",
+          "output_text": "‏زلزله ای به بزرگی ۴.۲ حوالی الوان استان خوزستان را لرزاند.\n@WarRoom",
+          "last_edit_timestamp": 1797743733.439195
+        }
+      ],
+      "active_text_source": "withyashar_30373",
+      "sent_timestamp": 1797743736.279935,
+      "source_node": "withyashar",
+      "msg_id": 30373,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "‏زلزله ای به بزرگی ۴.۲ حوالی الوان استان خوزستان را لرزاند.\n@WarRoom",
+      "output_text": "‏زلزله ای به بزرگی ۴.۲ حوالی الوان استان خوزستان را لرزاند.\n@WarRoom",
+      "is_seismic": true,
+      "last_edit_timestamp": 1797743686.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-20T05:03:02.077050+00:00"
+  "updated_at": "2026-12-20T05:29:33.715849+00:00"
 }
