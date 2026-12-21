@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30503,
-      "last_read_time": "2026-12-21 18:43:24 UTC"
+      "last_read_id": 30506,
+      "last_read_time": "2026-12-21 19:09:37 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10438,
-      "last_read_time": "2026-12-21 18:37:11 UTC"
+      "last_read_id": 10440,
+      "last_read_time": "2026-12-21 18:57:11 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79532,
@@ -26,7 +26,7 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1797877926.2496538,
+    "@DidebanJang": 1797880207.748822,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
@@ -135,8 +135,43 @@
       "output_text": "دبیرکل گردان‌های حزب‌الله عراق به خیابان فلسطین در بغداد، پایتخت عراق، رسید.",
       "is_seismic": false,
       "last_edit_timestamp": 1797878241.0
+    },
+    "withyashar_30506": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1631,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 دیدبان اتاق جنگ : گزارش یک انفجار مهیب در‌چابهار 🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/30506\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1631,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 دیدبان اتاق جنگ : گزارش یک انفجار مهیب در‌چابهار 🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/30506\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 30506,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "دیدبان اتاق جنگ : گزارش یک انفجار مهیب در‌چابهار\n@WarRoom 🚨🚨🚨",
+          "output_text": "دیدبان اتاق جنگ : گزارش یک انفجار مهیب در‌چابهار\n@WarRoom 🚨🚨🚨",
+          "last_edit_timestamp": 1797880402.0
+        }
+      ],
+      "active_text_source": "withyashar_30506",
+      "sent_timestamp": 1797880208.311502,
+      "source_node": "withyashar",
+      "msg_id": 30506,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "دیدبان اتاق جنگ : گزارش یک انفجار مهیب در‌چابهار\n@WarRoom 🚨🚨🚨",
+      "output_text": "دیدبان اتاق جنگ : گزارش یک انفجار مهیب در‌چابهار\n@WarRoom 🚨🚨🚨",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797880402.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-21T18:47:31.265066+00:00"
+  "updated_at": "2026-12-21T19:14:16.519575+00:00"
 }
