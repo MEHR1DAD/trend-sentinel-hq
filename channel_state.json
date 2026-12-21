@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30465,
-      "last_read_time": "2026-12-21 12:25:39 UTC"
+      "last_read_id": 30466,
+      "last_read_time": "2026-12-21 13:00:29 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10400,
-      "last_read_time": "2026-12-21 12:05:44 UTC"
+      "last_read_id": 10402,
+      "last_read_time": "2026-12-21 13:12:34 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79524,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_10401": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1621,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 ارتش ایران از سرنگونی یک پهپاد از نوع MQM-170 در غرب تنگه هرمز خبر داد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10401\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1621,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 ارتش ایران از سرنگونی یک پهپاد از نوع MQM-170 در غرب تنگه هرمز خبر داد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10401\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10401,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "ارتش ایران از سرنگونی یک پهپاد از نوع MQM-170 در غرب تنگه هرمز خبر داد.\n\nThe Iranian army announces that it has shot down an MQM-170 drone west of the Strait of Hormuz.",
+          "output_text": "ارتش ایران از سرنگونی یک پهپاد از نوع MQM-170 در غرب تنگه هرمز خبر داد.",
+          "last_edit_timestamp": 1797858641.510869
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10401",
+      "sent_timestamp": 1797858641.8854198,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10401,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "ارتش ایران از سرنگونی یک پهپاد از نوع MQM-170 در غرب تنگه هرمز خبر داد.\n\nThe Iranian army announces that it has shot down an MQM-170 drone west of the Strait of Hormuz.",
+      "output_text": "ارتش ایران از سرنگونی یک پهپاد از نوع MQM-170 در غرب تنگه هرمز خبر داد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797858628.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-21T12:58:12.114087+00:00"
+  "updated_at": "2026-12-21T13:24:41.096140+00:00"
 }
