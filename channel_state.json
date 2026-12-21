@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30524,
-      "last_read_time": "2026-12-21 21:51:27 UTC"
+      "last_read_id": 30534,
+      "last_read_time": "2026-12-21 22:15:34 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10456,
-      "last_read_time": "2026-12-21 21:48:44 UTC"
+      "last_read_id": 10460,
+      "last_read_time": "2026-12-21 22:14:09 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79533,
@@ -26,66 +26,22 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1797889610.334169,
+    "@DidebanJang": 1797890891.1012428,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10449": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1635,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 دو پهپاد بر فراز شهرک صدر در شرق بغداد، پایتخت عراق، در حال پرواز هستند و هر دو پهپاد همچنان در آسمان حضور دارند.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10453\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1635,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 دو پهپاد بر فراز شهرک صدر در شرق بغداد، پایتخت عراق، در حال پرواز هستند و هر دو پهپاد همچنان در آسمان حضور دارند.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10453\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10449,
-          "media_icons": "🎥",
-          "grouped_id": 14383095803999730,
-          "raw_text": "یک پهپاد بر فراز شهرک صدر در شرق بغداد، پایتخت عراق، در حال پرواز است.\n\nA drone is flying over Sadr City, east of the Iraqi capital, Baghdad.",
-          "output_text": "یک پهپاد بر فراز شهرک صدر در شرق بغداد، پایتخت عراق، در حال پرواز است.",
-          "last_edit_timestamp": 1797887710.0
-        },
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10453,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "دو پهپاد بر فراز شهرک صدر در شرق بغداد، پایتخت عراق، در حال پرواز هستند و هر دو پهپاد همچنان در آسمان حضور دارند.\n\nTwo drones are flying over Sadr City, east of the Iraqi capital, Baghdad, and both drones are still flying in the sky.",
-          "output_text": "دو پهپاد بر فراز شهرک صدر در شرق بغداد، پایتخت عراق، در حال پرواز هستند و هر دو پهپاد همچنان در آسمان حضور دارند.",
-          "last_edit_timestamp": 1797888459.9415872
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10453",
-      "sent_timestamp": 1797887069.34848,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10449,
-      "media_icons": "🎥",
-      "grouped_id": 14383095803999730,
-      "raw_text": "دو پهپاد بر فراز شهرک صدر در شرق بغداد، پایتخت عراق، در حال پرواز هستند و هر دو پهپاد همچنان در آسمان حضور دارند.\n\nTwo drones are flying over Sadr City, east of the Iraqi capital, Baghdad, and both drones are still flying in the sky.",
-      "output_text": "دو پهپاد بر فراز شهرک صدر در شرق بغداد، پایتخت عراق، در حال پرواز هستند و هر دو پهپاد همچنان در آسمان حضور دارند.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797887710.0
-    },
     "VahidOnline_79533": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1636,
       "status_icon": "🚨",
-      "last_formatted_text": "🚨 پیام‌های دریافتی هم‌زمان درباره صدور هشدار در کویت و پرتاب موشک از خوزستان\n\n📷 <a href=\"https://t.me/VahidOnline/79533\">@VahidOnline</a>",
+      "last_formatted_text": "🚨 هم‌زمان پیام‌هایی دریافت کردم از پرتاب موشک از خوزستان و صدور هشدار در کویت\n\nآپدیت: ستاد کل ارتش کویت بامداد سه‌شنبه یکم دی اعلام کرد پدافند هوایی این کشور در حال مقابله با حملات موشکی و پهپادی «دشمن» است. این نهاد افزود صدای انفجارهایی که ممکن است شنیده شود، ناشی از رهگیری این حملات است و از همه خواست دستورالعمل‌های ایمنی نهادهای مسئول را رعایت کنند.\n\n📷 <a href=\"https://t.me/VahidOnline/79533\">@VahidOnline</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
           "bot_msg_id": 1636,
           "status_icon": "🚨",
-          "last_formatted_text": "🚨 پیام‌های دریافتی هم‌زمان درباره صدور هشدار در کویت و پرتاب موشک از خوزستان\n\n📷 <a href=\"https://t.me/VahidOnline/79533\">@VahidOnline</a>"
+          "last_formatted_text": "🚨 هم‌زمان پیام‌هایی دریافت کردم از پرتاب موشک از خوزستان و صدور هشدار در کویت\n\nآپدیت: ستاد کل ارتش کویت بامداد سه‌شنبه یکم دی اعلام کرد پدافند هوایی این کشور در حال مقابله با حملات موشکی و پهپادی «دشمن» است. این نهاد افزود صدای انفجارهایی که ممکن است شنیده شود، ناشی از رهگیری این حملات است و از همه خواست دستورالعمل‌های ایمنی نهادهای مسئول را رعایت کنند.\n\n📷 <a href=\"https://t.me/VahidOnline/79533\">@VahidOnline</a>"
         }
       ],
       "sources": [
@@ -94,9 +50,9 @@
           "msg_id": 79533,
           "media_icons": "📷",
           "grouped_id": null,
-          "raw_text": "پیام‌های دریافتی هم‌زمان درباره صدور هشدار در کویت\nو پرتاب موشک از خوزستان\n\n📡 @VahidOnline",
-          "output_text": "پیام‌های دریافتی هم‌زمان درباره صدور هشدار در کویت\nو پرتاب موشک از خوزستان\n\n📡 @VahidOnline",
-          "last_edit_timestamp": 1797889610.3341658
+          "raw_text": "هم‌زمان پیام‌هایی دریافت کردم از پرتاب موشک از خوزستان و صدور هشدار در کویت\n\nآپدیت:\nستاد کل ارتش کویت بامداد سه‌شنبه یکم دی اعلام کرد پدافند هوایی این کشور در حال مقابله با حملات موشکی و پهپادی «دشمن» است.\nاین نهاد افزود صدای انفجارهایی که ممکن است شنیده شود، ناشی از رهگیری این حملات است و از همه خواست دستورالعمل‌های ایمنی نهادهای مسئول را رعایت کنند.\n@VahidOnLive\n\n📡 @VahidOnline",
+          "output_text": "هم‌زمان پیام‌هایی دریافت کردم از پرتاب موشک از خوزستان و صدور هشدار در کویت\n\nآپدیت:\nستاد کل ارتش کویت بامداد سه‌شنبه یکم دی اعلام کرد پدافند هوایی این کشور در حال مقابله با حملات موشکی و پهپادی «دشمن» است.\nاین نهاد افزود صدای انفجارهایی که ممکن است شنیده شود، ناشی از رهگیری این حملات است و از همه خواست دستورالعمل‌های ایمنی نهادهای مسئول را رعایت کنند.\n@VahidOnLive\n\n📡 @VahidOnline",
+          "last_edit_timestamp": 1797891364.0
         }
       ],
       "active_text_source": "VahidOnline_79533",
@@ -105,9 +61,10 @@
       "msg_id": 79533,
       "media_icons": "📷",
       "grouped_id": null,
-      "raw_text": "پیام‌های دریافتی هم‌زمان درباره صدور هشدار در کویت\nو پرتاب موشک از خوزستان\n\n📡 @VahidOnline",
-      "output_text": "پیام‌های دریافتی هم‌زمان درباره صدور هشدار در کویت\nو پرتاب موشک از خوزستان\n\n📡 @VahidOnline",
-      "is_seismic": false
+      "raw_text": "هم‌زمان پیام‌هایی دریافت کردم از پرتاب موشک از خوزستان و صدور هشدار در کویت\n\nآپدیت:\nستاد کل ارتش کویت بامداد سه‌شنبه یکم دی اعلام کرد پدافند هوایی این کشور در حال مقابله با حملات موشکی و پهپادی «دشمن» است.\nاین نهاد افزود صدای انفجارهایی که ممکن است شنیده شود، ناشی از رهگیری این حملات است و از همه خواست دستورالعمل‌های ایمنی نهادهای مسئول را رعایت کنند.\n@VahidOnLive\n\n📡 @VahidOnline",
+      "output_text": "هم‌زمان پیام‌هایی دریافت کردم از پرتاب موشک از خوزستان و صدور هشدار در کویت\n\nآپدیت:\nستاد کل ارتش کویت بامداد سه‌شنبه یکم دی اعلام کرد پدافند هوایی این کشور در حال مقابله با حملات موشکی و پهپادی «دشمن» است.\nاین نهاد افزود صدای انفجارهایی که ممکن است شنیده شود، ناشی از رهگیری این حملات است و از همه خواست دستورالعمل‌های ایمنی نهادهای مسئول را رعایت کنند.\n@VahidOnLive\n\n📡 @VahidOnline",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797891364.0
     },
     "withyashar_30521": {
       "target_channel": "@DidebanJang",
@@ -178,8 +135,78 @@
       "output_text": "دیدبان اتاق جنگ کویت : آلارم حمله هوایی در کویت و درگیری پدافند \n@WarRoom  🚨🚨🚨🚨🚨\nجمهوری اسلامی به کویت حمله کرد",
       "is_seismic": false,
       "last_edit_timestamp": 1797889850.0
+    },
+    "Ali_bk_8_10458": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1639,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 سپاه پاسداران از انفجار دو نفتکش در شرق و غرب تنگه هرمز خبر داد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10458\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1639,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 سپاه پاسداران از انفجار دو نفتکش در شرق و غرب تنگه هرمز خبر داد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10458\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10458,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "سپاه پاسداران از انفجار دو نفتکش در شرق و غرب تنگه هرمز خبر داد.\n\nThe IRGC announces the explosion of two oil tankers, one east and the other west of the Strait of Hormuz.",
+          "output_text": "سپاه پاسداران از انفجار دو نفتکش در شرق و غرب تنگه هرمز خبر داد.",
+          "last_edit_timestamp": 1797890722.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10458",
+      "sent_timestamp": 1797890711.7642407,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10458,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "سپاه پاسداران از انفجار دو نفتکش در شرق و غرب تنگه هرمز خبر داد.\n\nThe IRGC announces the explosion of two oil tankers, one east and the other west of the Strait of Hormuz.",
+      "output_text": "سپاه پاسداران از انفجار دو نفتکش در شرق و غرب تنگه هرمز خبر داد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797890722.0
+    },
+    "Ali_bk_8_10459": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1640,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 رسانه آمریکایی با لحنی تمسخرآمیز:\n\nنیروی هوایی آمریکا بیش از پدافند هوایی ایران، از فعال شدن پدافند هوایی کویت هراس دارد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10459\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1640,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 رسانه آمریکایی با لحنی تمسخرآمیز:\n\nنیروی هوایی آمریکا بیش از پدافند هوایی ایران، از فعال شدن پدافند هوایی کویت هراس دارد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10459\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10459,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "رسانه آمریکایی با لحنی تمسخرآمیز:\n\nنیروی هوایی آمریکا بیش از پدافند هوایی ایران، از فعال شدن پدافند هوایی کویت هراس دارد.\n\nAmerican media, sarcastically:\n\nThe US Air Force fears the activation of Kuwaiti air defenses more than Iranian air defenses.",
+          "output_text": "رسانه آمریکایی با لحنی تمسخرآمیز:\n\nنیروی هوایی آمریکا بیش از پدافند هوایی ایران، از فعال شدن پدافند هوایی کویت هراس دارد.",
+          "last_edit_timestamp": 1797890904.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10459",
+      "sent_timestamp": 1797890891.507654,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10459,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "رسانه آمریکایی با لحنی تمسخرآمیز:\n\nنیروی هوایی آمریکا بیش از پدافند هوایی ایران، از فعال شدن پدافند هوایی کویت هراس دارد.\n\nAmerican media, sarcastically:\n\nThe US Air Force fears the activation of Kuwaiti air defenses more than Iranian air defenses.",
+      "output_text": "رسانه آمریکایی با لحنی تمسخرآمیز:\n\nنیروی هوایی آمریکا بیش از پدافند هوایی ایران، از فعال شدن پدافند هوایی کویت هراس دارد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797890904.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-21T21:53:37.893385+00:00"
+  "updated_at": "2026-12-21T22:20:11.493334+00:00"
 }
