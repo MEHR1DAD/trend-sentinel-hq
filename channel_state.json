@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_10391": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1620,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 پس از به صدا درآمدن آژیرهای هشدار، صدای چند انفجار در پایتخت عربستان سعودی، ریاض، شنیده شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10391\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1620,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 پس از به صدا درآمدن آژیرهای هشدار، صدای چند انفجار در پایتخت عربستان سعودی، ریاض، شنیده شد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10391\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10391,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "پس از به صدا درآمدن آژیرهای هشدار، صدای چند انفجار در پایتخت عربستان سعودی، ریاض، شنیده شد.\n\nExplosions heard in the Saudi capital Riyadh after air raid sirens sounded.",
-          "output_text": "پس از به صدا درآمدن آژیرهای هشدار، صدای چند انفجار در پایتخت عربستان سعودی، ریاض، شنیده شد.",
-          "last_edit_timestamp": 1797809936.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10391",
-      "sent_timestamp": 1797809926.2484283,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10391,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "پس از به صدا درآمدن آژیرهای هشدار، صدای چند انفجار در پایتخت عربستان سعودی، ریاض، شنیده شد.\n\nExplosions heard in the Saudi capital Riyadh after air raid sirens sounded.",
-      "output_text": "پس از به صدا درآمدن آژیرهای هشدار، صدای چند انفجار در پایتخت عربستان سعودی، ریاض، شنیده شد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797809936.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-21T00:36:00.234223+00:00"
+  "updated_at": "2026-12-21T01:02:34.957681+00:00"
 }
