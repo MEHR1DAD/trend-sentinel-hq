@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30538,
-      "last_read_time": "2026-12-21 22:26:27 UTC"
+      "last_read_id": 30543,
+      "last_read_time": "2026-12-21 22:52:22 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10461,
-      "last_read_time": "2026-12-21 22:25:39 UTC"
+      "last_read_id": 10464,
+      "last_read_time": "2026-12-21 22:36:51 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79533,
@@ -31,111 +31,6 @@
     "@DidebanEterazat": 1797759903.5709198
   },
   "sent_alerts_map": {
-    "VahidOnline_79533": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1636,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 هم‌زمان پیام‌هایی دریافت کردم از پرتاب موشک از خوزستان و صدور هشدار در کویت\n\nآپدیت: ستاد کل ارتش کویت بامداد سه‌شنبه یکم دی اعلام کرد پدافند هوایی این کشور در حال مقابله با حملات موشکی و پهپادی «دشمن» است. این نهاد افزود صدای انفجارهایی که ممکن است شنیده شود، ناشی از رهگیری این حملات است و از همه خواست دستورالعمل‌های ایمنی نهادهای مسئول را رعایت کنند.\n\n📷 <a href=\"https://t.me/VahidOnline/79533\">@VahidOnline</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1636,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 هم‌زمان پیام‌هایی دریافت کردم از پرتاب موشک از خوزستان و صدور هشدار در کویت\n\nآپدیت: ستاد کل ارتش کویت بامداد سه‌شنبه یکم دی اعلام کرد پدافند هوایی این کشور در حال مقابله با حملات موشکی و پهپادی «دشمن» است. این نهاد افزود صدای انفجارهایی که ممکن است شنیده شود، ناشی از رهگیری این حملات است و از همه خواست دستورالعمل‌های ایمنی نهادهای مسئول را رعایت کنند.\n\n📷 <a href=\"https://t.me/VahidOnline/79533\">@VahidOnline</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "VahidOnline",
-          "msg_id": 79533,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "هم‌زمان پیام‌هایی دریافت کردم از پرتاب موشک از خوزستان و صدور هشدار در کویت\n\nآپدیت:\nستاد کل ارتش کویت بامداد سه‌شنبه یکم دی اعلام کرد پدافند هوایی این کشور در حال مقابله با حملات موشکی و پهپادی «دشمن» است.\nاین نهاد افزود صدای انفجارهایی که ممکن است شنیده شود، ناشی از رهگیری این حملات است و از همه خواست دستورالعمل‌های ایمنی نهادهای مسئول را رعایت کنند.\n@VahidOnLive\n\n📡 @VahidOnline",
-          "output_text": "هم‌زمان پیام‌هایی دریافت کردم از پرتاب موشک از خوزستان و صدور هشدار در کویت\n\nآپدیت:\nستاد کل ارتش کویت بامداد سه‌شنبه یکم دی اعلام کرد پدافند هوایی این کشور در حال مقابله با حملات موشکی و پهپادی «دشمن» است.\nاین نهاد افزود صدای انفجارهایی که ممکن است شنیده شود، ناشی از رهگیری این حملات است و از همه خواست دستورالعمل‌های ایمنی نهادهای مسئول را رعایت کنند.\n@VahidOnLive\n\n📡 @VahidOnline",
-          "last_edit_timestamp": 1797891364.0
-        }
-      ],
-      "active_text_source": "VahidOnline_79533",
-      "sent_timestamp": 1797889610.9035778,
-      "source_node": "VahidOnline",
-      "msg_id": 79533,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "هم‌زمان پیام‌هایی دریافت کردم از پرتاب موشک از خوزستان و صدور هشدار در کویت\n\nآپدیت:\nستاد کل ارتش کویت بامداد سه‌شنبه یکم دی اعلام کرد پدافند هوایی این کشور در حال مقابله با حملات موشکی و پهپادی «دشمن» است.\nاین نهاد افزود صدای انفجارهایی که ممکن است شنیده شود، ناشی از رهگیری این حملات است و از همه خواست دستورالعمل‌های ایمنی نهادهای مسئول را رعایت کنند.\n@VahidOnLive\n\n📡 @VahidOnline",
-      "output_text": "هم‌زمان پیام‌هایی دریافت کردم از پرتاب موشک از خوزستان و صدور هشدار در کویت\n\nآپدیت:\nستاد کل ارتش کویت بامداد سه‌شنبه یکم دی اعلام کرد پدافند هوایی این کشور در حال مقابله با حملات موشکی و پهپادی «دشمن» است.\nاین نهاد افزود صدای انفجارهایی که ممکن است شنیده شود، ناشی از رهگیری این حملات است و از همه خواست دستورالعمل‌های ایمنی نهادهای مسئول را رعایت کنند.\n@VahidOnLive\n\n📡 @VahidOnline",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797891364.0
-    },
-    "withyashar_30521": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1637,
-      "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 پرتاب موشک امیدیه خوزستان 🚨🚨🚨🚨\n\n🎥 <a href=\"https://t.me/withyashar/30521\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1637,
-          "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 پرتاب موشک امیدیه خوزستان 🚨🚨🚨🚨\n\n🎥 <a href=\"https://t.me/withyashar/30521\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 30521,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "پرتاب موشک امیدیه خوزستان\n@WarRoom 🚨🚨🚨🚨",
-          "output_text": "پرتاب موشک امیدیه خوزستان\n@WarRoom 🚨🚨🚨🚨",
-          "last_edit_timestamp": 1797889610.9216385
-        }
-      ],
-      "active_text_source": "withyashar_30521",
-      "sent_timestamp": 1797889611.4769275,
-      "source_node": "withyashar",
-      "msg_id": 30521,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "پرتاب موشک امیدیه خوزستان\n@WarRoom 🚨🚨🚨🚨",
-      "output_text": "پرتاب موشک امیدیه خوزستان\n@WarRoom 🚨🚨🚨🚨",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797889608.0
-    },
-    "withyashar_30523": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1638,
-      "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 دیدبان اتاق جنگ کویت : آلارم حمله هوایی در کویت و درگیری پدافند 🚨🚨🚨🚨🚨 جمهوری اسلامی به کویت حمله کرد\n\n📷 <a href=\"https://t.me/withyashar/30523\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1638,
-          "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 دیدبان اتاق جنگ کویت : آلارم حمله هوایی در کویت و درگیری پدافند 🚨🚨🚨🚨🚨 جمهوری اسلامی به کویت حمله کرد\n\n📷 <a href=\"https://t.me/withyashar/30523\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 30523,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "دیدبان اتاق جنگ کویت : آلارم حمله هوایی در کویت و درگیری پدافند \n@WarRoom  🚨🚨🚨🚨🚨\nجمهوری اسلامی به کویت حمله کرد",
-          "output_text": "دیدبان اتاق جنگ کویت : آلارم حمله هوایی در کویت و درگیری پدافند \n@WarRoom  🚨🚨🚨🚨🚨\nجمهوری اسلامی به کویت حمله کرد",
-          "last_edit_timestamp": 1797889855.6584036
-        }
-      ],
-      "active_text_source": "withyashar_30523",
-      "sent_timestamp": 1797889856.3367295,
-      "source_node": "withyashar",
-      "msg_id": 30523,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "دیدبان اتاق جنگ کویت : آلارم حمله هوایی در کویت و درگیری پدافند \n@WarRoom  🚨🚨🚨🚨🚨\nجمهوری اسلامی به کویت حمله کرد",
-      "output_text": "دیدبان اتاق جنگ کویت : آلارم حمله هوایی در کویت و درگیری پدافند \n@WarRoom  🚨🚨🚨🚨🚨\nجمهوری اسلامی به کویت حمله کرد",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797889850.0
-    },
     "Ali_bk_8_10458": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1639,
@@ -205,8 +100,43 @@
       "output_text": "رسانه آمریکایی با لحنی تمسخرآمیز:\n\nنیروی هوایی آمریکا بیش از پدافند هوایی ایران، از فعال شدن پدافند هوایی کویت هراس دارد.",
       "is_seismic": false,
       "last_edit_timestamp": 1797890904.0
+    },
+    "Ali_bk_8_10463": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1641,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را ثبت کرده‌اند. به نظر می‌رسد کشتی دیگری هدف قرار گرفته است.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10463\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1641,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را ثبت کرده‌اند. به نظر می‌رسد کشتی دیگری هدف قرار گرفته است.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10463\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10463,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را ثبت کرده‌اند. به نظر می‌رسد کشتی دیگری هدف قرار گرفته است.\n\nSatellite images show a fire in the Strait of Hormuz. It appears another vessel has been targeted.",
+          "output_text": "تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را ثبت کرده‌اند. به نظر می‌رسد کشتی دیگری هدف قرار گرفته است.",
+          "last_edit_timestamp": 1797892523.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10463",
+      "sent_timestamp": 1797892516.7173991,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10463,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را ثبت کرده‌اند. به نظر می‌رسد کشتی دیگری هدف قرار گرفته است.\n\nSatellite images show a fire in the Strait of Hormuz. It appears another vessel has been targeted.",
+      "output_text": "تصاویر ماهواره‌ای وقوع آتش‌سوزی در تنگه هرمز را ثبت کرده‌اند. به نظر می‌رسد کشتی دیگری هدف قرار گرفته است.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797892523.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-21T22:26:50.809375+00:00"
+  "updated_at": "2026-12-21T22:54:08.314251+00:00"
 }
