@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30451,
-      "last_read_time": "2026-12-21 08:24:06 UTC"
+      "last_read_id": 30452,
+      "last_read_time": "2026-12-21 08:52:07 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10392,
-      "last_read_time": "2026-12-21 07:47:51 UTC"
+      "last_read_id": 10393,
+      "last_read_time": "2026-12-21 08:43:52 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79524,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "withyashar_30452": {
+      "target_channel": "@DidehbanEghtesad",
+      "bot_msg_id": 181,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 خبرگزاری داخلی: هزینه برگزاری یک شب یلدای ساده برای خانواده‌ای سه‌نفره به بیش از ۴ میلیون و ۴۴۴ هزار تومان رسیده که معادل ۱۸ درصد حقوق ماهانه کارگران و ۲۲ درصد مستمری بازنشستگان است.\n\n📝 <a href=\"https://t.me/withyashar/30452\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidehbanEghtesad",
+          "bot_msg_id": 181,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 خبرگزاری داخلی: هزینه برگزاری یک شب یلدای ساده برای خانواده‌ای سه‌نفره به بیش از ۴ میلیون و ۴۴۴ هزار تومان رسیده که معادل ۱۸ درصد حقوق ماهانه کارگران و ۲۲ درصد مستمری بازنشستگان است.\n\n📝 <a href=\"https://t.me/withyashar/30452\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 30452,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "خبرگزاری داخلی: هزینه برگزاری یک شب یلدای ساده برای خانواده‌ای سه‌نفره به بیش از ۴ میلیون و ۴۴۴ هزار تومان رسیده که معادل ۱۸ درصد حقوق ماهانه کارگران و ۲۲ درصد مستمری بازنشستگان است.\n@WarRoom",
+          "output_text": "خبرگزاری داخلی: هزینه برگزاری یک شب یلدای ساده برای خانواده‌ای سه‌نفره به بیش از ۴ میلیون و ۴۴۴ هزار تومان رسیده که معادل ۱۸ درصد حقوق ماهانه کارگران و ۲۲ درصد مستمری بازنشستگان است.\n@WarRoom",
+          "last_edit_timestamp": 1797843159.556784
+        }
+      ],
+      "active_text_source": "withyashar_30452",
+      "sent_timestamp": 1797843160.0778015,
+      "source_node": "withyashar",
+      "msg_id": 30452,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "خبرگزاری داخلی: هزینه برگزاری یک شب یلدای ساده برای خانواده‌ای سه‌نفره به بیش از ۴ میلیون و ۴۴۴ هزار تومان رسیده که معادل ۱۸ درصد حقوق ماهانه کارگران و ۲۲ درصد مستمری بازنشستگان است.\n@WarRoom",
+      "output_text": "خبرگزاری داخلی: هزینه برگزاری یک شب یلدای ساده برای خانواده‌ای سه‌نفره به بیش از ۴ میلیون و ۴۴۴ هزار تومان رسیده که معادل ۱۸ درصد حقوق ماهانه کارگران و ۲۲ درصد مستمری بازنشستگان است.\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797843153.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-21T08:33:10.117854+00:00"
+  "updated_at": "2026-12-21T08:59:39.293245+00:00"
 }
