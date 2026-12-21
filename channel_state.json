@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1797759903.5709198
   },
   "sent_alerts_map": {
-    "withyashar_30445": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1618,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 باز هم صدای انفجار از قشم 🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/30445\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1618,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 باز هم صدای انفجار از قشم 🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/30445\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 30445,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "باز هم صدای انفجار از قشم\n@WarRoom 🚨🚨🚨",
-          "output_text": "باز هم صدای انفجار از قشم\n@WarRoom 🚨🚨🚨",
-          "last_edit_timestamp": 1797807960.6612244
-        }
-      ],
-      "active_text_source": "withyashar_30445",
-      "sent_timestamp": 1797807961.1974385,
-      "source_node": "withyashar",
-      "msg_id": 30445,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "باز هم صدای انفجار از قشم\n@WarRoom 🚨🚨🚨",
-      "output_text": "باز هم صدای انفجار از قشم\n@WarRoom 🚨🚨🚨",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797807956.0
-    },
     "Ali_bk_8_10390": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1619,
@@ -138,5 +103,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-20T23:43:04.270040+00:00"
+  "updated_at": "2026-12-21T00:09:30.811036+00:00"
 }
