@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30499,
-      "last_read_time": "2026-12-21 18:18:13 UTC"
+      "last_read_id": 30503,
+      "last_read_time": "2026-12-21 18:43:24 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10436,
-      "last_read_time": "2026-12-21 18:05:30 UTC"
+      "last_read_id": 10438,
+      "last_read_time": "2026-12-21 18:37:11 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79532,
@@ -26,11 +26,117 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1797866510.2468398,
+    "@DidebanJang": 1797877926.2496538,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_10437": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1629,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 ارتش ایران از سرنگونی یک پهپاد آمریکایی از نوع «MQ-1» بر فراز خلیج فارس خبر داد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10437\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1629,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 ارتش ایران از سرنگونی یک پهپاد آمریکایی از نوع «MQ-1» بر فراز خلیج فارس خبر داد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10437\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10437,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "ارتش ایران از سرنگونی یک پهپاد آمریکایی از نوع «MQ-1» بر فراز خلیج فارس خبر داد.\n\nThe Iranian army announces that it shot down a US MQ-1 drone over the Persian Gulf.",
+          "output_text": "ارتش ایران از سرنگونی یک پهپاد آمریکایی از نوع «MQ-1» بر فراز خلیج فارس خبر داد.",
+          "last_edit_timestamp": 1797877582.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10437",
+      "sent_timestamp": 1797877413.2420406,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10437,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "ارتش ایران از سرنگونی یک پهپاد آمریکایی از نوع «MQ-1» بر فراز خلیج فارس خبر داد.\n\nThe Iranian army announces that it shot down a US MQ-1 drone over the Persian Gulf.",
+      "output_text": "ارتش ایران از سرنگونی یک پهپاد آمریکایی از نوع «MQ-1» بر فراز خلیج فارس خبر داد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797877582.0
+    },
+    "withyashar_30500": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1630,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 دیدبان اتاق جنگ : ۵ انفجار در جاسک و ترکش موشک یکی از انفجار ها 🚨🚨🚨🚨🚨\n\n📷 <a href=\"https://t.me/withyashar/30500\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1630,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 دیدبان اتاق جنگ : ۵ انفجار در جاسک و ترکش موشک یکی از انفجار ها 🚨🚨🚨🚨🚨\n\n📷 <a href=\"https://t.me/withyashar/30500\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 30500,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "دیدبان اتاق جنگ : ۵ انفجار در جاسک و ترکش موشک یکی از انفجار ها \n@WarRoom 🚨🚨🚨🚨🚨",
+          "output_text": "دیدبان اتاق جنگ : ۵ انفجار در جاسک و ترکش موشک یکی از انفجار ها \n@WarRoom 🚨🚨🚨🚨🚨",
+          "last_edit_timestamp": 1797877926.2496512
+        }
+      ],
+      "active_text_source": "withyashar_30500",
+      "sent_timestamp": 1797877926.6363046,
+      "source_node": "withyashar",
+      "msg_id": 30500,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "دیدبان اتاق جنگ : ۵ انفجار در جاسک و ترکش موشک یکی از انفجار ها \n@WarRoom 🚨🚨🚨🚨🚨",
+      "output_text": "دیدبان اتاق جنگ : ۵ انفجار در جاسک و ترکش موشک یکی از انفجار ها \n@WarRoom 🚨🚨🚨🚨🚨",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797877911.0
+    },
+    "Ali_bk_8_10438": {
+      "target_channel": "@DidebanEterazat",
+      "bot_msg_id": 149,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 دبیرکل گردان‌های حزب‌الله عراق به خیابان فلسطین در بغداد، پایتخت عراق، رسید.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10438\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanEterazat",
+          "bot_msg_id": 149,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 دبیرکل گردان‌های حزب‌الله عراق به خیابان فلسطین در بغداد، پایتخت عراق، رسید.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10438\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10438,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "دبیرکل گردان‌های حزب‌الله عراق به خیابان فلسطین در بغداد، پایتخت عراق، رسید.\n\nThe secretary-general of Iraq's Kataib Hezbollah arrives on Palestine Street in the capital, Baghdad.",
+          "output_text": "دبیرکل گردان‌های حزب‌الله عراق به خیابان فلسطین در بغداد، پایتخت عراق، رسید.",
+          "last_edit_timestamp": 1797878252.2767942
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10438",
+      "sent_timestamp": 1797878252.6305692,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10438,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "دبیرکل گردان‌های حزب‌الله عراق به خیابان فلسطین در بغداد، پایتخت عراق، رسید.\n\nThe secretary-general of Iraq's Kataib Hezbollah arrives on Palestine Street in the capital, Baghdad.",
+      "output_text": "دبیرکل گردان‌های حزب‌الله عراق به خیابان فلسطین در بغداد، پایتخت عراق، رسید.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797878241.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-21T18:21:01.514296+00:00"
+  "updated_at": "2026-12-21T18:47:31.265066+00:00"
 }
