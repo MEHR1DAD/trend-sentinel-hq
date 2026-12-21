@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1797759903.5709198
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10390": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1619,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 در تأیید آنچه پیش‌تر منتشر کردیم...\n\nنیروی دریایی بریتانیا اعلام کرد که یک کشتی در تنگه هرمز، در نزدیکی سواحل عمان، هدف قرار گرفته و آتش گرفته است.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10390\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1619,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 در تأیید آنچه پیش‌تر منتشر کردیم...\n\nنیروی دریایی بریتانیا اعلام کرد که یک کشتی در تنگه هرمز، در نزدیکی سواحل عمان، هدف قرار گرفته و آتش گرفته است.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10390\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10390,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "در تأیید آنچه پیش‌تر منتشر کردیم...\n\nنیروی دریایی بریتانیا اعلام کرد که یک کشتی در تنگه هرمز، در نزدیکی سواحل عمان، هدف قرار گرفته و آتش گرفته است.\n\nConfirming what we published...\n\nThe British Navy announces that a vessel was targeted and caught fire in the Strait of Hormuz, off the coast of Oman.",
-          "output_text": "در تأیید آنچه پیش‌تر منتشر کردیم...\n\nنیروی دریایی بریتانیا اعلام کرد که یک کشتی در تنگه هرمز، در نزدیکی سواحل عمان، هدف قرار گرفته و آتش گرفته است.",
-          "last_edit_timestamp": 1797809054.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10390",
-      "sent_timestamp": 1797808924.8473241,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10390,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "در تأیید آنچه پیش‌تر منتشر کردیم...\n\nنیروی دریایی بریتانیا اعلام کرد که یک کشتی در تنگه هرمز، در نزدیکی سواحل عمان، هدف قرار گرفته و آتش گرفته است.\n\nConfirming what we published...\n\nThe British Navy announces that a vessel was targeted and caught fire in the Strait of Hormuz, off the coast of Oman.",
-      "output_text": "در تأیید آنچه پیش‌تر منتشر کردیم...\n\nنیروی دریایی بریتانیا اعلام کرد که یک کشتی در تنگه هرمز، در نزدیکی سواحل عمان، هدف قرار گرفته و آتش گرفته است.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797809054.0
-    },
     "Ali_bk_8_10391": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1620,
@@ -103,5 +68,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-21T00:09:30.811036+00:00"
+  "updated_at": "2026-12-21T00:36:00.234223+00:00"
 }
