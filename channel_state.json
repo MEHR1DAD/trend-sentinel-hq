@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30555,
-      "last_read_time": "2026-12-22 00:43:49 UTC"
+      "last_read_id": 30558,
+      "last_read_time": "2026-12-22 07:07:52 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 10470,
@@ -26,11 +26,47 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1797909558.6902182,
+    "@DidebanJang": 1797923322.864759,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "withyashar_30558": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1645,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 گزارش های زیاد از انفجار شدید در بندر عباس 🚨🚨🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/30558\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1645,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 گزارش های زیاد از انفجار شدید در بندر عباس 🚨🚨🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/30558\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 30558,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "گزارش های زیاد از انفجار شدید در بندر عباس\n@WarRoom 🚨🚨🚨🚨🚨",
+          "output_text": "گزارش های زیاد از انفجار شدید در بندر عباس\n@WarRoom 🚨🚨🚨🚨🚨",
+          "last_edit_timestamp": 1797923322.8647566
+        }
+      ],
+      "active_text_source": "withyashar_30558",
+      "sent_timestamp": 1797923323.2321901,
+      "source_node": "withyashar",
+      "msg_id": 30558,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "گزارش های زیاد از انفجار شدید در بندر عباس\n@WarRoom 🚨🚨🚨🚨🚨",
+      "output_text": "گزارش های زیاد از انفجار شدید در بندر عباس\n@WarRoom 🚨🚨🚨🚨🚨",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797923282.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-22T06:47:12.927616+00:00"
+  "updated_at": "2026-12-22T07:13:42.144315+00:00"
 }
