@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30565,
-      "last_read_time": "2026-12-22 08:12:28 UTC"
+      "last_read_id": 30567,
+      "last_read_time": "2026-12-22 08:48:14 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10475,
-      "last_read_time": "2026-12-22 08:02:23 UTC"
+      "last_read_id": 10477,
+      "last_read_time": "2026-12-22 08:58:53 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79536,
@@ -30,78 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
-  "sent_alerts_map": {
-    "withyashar_30562": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1647,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 آکسیوس: رضا شهرابی فراهانی که روز یکشنبه در تهران ترور شد،یکی از مسئولان اصلی پروژه ساخت سلاح شیمیایی تهران بود\n\nیاشار : خیلی عقبه آکسیوس 😃🙌\n\n📷 <a href=\"https://t.me/withyashar/30562\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1647,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 آکسیوس: رضا شهرابی فراهانی که روز یکشنبه در تهران ترور شد،یکی از مسئولان اصلی پروژه ساخت سلاح شیمیایی تهران بود\n\nیاشار : خیلی عقبه آکسیوس 😃🙌\n\n📷 <a href=\"https://t.me/withyashar/30562\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 30562,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "آکسیوس: رضا شهرابی فراهانی که روز یکشنبه در تهران ترور شد،یکی از مسئولان اصلی پروژه ساخت سلاح شیمیایی تهران بود\n@WarRoom\nیاشار : خیلی عقبه آکسیوس 😃🙌",
-          "output_text": "آکسیوس: رضا شهرابی فراهانی که روز یکشنبه در تهران ترور شد،یکی از مسئولان اصلی پروژه ساخت سلاح شیمیایی تهران بود\n@WarRoom\nیاشار : خیلی عقبه آکسیوس 😃🙌",
-          "last_edit_timestamp": 1797926022.0
-        }
-      ],
-      "active_text_source": "withyashar_30562",
-      "sent_timestamp": 1797925176.1335726,
-      "source_node": "withyashar",
-      "msg_id": 30562,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "آکسیوس: رضا شهرابی فراهانی که روز یکشنبه در تهران ترور شد،یکی از مسئولان اصلی پروژه ساخت سلاح شیمیایی تهران بود\n@WarRoom\nیاشار : خیلی عقبه آکسیوس 😃🙌",
-      "output_text": "آکسیوس: رضا شهرابی فراهانی که روز یکشنبه در تهران ترور شد،یکی از مسئولان اصلی پروژه ساخت سلاح شیمیایی تهران بود\n@WarRoom\nیاشار : خیلی عقبه آکسیوس 😃🙌",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797926022.0
-    },
-    "Ali_bk_8_10473": {
-      "target_channel": "@DidehbanEghtesad",
-      "bot_msg_id": 185,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 یک نفتکش در تنگه هرمز در آتش می‌سوزد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10473\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidehbanEghtesad",
-          "bot_msg_id": 185,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 یک نفتکش در تنگه هرمز در آتش می‌سوزد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10473\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10473,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "یک نفتکش در تنگه هرمز در آتش می‌سوزد.\n\nAn oil tanker is on fire in the Strait of Hormuz.",
-          "output_text": "یک نفتکش در تنگه هرمز در آتش می‌سوزد.",
-          "last_edit_timestamp": 1797925687.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10473",
-      "sent_timestamp": 1797925665.4217107,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10473,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "یک نفتکش در تنگه هرمز در آتش می‌سوزد.\n\nAn oil tanker is on fire in the Strait of Hormuz.",
-      "output_text": "یک نفتکش در تنگه هرمز در آتش می‌سوزد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797925687.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-22T08:33:18.324016+00:00"
+  "updated_at": "2026-12-22T08:59:52.242268+00:00"
 }
