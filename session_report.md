@@ -1,26 +1,26 @@
 # Sentinel Session Report (v7.3.0 Zero-Race Engine)
 
 - **Uptime:** 26 minutes
-- **Messages Processed:** 5
+- **Messages Processed:** 2
 - **Alerts Dispatched:** 0
 - **Alerts Edited:** 0
 - **Alerts Deleted:** 0
 - **Active VIP Nodes:** 6 channels
-- **Last Message Text:** منبعی اختصاصی:  یک کشتی دیگر در نزدیکی بصره در جنوب عراق با پهپادها هدف قرار گرفت.  Exclusive source:  Another vessel ta
-- **Last Message Time:** 2026-12-22 11:08:28 UTC
+- **Last Message Text:** یورش  Attack
+- **Last Message Time:** 2026-12-22 11:18:28 UTC
 
 ### 📌 حافظه وضعیت کانال‌ها (Channel Last Read Memory):
-- `@withyashar`: #30576 (2026-12-22 11:06:54 UTC)
-- `@Ali_bk_8`: #10491 (2026-12-22 11:08:28 UTC)
+- `@withyashar`: #30577 (2026-12-22 11:14:11 UTC)
+- `@Ali_bk_8`: #10492 (2026-12-22 11:18:28 UTC)
 - `@VahidOnline`: #79536 (2026-12-22 03:18:20 UTC)
 - `@iliaen`: #4760 (2026-11-24 14:12:55 UTC)
 - `@netblocks`: #1593 (2026-12-21 16:28:14 UTC)
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 31m ago
-- `@DidehbanEghtesad`: Last loud alert 28567m ago
-- `@DidebanEterazat`: Last loud alert 2967m ago
+- `@DidebanJang`: Last loud alert 57m ago
+- `@DidehbanEghtesad`: Last loud alert 28594m ago
+- `@DidebanEterazat`: Last loud alert 2993m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
-- `Ali_bk_8_10488` -> @DidebanJang (#1648) (🎥, 31m ago)
+- `Ali_bk_8_10488` -> @DidebanJang (#1648) (🎥, 57m ago)
