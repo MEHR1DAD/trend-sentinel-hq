@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30558,
-      "last_read_time": "2026-12-22 07:07:52 UTC"
+      "last_read_id": 30562,
+      "last_read_time": "2026-12-22 07:39:28 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10470,
-      "last_read_time": "2026-12-22 06:22:28 UTC"
+      "last_read_id": 10472,
+      "last_read_time": "2026-12-22 07:17:18 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79536,
@@ -26,7 +26,7 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1797923322.864759,
+    "@DidebanJang": 1797925175.6263509,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
@@ -65,8 +65,78 @@
       "output_text": "گزارش های زیاد از انفجار شدید در بندر عباس\n@WarRoom 🚨🚨🚨🚨🚨",
       "is_seismic": false,
       "last_edit_timestamp": 1797923282.0
+    },
+    "Ali_bk_8_10472": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1646,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 دقایقی پیش صدای انفجار در بندرعباس شنیده شد و خبرهایی از شلیک موشک منتشر شده است.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10472\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1646,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 دقایقی پیش صدای انفجار در بندرعباس شنیده شد و خبرهایی از شلیک موشک منتشر شده است.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10472\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10472,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "دقایقی پیش صدای انفجار در بندرعباس شنیده شد و خبرهایی از شلیک موشک منتشر شده است.\n\nExplosions were heard a short while ago in Bandar Abbas, with reports of missile launches.",
+          "output_text": "دقایقی پیش صدای انفجار در بندرعباس شنیده شد و خبرهایی از شلیک موشک منتشر شده است.",
+          "last_edit_timestamp": 1797923868.5348947
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10472",
+      "sent_timestamp": 1797923869.0462701,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10472,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "دقایقی پیش صدای انفجار در بندرعباس شنیده شد و خبرهایی از شلیک موشک منتشر شده است.\n\nExplosions were heard a short while ago in Bandar Abbas, with reports of missile launches.",
+      "output_text": "دقایقی پیش صدای انفجار در بندرعباس شنیده شد و خبرهایی از شلیک موشک منتشر شده است.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797923857.0
+    },
+    "withyashar_30562": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1647,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 آکسیوس: رضا شهرابی فراهانی که روز یکشنبه در تهران ترور شد،یکی از مسئولان اصلی پروژه ساخت سلاح شیمیایی تهران بود\n\nیاشار : خیلی عقبه آکسیوس 😃🙌\n\n📷 <a href=\"https://t.me/withyashar/30562\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1647,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 آکسیوس: رضا شهرابی فراهانی که روز یکشنبه در تهران ترور شد،یکی از مسئولان اصلی پروژه ساخت سلاح شیمیایی تهران بود\n\nیاشار : خیلی عقبه آکسیوس 😃🙌\n\n📷 <a href=\"https://t.me/withyashar/30562\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 30562,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "آکسیوس: رضا شهرابی فراهانی که روز یکشنبه در تهران ترور شد،یکی از مسئولان اصلی پروژه ساخت سلاح شیمیایی تهران بود\n@WarRoom\nیاشار : خیلی عقبه آکسیوس 😃🙌",
+          "output_text": "آکسیوس: رضا شهرابی فراهانی که روز یکشنبه در تهران ترور شد،یکی از مسئولان اصلی پروژه ساخت سلاح شیمیایی تهران بود\n@WarRoom\nیاشار : خیلی عقبه آکسیوس 😃🙌",
+          "last_edit_timestamp": 1797925179.0
+        }
+      ],
+      "active_text_source": "withyashar_30562",
+      "sent_timestamp": 1797925176.1335726,
+      "source_node": "withyashar",
+      "msg_id": 30562,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "آکسیوس: رضا شهرابی فراهانی که روز یکشنبه در تهران ترور شد،یکی از مسئولان اصلی پروژه ساخت سلاح شیمیایی تهران بود\n@WarRoom\nیاشار : خیلی عقبه آکسیوس 😃🙌",
+      "output_text": "آکسیوس: رضا شهرابی فراهانی که روز یکشنبه در تهران ترور شد،یکی از مسئولان اصلی پروژه ساخت سلاح شیمیایی تهران بود\n@WarRoom\nیاشار : خیلی عقبه آکسیوس 😃🙌",
+      "is_seismic": false,
+      "last_edit_timestamp": 1797925179.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-22T07:13:42.144315+00:00"
+  "updated_at": "2026-12-22T07:40:12.749292+00:00"
 }
