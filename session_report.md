@@ -2,15 +2,15 @@
 
 - **Uptime:** 26 minutes
 - **Messages Processed:** 6
-- **Alerts Dispatched:** 1
-- **Alerts Edited:** 0
+- **Alerts Dispatched:** 0
+- **Alerts Edited:** 1
 - **Alerts Deleted:** 0
 - **Active VIP Nodes:** 6 channels
-- **Last Message Text:** آخوند بی‌بی‌سی فارسی در مستند جدید خود با عنوان «جنگ روایت‌ها» به فعالیت ربات‌ها، حساب‌های جعلی و شبکه‌های سازمان‌یافته 
-- **Last Message Time:** 2026-12-22 18:20:48 UTC
+- **Last Message Text:** اکسیوس، به نقل از مسئولان آمریکایی: ترامپ همچنین قصد دارد از اولین ملاقات خود با آیزنکووت برای ارزیابی وضعیت و میزان ثبا
+- **Last Message Time:** 2026-12-22 18:38:45 UTC
 
 ### 📌 حافظه وضعیت کانال‌ها (Channel Last Read Memory):
-- `@withyashar`: #30608 (2026-12-22 18:20:48 UTC)
+- `@withyashar`: #30614 (2026-12-22 18:38:45 UTC)
 - `@Ali_bk_8`: #10514 (2026-12-22 17:49:08 UTC)
 - `@VahidOnline`: #79544 (2026-12-22 18:16:37 UTC)
 - `@iliaen`: #4760 (2026-11-24 14:12:55 UTC)
@@ -18,10 +18,9 @@
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 54m ago
-- `@DidehbanEghtesad`: Last loud alert 28997m ago
-- `@DidebanEterazat`: Last loud alert 3396m ago
+- `@DidebanJang`: Last loud alert 80m ago
+- `@DidehbanEghtesad`: Last loud alert 29023m ago
+- `@DidebanEterazat`: Last loud alert 3423m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
-- `withyashar_30601` -> @DidebanJang (#1652) (📝, 54m ago)
-- `VahidOnline_79542` -> @DidebanJang (#1653) (📷, 4m ago)
+- `VahidOnline_79542` -> @DidebanJang (#1653) (📷, 31m ago)
