@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_10527": {
-      "target_channel": "@DidehbanEghtesad",
-      "bot_msg_id": 188,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 تصاویر ماهواره‌ای اکنون یک نفتکش غول‌پیکر (VLCC) را در حال بازگشت از تنگه هرمز نشان می‌دهند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10527\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidehbanEghtesad",
-          "bot_msg_id": 188,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 تصاویر ماهواره‌ای اکنون یک نفتکش غول‌پیکر (VLCC) را در حال بازگشت از تنگه هرمز نشان می‌دهند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10527\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10527,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "تصاویر ماهواره‌ای اکنون یک نفتکش غول‌پیکر (VLCC) را در حال بازگشت از تنگه هرمز نشان می‌دهند.\n\nSatellite imagery now shows a Very Large Crude Carrier (VLCC) turning back in the Strait of Hormuz.",
-          "output_text": "تصاویر ماهواره‌ای اکنون یک نفتکش غول‌پیکر (VLCC) را در حال بازگشت از تنگه هرمز نشان می‌دهند.",
-          "last_edit_timestamp": 1797978782.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10527",
-      "sent_timestamp": 1797978773.934303,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10527,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "تصاویر ماهواره‌ای اکنون یک نفتکش غول‌پیکر (VLCC) را در حال بازگشت از تنگه هرمز نشان می‌دهند.\n\nSatellite imagery now shows a Very Large Crude Carrier (VLCC) turning back in the Strait of Hormuz.",
-      "output_text": "تصاویر ماهواره‌ای اکنون یک نفتکش غول‌پیکر (VLCC) را در حال بازگشت از تنگه هرمز نشان می‌دهند.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1797978782.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-22T23:20:29.272183+00:00"
+  "updated_at": "2026-12-22T23:47:09.555342+00:00"
 }
