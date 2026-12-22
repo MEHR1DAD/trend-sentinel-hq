@@ -1,6 +1,6 @@
 # Sentinel Session Report (v7.3.0 Zero-Race Engine)
 
-- **Uptime:** 0 minutes
+- **Uptime:** 26 minutes
 - **Messages Processed:** 0
 - **Alerts Dispatched:** 0
 - **Alerts Edited:** 0
@@ -18,9 +18,9 @@
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 320m ago
-- `@DidehbanEghtesad`: Last loud alert 29263m ago
-- `@DidebanEterazat`: Last loud alert 3662m ago
+- `@DidebanJang`: Last loud alert 352m ago
+- `@DidehbanEghtesad`: Last loud alert 29295m ago
+- `@DidebanEterazat`: Last loud alert 3695m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
-- `Ali_bk_8_10527` -> @DidehbanEghtesad (#188) (📷, 14m ago)
+- `Ali_bk_8_10527` -> @DidehbanEghtesad (#188) (📷, 47m ago)
