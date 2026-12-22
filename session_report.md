@@ -1,6 +1,6 @@
 # Sentinel Session Report (v7.3.0 Zero-Race Engine)
 
-- **Uptime:** 26 minutes
+- **Uptime:** 0 minutes
 - **Messages Processed:** 0
 - **Alerts Dispatched:** 0
 - **Alerts Edited:** 0
@@ -19,7 +19,7 @@
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
 - `@DidebanJang`: Last loud alert 159m ago
-- `@DidehbanEghtesad`: Last loud alert 28253m ago
+- `@DidehbanEghtesad`: Last loud alert 28254m ago
 - `@DidebanEterazat`: Last loud alert 2653m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
