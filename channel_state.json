@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30655,
-      "last_read_time": "2026-12-23 12:17:59 UTC"
+      "last_read_id": 30658,
+      "last_read_time": "2026-12-23 12:40:08 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10546,
-      "last_read_time": "2026-12-23 12:01:33 UTC"
+      "last_read_id": 10549,
+      "last_read_time": "2026-12-23 12:25:31 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79550,
@@ -26,46 +26,11 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1797960454.724176,
+    "@DidebanJang": 1798029617.834872,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10544": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1660,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 ارتش ایران:\n\nاز بامداد امروز، 3 نفتکش در پی برخورد با مین‌های دریایی در تنگه هرمز دچار آتش‌سوزی شده‌اند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10544\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1660,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 ارتش ایران:\n\nاز بامداد امروز، 3 نفتکش در پی برخورد با مین‌های دریایی در تنگه هرمز دچار آتش‌سوزی شده‌اند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10544\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10544,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "ارتش ایران:\n\nاز بامداد امروز، 3 نفتکش در پی برخورد با مین‌های دریایی در تنگه هرمز دچار آتش‌سوزی شده‌اند.\n\nIranian Army:\n\n3 oil tankers have caught fire after striking naval mines in the Strait of Hormuz since dawn today.",
-          "output_text": "ارتش ایران:\n\nاز بامداد امروز، 3 نفتکش در پی برخورد با مین‌های دریایی در تنگه هرمز دچار آتش‌سوزی شده‌اند.",
-          "last_edit_timestamp": 1798025184.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10544",
-      "sent_timestamp": 1798025136.7513976,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10544,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "ارتش ایران:\n\nاز بامداد امروز، 3 نفتکش در پی برخورد با مین‌های دریایی در تنگه هرمز دچار آتش‌سوزی شده‌اند.\n\nIranian Army:\n\n3 oil tankers have caught fire after striking naval mines in the Strait of Hormuz since dawn today.",
-      "output_text": "ارتش ایران:\n\nاز بامداد امروز، 3 نفتکش در پی برخورد با مین‌های دریایی در تنگه هرمز دچار آتش‌سوزی شده‌اند.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798025184.0
-    },
     "Ali_bk_8_10547": {
       "target_channel": "@DidehbanEghtesad",
       "bot_msg_id": 190,
@@ -100,8 +65,43 @@
       "output_text": "نیروی دریایی بریتانیا از هدف قرار گرفتن یک نفتکش گاز در تنگه هرمز در روز گذشته خبر داد.",
       "is_seismic": false,
       "last_edit_timestamp": 1798027940.0
+    },
+    "withyashar_30658": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1661,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 ۴ ریشتر و مرکز زلزله رستم کلا بعد از بهشهر به سمت ساری. ۵ کیلومتری بهشهر\n\n📝 <a href=\"https://t.me/withyashar/30658\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1661,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 ۴ ریشتر و مرکز زلزله رستم کلا بعد از بهشهر به سمت ساری. ۵ کیلومتری بهشهر\n\n📝 <a href=\"https://t.me/withyashar/30658\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 30658,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "۴ ریشتر و مرکز زلزله رستم کلا بعد از بهشهر به سمت ساری. ۵ کیلومتری بهشهر\n@WarRoom",
+          "output_text": "۴ ریشتر و مرکز زلزله رستم کلا بعد از بهشهر به سمت ساری. ۵ کیلومتری بهشهر\n@WarRoom",
+          "last_edit_timestamp": 1798029621.0
+        }
+      ],
+      "active_text_source": "withyashar_30658",
+      "sent_timestamp": 1798029618.3245738,
+      "source_node": "withyashar",
+      "msg_id": 30658,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "۴ ریشتر و مرکز زلزله رستم کلا بعد از بهشهر به سمت ساری. ۵ کیلومتری بهشهر\n@WarRoom",
+      "output_text": "۴ ریشتر و مرکز زلزله رستم کلا بعد از بهشهر به سمت ساری. ۵ کیلومتری بهشهر\n@WarRoom",
+      "is_seismic": true,
+      "last_edit_timestamp": 1798029621.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-23T12:18:36.916509+00:00"
+  "updated_at": "2026-12-23T12:45:05.568327+00:00"
 }
