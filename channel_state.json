@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30675,
-      "last_read_time": "2026-12-23 16:00:13 UTC"
+      "last_read_id": 30676,
+      "last_read_time": "2026-12-23 16:57:39 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10558,
-      "last_read_time": "2026-12-23 16:03:31 UTC"
+      "last_read_id": 10561,
+      "last_read_time": "2026-12-23 16:53:38 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79563,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_10560": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1664,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 سپاه پاسداران:\n\nدود ناشی از انفجار یک نفتکش متخلف، آسمان گذرگاه جعلی در جنوب تنگه هرمز را سیاه می‌کند؛ چهارمین نفتکش آتش گرفت.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10560\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1664,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 سپاه پاسداران:\n\nدود ناشی از انفجار یک نفتکش متخلف، آسمان گذرگاه جعلی در جنوب تنگه هرمز را سیاه می‌کند؛ چهارمین نفتکش آتش گرفت.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10560\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10560,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "سپاه پاسداران:\n\nدود ناشی از انفجار یک نفتکش متخلف، آسمان گذرگاه جعلی در جنوب تنگه هرمز را سیاه می‌کند؛ چهارمین نفتکش آتش گرفت.\n\nThe IRGC:\n\nSmoke from the explosion of a noncompliant oil tanker blackens the sky over the fake corridor south of the Strait of Hormuz; a fourth tanker catches fire.",
+          "output_text": "سپاه پاسداران:\n\nدود ناشی از انفجار یک نفتکش متخلف، آسمان گذرگاه جعلی در جنوب تنگه هرمز را سیاه می‌کند؛ چهارمین نفتکش آتش گرفت.",
+          "last_edit_timestamp": 1798044772.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10560",
+      "sent_timestamp": 1798044769.3817751,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10560,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "سپاه پاسداران:\n\nدود ناشی از انفجار یک نفتکش متخلف، آسمان گذرگاه جعلی در جنوب تنگه هرمز را سیاه می‌کند؛ چهارمین نفتکش آتش گرفت.\n\nThe IRGC:\n\nSmoke from the explosion of a noncompliant oil tanker blackens the sky over the fake corridor south of the Strait of Hormuz; a fourth tanker catches fire.",
+      "output_text": "سپاه پاسداران:\n\nدود ناشی از انفجار یک نفتکش متخلف، آسمان گذرگاه جعلی در جنوب تنگه هرمز را سیاه می‌کند؛ چهارمین نفتکش آتش گرفت.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798044772.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-23T16:35:11.461136+00:00"
+  "updated_at": "2026-12-23T17:01:49.499529+00:00"
 }
