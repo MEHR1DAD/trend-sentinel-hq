@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30679,
-      "last_read_time": "2026-12-23 18:19:19 UTC"
+      "last_read_id": 30680,
+      "last_read_time": "2026-12-23 18:27:58 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10568,
-      "last_read_time": "2026-12-23 18:20:22 UTC"
+      "last_read_id": 10570,
+      "last_read_time": "2026-12-23 18:30:09 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79563,
@@ -65,8 +65,43 @@
       "output_text": "ترامپ به آکسیوس:\n\n«در حال بررسی احتمال حمله به ایران هستم، اما در حال حاضر هیچ چیز فوری نیست.\n\nقصد ندارم به این زودی به ایران حمله کنم.»",
       "is_seismic": false,
       "last_edit_timestamp": 1798049242.0
+    },
+    "Ali_bk_8_10570": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1666,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 شبکه ۱۵ عبری:\n\nآیزنکوت و ترامپ، جلوگیری از دستیابی ایران به سلاح‌های شیمیایی را در کنار برنامه هسته‌ای و موشک‌های بالستیک، در فهرست اهداف مشترک خود قرار داده‌اند. همچنین یک تیم راهبردی مشترک برای بررسی راه‌های سرنگونی نظام ایران تشکیل داده‌اند؛ این در حالی است که رایزنی‌ها درباره احتمال حمله به ایران همچنان ادامه دارد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10570\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1666,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 شبکه ۱۵ عبری:\n\nآیزنکوت و ترامپ، جلوگیری از دستیابی ایران به سلاح‌های شیمیایی را در کنار برنامه هسته‌ای و موشک‌های بالستیک، در فهرست اهداف مشترک خود قرار داده‌اند. همچنین یک تیم راهبردی مشترک برای بررسی راه‌های سرنگونی نظام ایران تشکیل داده‌اند؛ این در حالی است که رایزنی‌ها درباره احتمال حمله به ایران همچنان ادامه دارد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10570\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10570,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "شبکه ۱۵ عبری:\n\nآیزنکوت و ترامپ، جلوگیری از دستیابی ایران به سلاح‌های شیمیایی را در کنار برنامه هسته‌ای و موشک‌های بالستیک، در فهرست اهداف مشترک خود قرار داده‌اند. همچنین یک تیم راهبردی مشترک برای بررسی راه‌های سرنگونی نظام ایران تشکیل داده‌اند؛ این در حالی است که رایزنی‌ها درباره احتمال حمله به ایران همچنان ادامه دارد.\n\nHebrew Channel 15:\n\nEisenkot and Trump are including preventing Iran from acquiring chemical weapons among their shared objectives, alongside its nuclear programme and ballistic missiles. They have also established a joint strategic team to explore ways to topple the Iranian regime, as consultations continue over the possibility of launching an attack on Iran.",
+          "output_text": "شبکه ۱۵ عبری:\n\nآیزنکوت و ترامپ، جلوگیری از دستیابی ایران به سلاح‌های شیمیایی را در کنار برنامه هسته‌ای و موشک‌های بالستیک، در فهرست اهداف مشترک خود قرار داده‌اند. همچنین یک تیم راهبردی مشترک برای بررسی راه‌های سرنگونی نظام ایران تشکیل داده‌اند؛ این در حالی است که رایزنی‌ها درباره احتمال حمله به ایران همچنان ادامه دارد.",
+          "last_edit_timestamp": 1798050960.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10570",
+      "sent_timestamp": 1798050644.3272774,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10570,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "شبکه ۱۵ عبری:\n\nآیزنکوت و ترامپ، جلوگیری از دستیابی ایران به سلاح‌های شیمیایی را در کنار برنامه هسته‌ای و موشک‌های بالستیک، در فهرست اهداف مشترک خود قرار داده‌اند. همچنین یک تیم راهبردی مشترک برای بررسی راه‌های سرنگونی نظام ایران تشکیل داده‌اند؛ این در حالی است که رایزنی‌ها درباره احتمال حمله به ایران همچنان ادامه دارد.\n\nHebrew Channel 15:\n\nEisenkot and Trump are including preventing Iran from acquiring chemical weapons among their shared objectives, alongside its nuclear programme and ballistic missiles. They have also established a joint strategic team to explore ways to topple the Iranian regime, as consultations continue over the possibility of launching an attack on Iran.",
+      "output_text": "شبکه ۱۵ عبری:\n\nآیزنکوت و ترامپ، جلوگیری از دستیابی ایران به سلاح‌های شیمیایی را در کنار برنامه هسته‌ای و موشک‌های بالستیک، در فهرست اهداف مشترک خود قرار داده‌اند. همچنین یک تیم راهبردی مشترک برای بررسی راه‌های سرنگونی نظام ایران تشکیل داده‌اند؛ این در حالی است که رایزنی‌ها درباره احتمال حمله به ایران همچنان ادامه دارد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798050960.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-23T18:21:39.277726+00:00"
+  "updated_at": "2026-12-23T18:48:10.398780+00:00"
 }
