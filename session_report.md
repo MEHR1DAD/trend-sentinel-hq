@@ -1,17 +1,17 @@
 # Sentinel Session Report (v7.3.0 Zero-Race Engine)
 
-- **Uptime:** 26 minutes
-- **Messages Processed:** 3
+- **Uptime:** 0 minutes
+- **Messages Processed:** 1
 - **Alerts Dispatched:** 0
 - **Alerts Edited:** 0
 - **Alerts Deleted:** 0
 - **Active VIP Nodes:** 6 channels
-- **Last Message Text:** مارک لوین، مرد خردمند: به نظر می‌رسد مردم ایران را فراموش کرده‌ایم و بار دیگر از آن‌ها انتظار داریم بدون سلاح قیام کنند.
-- **Last Message Time:** 2026-12-23 20:02:14 UTC
+- **Last Message Text:** حمله یمن با 4 پهپاد ریاض را هدف قرار می‌دهد.  A Yemeni attack targets Riyadh with 4 drones.
+- **Last Message Time:** 2026-12-23 19:48:57 UTC
 
 ### 📌 حافظه وضعیت کانال‌ها (Channel Last Read Memory):
 - `@withyashar`: #30687 (2026-12-23 20:02:14 UTC)
-- `@Ali_bk_8`: #10572 (2026-12-23 18:56:02 UTC)
+- `@Ali_bk_8`: #10573 (2026-12-23 19:48:57 UTC)
 - `@VahidOnline`: #79563 (2026-12-23 13:57:40 UTC)
 - `@iliaen`: #4760 (2026-11-24 14:12:55 UTC)
 - `@netblocks`: #1593 (2026-12-21 16:28:14 UTC)
@@ -20,7 +20,7 @@
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
 - `@DidebanJang`: Last loud alert 447m ago
 - `@DidehbanEghtesad`: Last loud alert 30543m ago
-- `@DidebanEterazat`: Last loud alert 4942m ago
+- `@DidebanEterazat`: Last loud alert 4943m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
 - *(No active posts in 60m edit/delete window)*
