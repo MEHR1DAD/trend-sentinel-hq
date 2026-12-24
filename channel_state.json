@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30733,
-      "last_read_time": "2026-12-24 18:30:43 UTC"
+      "last_read_id": 30738,
+      "last_read_time": "2026-12-24 18:57:04 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10646,
-      "last_read_time": "2026-12-24 18:33:13 UTC"
+      "last_read_id": 10652,
+      "last_read_time": "2026-12-24 18:56:38 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79569,
@@ -31,52 +31,17 @@
     "@DidebanEterazat": 1797759903.5709198
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10641": {
-      "target_channel": "@DidehbanEghtesad",
-      "bot_msg_id": 192,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 ارتش ایران:\n\nیک نفتکش دیگر در شرق تنگه هرمز منفجر شد. با احتساب این نفتکش، شمار کشتی‌های متخلفی که طی دو روز گذشته در شرق تنگه هرمز با مین‌های دریایی برخورد کرده و آتش گرفته‌اند، به 12 فروند رسید.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10641\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidehbanEghtesad",
-          "bot_msg_id": 192,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 ارتش ایران:\n\nیک نفتکش دیگر در شرق تنگه هرمز منفجر شد. با احتساب این نفتکش، شمار کشتی‌های متخلفی که طی دو روز گذشته در شرق تنگه هرمز با مین‌های دریایی برخورد کرده و آتش گرفته‌اند، به 12 فروند رسید.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10641\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10641,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "ارتش ایران:\n\nیک نفتکش دیگر در شرق تنگه هرمز منفجر شد. با احتساب این نفتکش، شمار کشتی‌های متخلفی که طی دو روز گذشته در شرق تنگه هرمز با مین‌های دریایی برخورد کرده و آتش گرفته‌اند، به 12 فروند رسید.\n\nThe Iranian army:\n\nAnother oil tanker explodes in the eastern Strait of Hormuz. Including this tanker, the number of noncompliant vessels that struck naval mines and caught fire east of the Strait of Hormuz over the past two days has risen to 12.",
-          "output_text": "ارتش ایران:\n\nیک نفتکش دیگر در شرق تنگه هرمز منفجر شد. با احتساب این نفتکش، شمار کشتی‌های متخلفی که طی دو روز گذشته در شرق تنگه هرمز با مین‌های دریایی برخورد کرده و آتش گرفته‌اند، به 12 فروند رسید.",
-          "last_edit_timestamp": 1798134898.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10641",
-      "sent_timestamp": 1798134724.681091,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10641,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "ارتش ایران:\n\nیک نفتکش دیگر در شرق تنگه هرمز منفجر شد. با احتساب این نفتکش، شمار کشتی‌های متخلفی که طی دو روز گذشته در شرق تنگه هرمز با مین‌های دریایی برخورد کرده و آتش گرفته‌اند، به 12 فروند رسید.\n\nThe Iranian army:\n\nAnother oil tanker explodes in the eastern Strait of Hormuz. Including this tanker, the number of noncompliant vessels that struck naval mines and caught fire east of the Strait of Hormuz over the past two days has risen to 12.",
-      "output_text": "ارتش ایران:\n\nیک نفتکش دیگر در شرق تنگه هرمز منفجر شد. با احتساب این نفتکش، شمار کشتی‌های متخلفی که طی دو روز گذشته در شرق تنگه هرمز با مین‌های دریایی برخورد کرده و آتش گرفته‌اند، به 12 فروند رسید.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798134898.0
-    },
     "Ali_bk_8_10643": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1675,
       "status_icon": "🚨",
-      "last_formatted_text": "🚨 گزارش‌هایی از حمله هوایی به دو خودرو در ناحیه جرف‌النصر در شمال استان بابل عراق.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10643\">@Ali_bk_8</a>",
+      "last_formatted_text": "🚨 گزارش‌هایی از حمله هوایی به دو خودرو در ناحیه جرف‌النصر در شمال استان بابل عراق.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10643\">@Ali_bk_8</a>\n🎥 <a href=\"https://t.me/withyashar/30734\">@withyashar</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
           "bot_msg_id": 1675,
           "status_icon": "🚨",
-          "last_formatted_text": "🚨 گزارش‌هایی از حمله هوایی به دو خودرو در ناحیه جرف‌النصر در شمال استان بابل عراق.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10643\">@Ali_bk_8</a>"
+          "last_formatted_text": "🚨 گزارش‌هایی از حمله هوایی به دو خودرو در ناحیه جرف‌النصر در شمال استان بابل عراق.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10643\">@Ali_bk_8</a>\n🎥 <a href=\"https://t.me/withyashar/30734\">@withyashar</a>"
         }
       ],
       "sources": [
@@ -88,6 +53,15 @@
           "raw_text": "گزارش‌هایی از حمله هوایی به دو خودرو در ناحیه جرف‌النصر در شمال استان بابل عراق.\n\nReports of an airstrike targeting two vehicles in the Jurf al-Nasr district, north of Babil, Iraq.",
           "output_text": "گزارش‌هایی از حمله هوایی به دو خودرو در ناحیه جرف‌النصر در شمال استان بابل عراق.",
           "last_edit_timestamp": 1798136750.7691891
+        },
+        {
+          "source_node": "withyashar",
+          "msg_id": 30734,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "حمله پهپادی به دو خودرو در جرف الصخر در شمال استان بابل عراق\n@WarRoom 🚨🚨🚨🚨",
+          "output_text": "حمله پهپادی به دو خودرو در جرف الصخر در شمال استان بابل عراق\n@WarRoom 🚨🚨🚨🚨",
+          "last_edit_timestamp": 1798137459.5096188
         }
       ],
       "active_text_source": "Ali_bk_8_10643",
@@ -99,9 +73,9 @@
       "raw_text": "گزارش‌هایی از حمله هوایی به دو خودرو در ناحیه جرف‌النصر در شمال استان بابل عراق.\n\nReports of an airstrike targeting two vehicles in the Jurf al-Nasr district, north of Babil, Iraq.",
       "output_text": "گزارش‌هایی از حمله هوایی به دو خودرو در ناحیه جرف‌النصر در شمال استان بابل عراق.",
       "is_seismic": false,
-      "last_edit_timestamp": 1798136731.0
+      "last_edit_timestamp": 1798137457.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-24T18:34:16.110721+00:00"
+  "updated_at": "2026-12-24T19:01:39.149985+00:00"
 }
