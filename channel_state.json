@@ -1,16 +1,16 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30726,
-      "last_read_time": "2026-12-24 17:25:56 UTC"
+      "last_read_id": 30732,
+      "last_read_time": "2026-12-24 18:19:57 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10641,
-      "last_read_time": "2026-12-24 17:51:14 UTC"
+      "last_read_id": 10642,
+      "last_read_time": "2026-12-24 18:02:38 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79567,
-      "last_read_time": "2026-12-24 14:43:17 UTC"
+      "last_read_id": 79569,
+      "last_read_time": "2026-12-24 18:03:50 UTC"
     },
     "iliaen": {
       "last_read_id": 4760,
@@ -26,46 +26,11 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1798029617.834872,
+    "@DidebanJang": 1798136750.7691915,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10639": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1674,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 سپاه پاسداران:\n\nبه فضل و یاری خداوند، از ساعت 13:30، افسران جوان و متخصصان حوزه جنگ الکترونیک نیروی هوافضای سپاه پاسداران انقلاب اسلامی، طی عملیاتی پیچیده و کم‌نظیر، کنترل یک پهپاد پیشرفته شناسایی-رزمی از نوع MQ-9 «ریپر» متعلق به ارتش آمریکا با شماره «WARCAT 33» را بر فراز آب‌های مرکزی خلیج فارس و در فاصله‌ای دور از حریم هوایی جمهوری اسلامی ایران، از طریق اقدامات جنگ الکترونیک به دست گرفتند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10639\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1674,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 سپاه پاسداران:\n\nبه فضل و یاری خداوند، از ساعت 13:30، افسران جوان و متخصصان حوزه جنگ الکترونیک نیروی هوافضای سپاه پاسداران انقلاب اسلامی، طی عملیاتی پیچیده و کم‌نظیر، کنترل یک پهپاد پیشرفته شناسایی-رزمی از نوع MQ-9 «ریپر» متعلق به ارتش آمریکا با شماره «WARCAT 33» را بر فراز آب‌های مرکزی خلیج فارس و در فاصله‌ای دور از حریم هوایی جمهوری اسلامی ایران، از طریق اقدامات جنگ الکترونیک به دست گرفتند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10639\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10639,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "سپاه پاسداران:\n\nبه فضل و یاری خداوند، از ساعت 13:30، افسران جوان و متخصصان حوزه جنگ الکترونیک نیروی هوافضای سپاه پاسداران انقلاب اسلامی، طی عملیاتی پیچیده و کم‌نظیر، کنترل یک پهپاد پیشرفته شناسایی-رزمی از نوع MQ-9 «ریپر» متعلق به ارتش آمریکا با شماره «WARCAT 33» را بر فراز آب‌های مرکزی خلیج فارس و در فاصله‌ای دور از حریم هوایی جمهوری اسلامی ایران، از طریق اقدامات جنگ الکترونیک به دست گرفتند.\n\nThe IRGC:\n\nWith God's grace and help, since 13:30, young officers and electronic warfare experts from the Islamic Revolutionary Guard Corps Aerospace Force, in a complex and rare operation, have taken control of an advanced MQ-9 \"Reaper\" reconnaissance-strike drone belonging to the U.S. military, bearing the number \"WARCAT 33\", over the central waters of the Persian Gulf, far from the airspace of the Islamic Republic of Iran, through electronic warfare measures.",
-          "output_text": "سپاه پاسداران:\n\nبه فضل و یاری خداوند، از ساعت 13:30، افسران جوان و متخصصان حوزه جنگ الکترونیک نیروی هوافضای سپاه پاسداران انقلاب اسلامی، طی عملیاتی پیچیده و کم‌نظیر، کنترل یک پهپاد پیشرفته شناسایی-رزمی از نوع MQ-9 «ریپر» متعلق به ارتش آمریکا با شماره «WARCAT 33» را بر فراز آب‌های مرکزی خلیج فارس و در فاصله‌ای دور از حریم هوایی جمهوری اسلامی ایران، از طریق اقدامات جنگ الکترونیک به دست گرفتند.",
-          "last_edit_timestamp": 1798133305.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10639",
-      "sent_timestamp": 1798133129.273996,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10639,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "سپاه پاسداران:\n\nبه فضل و یاری خداوند، از ساعت 13:30، افسران جوان و متخصصان حوزه جنگ الکترونیک نیروی هوافضای سپاه پاسداران انقلاب اسلامی، طی عملیاتی پیچیده و کم‌نظیر، کنترل یک پهپاد پیشرفته شناسایی-رزمی از نوع MQ-9 «ریپر» متعلق به ارتش آمریکا با شماره «WARCAT 33» را بر فراز آب‌های مرکزی خلیج فارس و در فاصله‌ای دور از حریم هوایی جمهوری اسلامی ایران، از طریق اقدامات جنگ الکترونیک به دست گرفتند.\n\nThe IRGC:\n\nWith God's grace and help, since 13:30, young officers and electronic warfare experts from the Islamic Revolutionary Guard Corps Aerospace Force, in a complex and rare operation, have taken control of an advanced MQ-9 \"Reaper\" reconnaissance-strike drone belonging to the U.S. military, bearing the number \"WARCAT 33\", over the central waters of the Persian Gulf, far from the airspace of the Islamic Republic of Iran, through electronic warfare measures.",
-      "output_text": "سپاه پاسداران:\n\nبه فضل و یاری خداوند، از ساعت 13:30، افسران جوان و متخصصان حوزه جنگ الکترونیک نیروی هوافضای سپاه پاسداران انقلاب اسلامی، طی عملیاتی پیچیده و کم‌نظیر، کنترل یک پهپاد پیشرفته شناسایی-رزمی از نوع MQ-9 «ریپر» متعلق به ارتش آمریکا با شماره «WARCAT 33» را بر فراز آب‌های مرکزی خلیج فارس و در فاصله‌ای دور از حریم هوایی جمهوری اسلامی ایران، از طریق اقدامات جنگ الکترونیک به دست گرفتند.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798133305.0
-    },
     "Ali_bk_8_10641": {
       "target_channel": "@DidehbanEghtesad",
       "bot_msg_id": 192,
@@ -100,8 +65,43 @@
       "output_text": "ارتش ایران:\n\nیک نفتکش دیگر در شرق تنگه هرمز منفجر شد. با احتساب این نفتکش، شمار کشتی‌های متخلفی که طی دو روز گذشته در شرق تنگه هرمز با مین‌های دریایی برخورد کرده و آتش گرفته‌اند، به 12 فروند رسید.",
       "is_seismic": false,
       "last_edit_timestamp": 1798134898.0
+    },
+    "Ali_bk_8_10643": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1675,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 گزارش‌هایی از حمله هوایی به دو خودرو در ناحیه جرف‌النصر در شمال استان بابل عراق.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10643\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1675,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 گزارش‌هایی از حمله هوایی به دو خودرو در ناحیه جرف‌النصر در شمال استان بابل عراق.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10643\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10643,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "گزارش‌هایی از حمله هوایی به دو خودرو در ناحیه جرف‌النصر در شمال استان بابل عراق.\n\nReports of an airstrike targeting two vehicles in the Jurf al-Nasr district, north of Babil, Iraq.",
+          "output_text": "گزارش‌هایی از حمله هوایی به دو خودرو در ناحیه جرف‌النصر در شمال استان بابل عراق.",
+          "last_edit_timestamp": 1798136750.7691891
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10643",
+      "sent_timestamp": 1798136751.3130476,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10643,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "گزارش‌هایی از حمله هوایی به دو خودرو در ناحیه جرف‌النصر در شمال استان بابل عراق.\n\nReports of an airstrike targeting two vehicles in the Jurf al-Nasr district, north of Babil, Iraq.",
+      "output_text": "گزارش‌هایی از حمله هوایی به دو خودرو در ناحیه جرف‌النصر در شمال استان بابل عراق.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798136731.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-24T17:59:25.803732+00:00"
+  "updated_at": "2026-12-24T18:26:07.348066+00:00"
 }
