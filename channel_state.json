@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-23 22:01:03 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10589,
-      "last_read_time": "2026-12-24 04:10:48 UTC"
+      "last_read_id": 10591,
+      "last_read_time": "2026-12-24 06:33:33 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79563,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_10590": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1667,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 سپاه پاسداران از سرنگونی یک پهپاد آمریکایی از نوع MQ-9 در جنوب جاسک خبر داد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10590\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1667,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 سپاه پاسداران از سرنگونی یک پهپاد آمریکایی از نوع MQ-9 در جنوب جاسک خبر داد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10590\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10590,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "سپاه پاسداران از سرنگونی یک پهپاد آمریکایی از نوع MQ-9 در جنوب جاسک خبر داد.\n\nThe IRGC announces the downing of a US MQ-9 drone south of Jask.",
+          "output_text": "سپاه پاسداران از سرنگونی یک پهپاد آمریکایی از نوع MQ-9 در جنوب جاسک خبر داد.",
+          "last_edit_timestamp": 1798093150.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10590",
+      "sent_timestamp": 1798093129.0394154,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10590,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "سپاه پاسداران از سرنگونی یک پهپاد آمریکایی از نوع MQ-9 در جنوب جاسک خبر داد.\n\nThe IRGC announces the downing of a US MQ-9 drone south of Jask.",
+      "output_text": "سپاه پاسداران از سرنگونی یک پهپاد آمریکایی از نوع MQ-9 در جنوب جاسک خبر داد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798093150.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-24T06:09:17.129519+00:00"
+  "updated_at": "2026-12-24T06:35:47.690170+00:00"
 }
