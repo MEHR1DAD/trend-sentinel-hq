@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30710,
-      "last_read_time": "2026-12-24 13:24:14 UTC"
+      "last_read_id": 30712,
+      "last_read_time": "2026-12-24 14:18:24 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10611,
-      "last_read_time": "2026-12-24 13:59:22 UTC"
+      "last_read_id": 10623,
+      "last_read_time": "2026-12-24 14:26:22 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79563,
@@ -30,7 +30,119 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
-  "sent_alerts_map": {},
-  "pending_translations": {},
-  "updated_at": "2026-12-24T14:00:20.439500+00:00"
+  "sent_alerts_map": {
+    "Ali_bk_8_10614": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1671,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 انفجار یک بمب دست‌ساز داخل خودرویی در منطقه مزه در دمشق، پایتخت سوریه.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10614\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1671,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 انفجار یک بمب دست‌ساز داخل خودرویی در منطقه مزه در دمشق، پایتخت سوریه.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10614\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10614,
+          "media_icons": "📷",
+          "grouped_id": 14384972165447762,
+          "raw_text": "انفجار یک بمب دست‌ساز داخل خودرویی در منطقه مزه در دمشق، پایتخت سوریه.\n\nA car bomb exploded in the al-Mezzeh area of the Syrian capital, Damascus.",
+          "output_text": "انفجار یک بمب دست‌ساز داخل خودرویی در منطقه مزه در دمشق، پایتخت سوریه.",
+          "last_edit_timestamp": 1798121560.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10614",
+      "sent_timestamp": 1798121540.4663785,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10614,
+      "media_icons": "📷",
+      "grouped_id": 14384972165447762,
+      "raw_text": "انفجار یک بمب دست‌ساز داخل خودرویی در منطقه مزه در دمشق، پایتخت سوریه.\n\nA car bomb exploded in the al-Mezzeh area of the Syrian capital, Damascus.",
+      "output_text": "انفجار یک بمب دست‌ساز داخل خودرویی در منطقه مزه در دمشق، پایتخت سوریه.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798121560.0
+    },
+    "withyashar_30712": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1672,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 دیدبان اتاق جنگ: همین الان اصابت آبگرمکن به یکی از کشتیها در تنگه هرمز 😃❤️\n\n🎥 <a href=\"https://t.me/withyashar/30712\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1672,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 دیدبان اتاق جنگ: همین الان اصابت آبگرمکن به یکی از کشتیها در تنگه هرمز 😃❤️\n\n🎥 <a href=\"https://t.me/withyashar/30712\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 30712,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "دیدبان اتاق جنگ: همین الان اصابت آبگرمکن به یکی از کشتیها در تنگه هرمز\n@WarRoom 😃❤️",
+          "output_text": "دیدبان اتاق جنگ: همین الان اصابت آبگرمکن به یکی از کشتیها در تنگه هرمز\n@WarRoom 😃❤️",
+          "last_edit_timestamp": 1798121928.7147422
+        }
+      ],
+      "active_text_source": "withyashar_30712",
+      "sent_timestamp": 1798121929.1453116,
+      "source_node": "withyashar",
+      "msg_id": 30712,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "دیدبان اتاق جنگ: همین الان اصابت آبگرمکن به یکی از کشتیها در تنگه هرمز\n@WarRoom 😃❤️",
+      "output_text": "دیدبان اتاق جنگ: همین الان اصابت آبگرمکن به یکی از کشتیها در تنگه هرمز\n@WarRoom 😃❤️",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798121913.0
+    },
+    "Ali_bk_8_10617": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1673,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 تصاویری از لحظه انفجار خودرو در دمشق، پایتخت سوریه.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10617\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1673,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 تصاویری از لحظه انفجار خودرو در دمشق، پایتخت سوریه.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10617\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10617,
+          "media_icons": "🎥",
+          "grouped_id": 14384973718151122,
+          "raw_text": "تصاویری از لحظه انفجار خودرو در دمشق، پایتخت سوریه.\n\nA scene from the moment the car exploded in the Syrian capital, Damascus.",
+          "output_text": "تصاویری از لحظه انفجار خودرو در دمشق، پایتخت سوریه.",
+          "last_edit_timestamp": 1798122387.7595446
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10617",
+      "sent_timestamp": 1798122388.1264741,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10617,
+      "media_icons": "🎥",
+      "grouped_id": 14384973718151122,
+      "raw_text": "تصاویری از لحظه انفجار خودرو در دمشق، پایتخت سوریه.\n\nA scene from the moment the car exploded in the Syrian capital, Damascus.",
+      "output_text": "تصاویری از لحظه انفجار خودرو در دمشق، پایتخت سوریه.",
+      "is_seismic": false
+    }
+  },
+  "pending_translations": {
+    "Ali_bk_8_10613": {
+      "source_node": "Ali_bk_8",
+      "msg_id": 10613,
+      "timestamp": 1798121508.6935928,
+      "grouped_id": null
+    }
+  },
+  "updated_at": "2026-12-24T14:26:49.450739+00:00"
 }
