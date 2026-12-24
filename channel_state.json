@@ -1,16 +1,16 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30738,
-      "last_read_time": "2026-12-24 18:57:04 UTC"
+      "last_read_id": 30741,
+      "last_read_time": "2026-12-24 19:25:47 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10652,
-      "last_read_time": "2026-12-24 18:56:38 UTC"
+      "last_read_id": 10655,
+      "last_read_time": "2026-12-24 19:22:57 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79569,
-      "last_read_time": "2026-12-24 18:03:50 UTC"
+      "last_read_id": 79570,
+      "last_read_time": "2026-12-24 19:17:52 UTC"
     },
     "iliaen": {
       "last_read_id": 4760,
@@ -30,52 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_10643": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1675,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 گزارش‌هایی از حمله هوایی به دو خودرو در ناحیه جرف‌النصر در شمال استان بابل عراق.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10643\">@Ali_bk_8</a>\n🎥 <a href=\"https://t.me/withyashar/30734\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1675,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 گزارش‌هایی از حمله هوایی به دو خودرو در ناحیه جرف‌النصر در شمال استان بابل عراق.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10643\">@Ali_bk_8</a>\n🎥 <a href=\"https://t.me/withyashar/30734\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10643,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "گزارش‌هایی از حمله هوایی به دو خودرو در ناحیه جرف‌النصر در شمال استان بابل عراق.\n\nReports of an airstrike targeting two vehicles in the Jurf al-Nasr district, north of Babil, Iraq.",
-          "output_text": "گزارش‌هایی از حمله هوایی به دو خودرو در ناحیه جرف‌النصر در شمال استان بابل عراق.",
-          "last_edit_timestamp": 1798136750.7691891
-        },
-        {
-          "source_node": "withyashar",
-          "msg_id": 30734,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "حمله پهپادی به دو خودرو در جرف الصخر در شمال استان بابل عراق\n@WarRoom 🚨🚨🚨🚨",
-          "output_text": "حمله پهپادی به دو خودرو در جرف الصخر در شمال استان بابل عراق\n@WarRoom 🚨🚨🚨🚨",
-          "last_edit_timestamp": 1798137459.5096188
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10643",
-      "sent_timestamp": 1798136751.3130476,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10643,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "گزارش‌هایی از حمله هوایی به دو خودرو در ناحیه جرف‌النصر در شمال استان بابل عراق.\n\nReports of an airstrike targeting two vehicles in the Jurf al-Nasr district, north of Babil, Iraq.",
-      "output_text": "گزارش‌هایی از حمله هوایی به دو خودرو در ناحیه جرف‌النصر در شمال استان بابل عراق.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798137457.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-24T19:01:39.149985+00:00"
+  "updated_at": "2026-12-24T19:28:09.679269+00:00"
 }
