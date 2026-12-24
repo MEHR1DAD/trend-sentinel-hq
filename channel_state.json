@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-23 22:01:03 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10588,
-      "last_read_time": "2026-12-24 01:26:39 UTC"
+      "last_read_id": 10589,
+      "last_read_time": "2026-12-24 04:10:48 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79563,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_10589": {
+      "target_channel": "@DidehbanEghtesad",
+      "bot_msg_id": 191,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 نیروی دریایی ارتش ایران:\n\nچهار نفتکش دیگر که در تخلفات دست داشتند، در شرق تنگه هرمز با مین‌های دریایی برخورد کردند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10589\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidehbanEghtesad",
+          "bot_msg_id": 191,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 نیروی دریایی ارتش ایران:\n\nچهار نفتکش دیگر که در تخلفات دست داشتند، در شرق تنگه هرمز با مین‌های دریایی برخورد کردند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10589\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10589,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "نیروی دریایی ارتش ایران:\n\nچهار نفتکش دیگر که در تخلفات دست داشتند، در شرق تنگه هرمز با مین‌های دریایی برخورد کردند.\n\nIranian army navy:\n\nFour more oil tankers involved in violations struck naval mines in the eastern Strait of Hormuz.",
+          "output_text": "نیروی دریایی ارتش ایران:\n\nچهار نفتکش دیگر که در تخلفات دست داشتند، در شرق تنگه هرمز با مین‌های دریایی برخورد کردند.",
+          "last_edit_timestamp": 1798085470.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10589",
+      "sent_timestamp": 1798085469.8861103,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10589,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "نیروی دریایی ارتش ایران:\n\nچهار نفتکش دیگر که در تخلفات دست داشتند، در شرق تنگه هرمز با مین‌های دریایی برخورد کردند.\n\nIranian army navy:\n\nFour more oil tankers involved in violations struck naval mines in the eastern Strait of Hormuz.",
+      "output_text": "نیروی دریایی ارتش ایران:\n\nچهار نفتکش دیگر که در تخلفات دست داشتند، در شرق تنگه هرمز با مین‌های دریایی برخورد کردند.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798085470.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-24T03:56:38.377206+00:00"
+  "updated_at": "2026-12-24T04:23:09.709456+00:00"
 }
