@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30746,
-      "last_read_time": "2026-12-24 20:11:07 UTC"
+      "last_read_id": 30748,
+      "last_read_time": "2026-12-24 20:55:03 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10661,
-      "last_read_time": "2026-12-24 20:46:03 UTC"
+      "last_read_id": 10666,
+      "last_read_time": "2026-12-24 21:12:47 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79571,
@@ -26,82 +26,82 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1798142170.6786377,
+    "@DidebanJang": 1798145529.4591808,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10657": {
+    "Ali_bk_8_10662": {
       "target_channel": "@DidebanJang",
-      "bot_msg_id": 1676,
+      "bot_msg_id": 1678,
       "status_icon": "🚨",
-      "last_formatted_text": "🚨 پدافند هوایی ایران یک فروند پهپاد آمریکایی از نوع MQM-170 را در جنوب جزیره قشم منهدم کرد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10657\">@Ali_bk_8</a>",
+      "last_formatted_text": "🚨 یک منبع نظامی یمنی:\n\nپدافند هوایی 12 پهپاد دشمن سعودی را که طی 24 ساعت گذشته تلاش کرده بودند غیرنظامیان را در امانت پایتخت و چندین استان یمن هدف قرار دهند، سرنگون کرد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10662\">@Ali_bk_8</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
-          "bot_msg_id": 1676,
+          "bot_msg_id": 1678,
           "status_icon": "🚨",
-          "last_formatted_text": "🚨 پدافند هوایی ایران یک فروند پهپاد آمریکایی از نوع MQM-170 را در جنوب جزیره قشم منهدم کرد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10657\">@Ali_bk_8</a>"
+          "last_formatted_text": "🚨 یک منبع نظامی یمنی:\n\nپدافند هوایی 12 پهپاد دشمن سعودی را که طی 24 ساعت گذشته تلاش کرده بودند غیرنظامیان را در امانت پایتخت و چندین استان یمن هدف قرار دهند، سرنگون کرد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10662\">@Ali_bk_8</a>"
         }
       ],
       "sources": [
         {
           "source_node": "Ali_bk_8",
-          "msg_id": 10657,
-          "media_icons": "📷",
-          "grouped_id": 14385137212841194,
-          "raw_text": "پدافند هوایی ایران یک فروند پهپاد آمریکایی از نوع MQM-170 را در جنوب جزیره قشم منهدم کرد.\n\nIranian air defenses destroy a US MQM-170 drone south of Qeshm Island.",
-          "output_text": "پدافند هوایی ایران یک فروند پهپاد آمریکایی از نوع MQM-170 را در جنوب جزیره قشم منهدم کرد.",
-          "last_edit_timestamp": 1798142186.0
+          "msg_id": 10662,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "یک منبع نظامی یمنی:\n\nپدافند هوایی 12 پهپاد دشمن سعودی را که طی 24 ساعت گذشته تلاش کرده بودند غیرنظامیان را در امانت پایتخت و چندین استان یمن هدف قرار دهند، سرنگون کرد.\n\nYemeni military source:\n\nAir defences shot down 12 Saudi enemy drones that attempted to target civilians in the Capital Municipality and several Yemeni provinces over the past 24 hours.",
+          "output_text": "یک منبع نظامی یمنی:\n\nپدافند هوایی 12 پهپاد دشمن سعودی را که طی 24 ساعت گذشته تلاش کرده بودند غیرنظامیان را در امانت پایتخت و چندین استان یمن هدف قرار دهند، سرنگون کرد.",
+          "last_edit_timestamp": 1798145550.0
         }
       ],
-      "active_text_source": "Ali_bk_8_10657",
-      "sent_timestamp": 1798142171.238953,
+      "active_text_source": "Ali_bk_8_10662",
+      "sent_timestamp": 1798145530.0129726,
       "source_node": "Ali_bk_8",
-      "msg_id": 10657,
-      "media_icons": "📷",
-      "grouped_id": 14385137212841194,
-      "raw_text": "پدافند هوایی ایران یک فروند پهپاد آمریکایی از نوع MQM-170 را در جنوب جزیره قشم منهدم کرد.\n\nIranian air defenses destroy a US MQM-170 drone south of Qeshm Island.",
-      "output_text": "پدافند هوایی ایران یک فروند پهپاد آمریکایی از نوع MQM-170 را در جنوب جزیره قشم منهدم کرد.",
+      "msg_id": 10662,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "یک منبع نظامی یمنی:\n\nپدافند هوایی 12 پهپاد دشمن سعودی را که طی 24 ساعت گذشته تلاش کرده بودند غیرنظامیان را در امانت پایتخت و چندین استان یمن هدف قرار دهند، سرنگون کرد.\n\nYemeni military source:\n\nAir defences shot down 12 Saudi enemy drones that attempted to target civilians in the Capital Municipality and several Yemeni provinces over the past 24 hours.",
+      "output_text": "یک منبع نظامی یمنی:\n\nپدافند هوایی 12 پهپاد دشمن سعودی را که طی 24 ساعت گذشته تلاش کرده بودند غیرنظامیان را در امانت پایتخت و چندین استان یمن هدف قرار دهند، سرنگون کرد.",
       "is_seismic": false,
-      "last_edit_timestamp": 1798142186.0
+      "last_edit_timestamp": 1798145550.0
     },
-    "withyashar_30746": {
+    "Ali_bk_8_10666": {
       "target_channel": "@DidebanJang",
-      "bot_msg_id": 1677,
+      "bot_msg_id": 1679,
       "status_icon": "🔕",
-      "last_formatted_text": "🔕 نتانیاهو: فکر می‌کنم اگر اظهارات من منجر به حمله به ایران در آینده نزدیک شود، شما نیز از آن سپاسگزار خواهید بود. هر شهروند اینجا از آن سپاسگزار خواهد بود و اگر حمله‌ای صورت نگیرد، این یک امر بسیار بد خواهد بود. بسیار بد.\n\n🎥 <a href=\"https://t.me/withyashar/30746\">@withyashar</a>",
+      "last_formatted_text": "🔕 ارتش ایران:\n\nساعاتی پیش، دو نفتکش متخلف که با پنهان‌کردن موقعیت خود در شرق تنگه هرمز تردد می‌کردند، در پی برخورد با یک مین دریایی دچار آتش‌سوزی شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10666\">@Ali_bk_8</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
-          "bot_msg_id": 1677,
+          "bot_msg_id": 1679,
           "status_icon": "🔕",
-          "last_formatted_text": "🔕 نتانیاهو: فکر می‌کنم اگر اظهارات من منجر به حمله به ایران در آینده نزدیک شود، شما نیز از آن سپاسگزار خواهید بود. هر شهروند اینجا از آن سپاسگزار خواهد بود و اگر حمله‌ای صورت نگیرد، این یک امر بسیار بد خواهد بود. بسیار بد.\n\n🎥 <a href=\"https://t.me/withyashar/30746\">@withyashar</a>"
+          "last_formatted_text": "🔕 ارتش ایران:\n\nساعاتی پیش، دو نفتکش متخلف که با پنهان‌کردن موقعیت خود در شرق تنگه هرمز تردد می‌کردند، در پی برخورد با یک مین دریایی دچار آتش‌سوزی شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10666\">@Ali_bk_8</a>"
         }
       ],
       "sources": [
         {
-          "source_node": "withyashar",
-          "msg_id": 30746,
-          "media_icons": "🎥",
+          "source_node": "Ali_bk_8",
+          "msg_id": 10666,
+          "media_icons": "📝",
           "grouped_id": null,
-          "raw_text": "نتانیاهو: فکر می‌کنم اگر اظهارات من منجر به حمله به ایران در آینده نزدیک شود، شما نیز از آن سپاسگزار خواهید بود. هر شهروند اینجا از آن سپاسگزار خواهد بود و اگر حمله‌ای صورت نگیرد، این یک امر بسیار بد خواهد بود. بسیار بد.\n@WarRoom",
-          "output_text": "نتانیاهو: فکر می‌کنم اگر اظهارات من منجر به حمله به ایران در آینده نزدیک شود، شما نیز از آن سپاسگزار خواهید بود. هر شهروند اینجا از آن سپاسگزار خواهد بود و اگر حمله‌ای صورت نگیرد، این یک امر بسیار بد خواهد بود. بسیار بد.\n@WarRoom",
-          "last_edit_timestamp": 1798143131.0
+          "raw_text": "ارتش ایران:\n\nساعاتی پیش، دو نفتکش متخلف که با پنهان‌کردن موقعیت خود در شرق تنگه هرمز تردد می‌کردند، در پی برخورد با یک مین دریایی دچار آتش‌سوزی شدند.\n\nIranian army:\n\nHours ago, two non-compliant oil tankers, which were sailing east of the Strait of Hormuz with their locations concealed, caught fire after striking a naval mine.",
+          "output_text": "ارتش ایران:\n\nساعاتی پیش، دو نفتکش متخلف که با پنهان‌کردن موقعیت خود در شرق تنگه هرمز تردد می‌کردند، در پی برخورد با یک مین دریایی دچار آتش‌سوزی شدند.",
+          "last_edit_timestamp": 1798146787.0
         }
       ],
-      "active_text_source": "withyashar_30746",
-      "sent_timestamp": 1798143090.3903227,
-      "source_node": "withyashar",
-      "msg_id": 30746,
-      "media_icons": "🎥",
+      "active_text_source": "Ali_bk_8_10666",
+      "sent_timestamp": 1798146777.826139,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10666,
+      "media_icons": "📝",
       "grouped_id": null,
-      "raw_text": "نتانیاهو: فکر می‌کنم اگر اظهارات من منجر به حمله به ایران در آینده نزدیک شود، شما نیز از آن سپاسگزار خواهید بود. هر شهروند اینجا از آن سپاسگزار خواهد بود و اگر حمله‌ای صورت نگیرد، این یک امر بسیار بد خواهد بود. بسیار بد.\n@WarRoom",
-      "output_text": "نتانیاهو: فکر می‌کنم اگر اظهارات من منجر به حمله به ایران در آینده نزدیک شود، شما نیز از آن سپاسگزار خواهید بود. هر شهروند اینجا از آن سپاسگزار خواهد بود و اگر حمله‌ای صورت نگیرد، این یک امر بسیار بد خواهد بود. بسیار بد.\n@WarRoom",
+      "raw_text": "ارتش ایران:\n\nساعاتی پیش، دو نفتکش متخلف که با پنهان‌کردن موقعیت خود در شرق تنگه هرمز تردد می‌کردند، در پی برخورد با یک مین دریایی دچار آتش‌سوزی شدند.\n\nIranian army:\n\nHours ago, two non-compliant oil tankers, which were sailing east of the Strait of Hormuz with their locations concealed, caught fire after striking a naval mine.",
+      "output_text": "ارتش ایران:\n\nساعاتی پیش، دو نفتکش متخلف که با پنهان‌کردن موقعیت خود در شرق تنگه هرمز تردد می‌کردند، در پی برخورد با یک مین دریایی دچار آتش‌سوزی شدند.",
       "is_seismic": false,
-      "last_edit_timestamp": 1798143131.0
+      "last_edit_timestamp": 1798146787.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-24T20:47:36.389852+00:00"
+  "updated_at": "2026-12-24T21:14:02.804778+00:00"
 }
