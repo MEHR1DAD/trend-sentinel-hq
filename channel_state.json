@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-24 10:49:18 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10603,
-      "last_read_time": "2026-12-24 10:33:02 UTC"
+      "last_read_id": 10604,
+      "last_read_time": "2026-12-24 11:06:53 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79563,
@@ -30,42 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
-  "sent_alerts_map": {
-    "withyashar_30705": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1669,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 دیدبان اتاق جنگ : پرتات موشک الان نزدیک دهنو بندر عباس 🚨🚨🚨\n\n📷 <a href=\"https://t.me/withyashar/30705\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1669,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 دیدبان اتاق جنگ : پرتات موشک الان نزدیک دهنو بندر عباس 🚨🚨🚨\n\n📷 <a href=\"https://t.me/withyashar/30705\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 30705,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "دیدبان اتاق جنگ : پرتات موشک الان نزدیک دهنو بندر عباس\n@WarRoom 🚨🚨🚨",
-          "output_text": "دیدبان اتاق جنگ : پرتات موشک الان نزدیک دهنو بندر عباس\n@WarRoom 🚨🚨🚨",
-          "last_edit_timestamp": 1798106516.782179
-        }
-      ],
-      "active_text_source": "withyashar_30705",
-      "sent_timestamp": 1798106517.2589846,
-      "source_node": "withyashar",
-      "msg_id": 30705,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "دیدبان اتاق جنگ : پرتات موشک الان نزدیک دهنو بندر عباس\n@WarRoom 🚨🚨🚨",
-      "output_text": "دیدبان اتاق جنگ : پرتات موشک الان نزدیک دهنو بندر عباس\n@WarRoom 🚨🚨🚨",
-      "is_seismic": false
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-24T10:54:23.871674+00:00"
+  "updated_at": "2026-12-24T11:21:04.280121+00:00"
 }
