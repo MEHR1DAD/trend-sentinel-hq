@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30750,
-      "last_read_time": "2026-12-24 21:31:59 UTC"
+      "last_read_id": 30752,
+      "last_read_time": "2026-12-24 21:57:07 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10666,
-      "last_read_time": "2026-12-24 21:12:47 UTC"
+      "last_read_id": 10668,
+      "last_read_time": "2026-12-24 22:00:34 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79571,
@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1797759903.5709198
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10662": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1678,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 یک منبع نظامی یمنی:\n\nپدافند هوایی 12 پهپاد دشمن سعودی را که طی 24 ساعت گذشته تلاش کرده بودند غیرنظامیان را در امانت پایتخت و چندین استان یمن هدف قرار دهند، سرنگون کرد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10662\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1678,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 یک منبع نظامی یمنی:\n\nپدافند هوایی 12 پهپاد دشمن سعودی را که طی 24 ساعت گذشته تلاش کرده بودند غیرنظامیان را در امانت پایتخت و چندین استان یمن هدف قرار دهند، سرنگون کرد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10662\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10662,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "یک منبع نظامی یمنی:\n\nپدافند هوایی 12 پهپاد دشمن سعودی را که طی 24 ساعت گذشته تلاش کرده بودند غیرنظامیان را در امانت پایتخت و چندین استان یمن هدف قرار دهند، سرنگون کرد.\n\nYemeni military source:\n\nAir defences shot down 12 Saudi enemy drones that attempted to target civilians in the Capital Municipality and several Yemeni provinces over the past 24 hours.",
-          "output_text": "یک منبع نظامی یمنی:\n\nپدافند هوایی 12 پهپاد دشمن سعودی را که طی 24 ساعت گذشته تلاش کرده بودند غیرنظامیان را در امانت پایتخت و چندین استان یمن هدف قرار دهند، سرنگون کرد.",
-          "last_edit_timestamp": 1798145550.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10662",
-      "sent_timestamp": 1798145530.0129726,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10662,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "یک منبع نظامی یمنی:\n\nپدافند هوایی 12 پهپاد دشمن سعودی را که طی 24 ساعت گذشته تلاش کرده بودند غیرنظامیان را در امانت پایتخت و چندین استان یمن هدف قرار دهند، سرنگون کرد.\n\nYemeni military source:\n\nAir defences shot down 12 Saudi enemy drones that attempted to target civilians in the Capital Municipality and several Yemeni provinces over the past 24 hours.",
-      "output_text": "یک منبع نظامی یمنی:\n\nپدافند هوایی 12 پهپاد دشمن سعودی را که طی 24 ساعت گذشته تلاش کرده بودند غیرنظامیان را در امانت پایتخت و چندین استان یمن هدف قرار دهند، سرنگون کرد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798145550.0
-    },
     "Ali_bk_8_10666": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1679,
@@ -103,5 +68,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-24T21:40:31.810521+00:00"
+  "updated_at": "2026-12-24T22:07:02.707261+00:00"
 }
