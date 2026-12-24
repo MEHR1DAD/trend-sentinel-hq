@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30707,
-      "last_read_time": "2026-12-24 11:05:26 UTC"
+      "last_read_id": 30708,
+      "last_read_time": "2026-12-24 12:38:03 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10608,
-      "last_read_time": "2026-12-24 11:58:36 UTC"
+      "last_read_id": 10610,
+      "last_read_time": "2026-12-24 12:39:58 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79563,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_10609": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1670,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 سپاه پاسداران تصاویری از سرنگونی یک پهپاد آمریکایی MQ-9 در جنوب جاسک منتشر کرد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10609\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1670,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 سپاه پاسداران تصاویری از سرنگونی یک پهپاد آمریکایی MQ-9 در جنوب جاسک منتشر کرد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10609\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10609,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "The IRGC releases footage of a US MQ-9 drone being shot down south of Jask.",
+          "output_text": "سپاه پاسداران تصاویری از سرنگونی یک پهپاد آمریکایی MQ-9 در جنوب جاسک منتشر کرد.",
+          "last_edit_timestamp": 1798115752.7365923
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10609",
+      "sent_timestamp": 1798115753.2275794,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10609,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "The IRGC releases footage of a US MQ-9 drone being shot down south of Jask.",
+      "output_text": "سپاه پاسداران تصاویری از سرنگونی یک پهپاد آمریکایی MQ-9 در جنوب جاسک منتشر کرد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798115712.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-24T12:14:20.233565+00:00"
+  "updated_at": "2026-12-24T12:40:51.951858+00:00"
 }
