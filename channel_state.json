@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30805,
-      "last_read_time": "2026-12-25 19:47:35 UTC"
+      "last_read_id": 30806,
+      "last_read_time": "2026-12-25 20:00:41 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10715,
-      "last_read_time": "2026-12-25 19:33:07 UTC"
+      "last_read_id": 10717,
+      "last_read_time": "2026-12-25 20:08:26 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79578,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_10716": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1686,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 ارتش ایران:\n\nدو نفتکشِ دخیل در این حادثه در شرق تنگه هرمز دچار آتش‌سوزی شدند.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10716\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1686,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 ارتش ایران:\n\nدو نفتکشِ دخیل در این حادثه در شرق تنگه هرمز دچار آتش‌سوزی شدند.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10716\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10716,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "ارتش ایران:\n\nدو نفتکشِ دخیل در این حادثه در شرق تنگه هرمز دچار آتش‌سوزی شدند.\n\nThe Iranian army:\n\nTwo oil tankers involved in the incident caught fire east of the Strait of Hormuz.",
+          "output_text": "ارتش ایران:\n\nدو نفتکشِ دخیل در این حادثه در شرق تنگه هرمز دچار آتش‌سوزی شدند.",
+          "last_edit_timestamp": 1798229483.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10716",
+      "sent_timestamp": 1798228938.7142613,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10716,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "ارتش ایران:\n\nدو نفتکشِ دخیل در این حادثه در شرق تنگه هرمز دچار آتش‌سوزی شدند.\n\nThe Iranian army:\n\nTwo oil tankers involved in the incident caught fire east of the Strait of Hormuz.",
+      "output_text": "ارتش ایران:\n\nدو نفتکشِ دخیل در این حادثه در شرق تنگه هرمز دچار آتش‌سوزی شدند.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798229483.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-25T19:55:38.286039+00:00"
+  "updated_at": "2026-12-25T20:22:18.378797+00:00"
 }
