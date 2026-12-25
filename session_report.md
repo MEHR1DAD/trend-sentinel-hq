@@ -6,21 +6,21 @@
 - **Alerts Edited:** 0
 - **Alerts Deleted:** 0
 - **Active VIP Nodes:** 6 channels
-- **Last Message Text:** ترامپ در تروث : کریسمس بر همه مبارک! روز فوق‌العاده‌ای داشته باشید؛ سالی شگفت‌انگیز برای آمریکا در پیش خواهد بود! @WarRo
-- **Last Message Time:** 2026-12-25 14:53:10 UTC
+- **Last Message Text:** یک کشتی در نزدیکی دبی، امارات هدف قرار گرفت.  A vessel targeted off Dubai, UAE.
+- **Last Message Time:** 2026-12-25 15:09:25 UTC
 
 ### 📌 حافظه وضعیت کانال‌ها (Channel Last Read Memory):
 - `@withyashar`: #30789 (2026-12-25 14:53:10 UTC)
-- `@Ali_bk_8`: #10695 (2026-12-25 14:02:01 UTC)
+- `@Ali_bk_8`: #10697 (2026-12-25 15:09:25 UTC)
 - `@VahidOnline`: #79573 (2026-12-25 01:12:20 UTC)
 - `@iliaen`: #4760 (2026-11-24 14:12:55 UTC)
 - `@netblocks`: #1593 (2026-12-21 16:28:14 UTC)
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 510m ago
-- `@DidehbanEghtesad`: Last loud alert 33114m ago
-- `@DidebanEterazat`: Last loud alert 7513m ago
+- `@DidebanJang`: Last loud alert 536m ago
+- `@DidehbanEghtesad`: Last loud alert 33140m ago
+- `@DidebanEterazat`: Last loud alert 7540m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
 - *(No active posts in 60m edit/delete window)*
