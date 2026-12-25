@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_10677": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1682,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 حمله گسترده پهپادهای یمنی در پایتخت عربستان، ریاض.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10677\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1682,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 حمله گسترده پهپادهای یمنی در پایتخت عربستان، ریاض.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10677\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10677,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "حمله گسترده پهپادهای یمنی در پایتخت عربستان، ریاض.\n\nYemeni drone swarm over the Saudi capital, Riyadh.",
-          "output_text": "حمله گسترده پهپادهای یمنی در پایتخت عربستان، ریاض.",
-          "last_edit_timestamp": 1798184464.067331
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10677",
-      "sent_timestamp": 1798184464.6102993,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10677,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "حمله گسترده پهپادهای یمنی در پایتخت عربستان، ریاض.\n\nYemeni drone swarm over the Saudi capital, Riyadh.",
-      "output_text": "حمله گسترده پهپادهای یمنی در پایتخت عربستان، ریاض.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798184432.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-25T08:16:36.669211+00:00"
+  "updated_at": "2026-12-25T08:43:05.353503+00:00"
 }
