@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30806,
-      "last_read_time": "2026-12-25 20:00:41 UTC"
+      "last_read_id": 30807,
+      "last_read_time": "2026-12-25 20:24:01 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10717,
-      "last_read_time": "2026-12-25 20:08:26 UTC"
+      "last_read_id": 10719,
+      "last_read_time": "2026-12-25 20:44:28 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79578,
@@ -65,8 +65,43 @@
       "output_text": "ارتش ایران:\n\nدو نفتکشِ دخیل در این حادثه در شرق تنگه هرمز دچار آتش‌سوزی شدند.",
       "is_seismic": false,
       "last_edit_timestamp": 1798229483.0
+    },
+    "Ali_bk_8_10718": {
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 سپاه پاسداران از انفجار دو نفتکش دیگر در غرب تنگه هرمز خبر داد؛ شمار کشتی‌های آسیب‌دیده در امروز به چهار فروند رسید.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10718\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1687,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 سپاه پاسداران از انفجار دو نفتکش دیگر در غرب تنگه هرمز خبر داد؛ شمار کشتی‌های آسیب‌دیده در امروز به چهار فروند رسید.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10718\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10718,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "سپاه پاسداران از انفجار دو نفتکش دیگر در غرب تنگه هرمز خبر داد؛ شمار کشتی‌های آسیب‌دیده در امروز به چهار فروند رسید.\n\nThe IRGC announces the explosion of two more oil tankers in the western Strait of Hormuz, bringing the number of vessels damaged today to four.",
+          "output_text": "سپاه پاسداران از انفجار دو نفتکش دیگر در غرب تنگه هرمز خبر داد؛ شمار کشتی‌های آسیب‌دیده در امروز به چهار فروند رسید.",
+          "last_edit_timestamp": 1798230935.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10718",
+      "sent_timestamp": 1798230926.22333,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10718,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "سپاه پاسداران از انفجار دو نفتکش دیگر در غرب تنگه هرمز خبر داد؛ شمار کشتی‌های آسیب‌دیده در امروز به چهار فروند رسید.\n\nThe IRGC announces the explosion of two more oil tankers in the western Strait of Hormuz, bringing the number of vessels damaged today to four.",
+      "output_text": "سپاه پاسداران از انفجار دو نفتکش دیگر در غرب تنگه هرمز خبر داد؛ شمار کشتی‌های آسیب‌دیده در امروز به چهار فروند رسید.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798230935.0,
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1687
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-25T20:22:18.378797+00:00"
+  "updated_at": "2026-12-25T20:48:48.650527+00:00"
 }
