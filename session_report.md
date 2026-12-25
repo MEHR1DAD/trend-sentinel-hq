@@ -6,21 +6,21 @@
 - **Alerts Edited:** 0
 - **Alerts Deleted:** 0
 - **Active VIP Nodes:** 6 channels
-- **Last Message Text:** یک کشتی در نزدیکی دبی، امارات هدف قرار گرفت.  A vessel targeted off Dubai, UAE.
-- **Last Message Time:** 2026-12-25 15:09:25 UTC
+- **Last Message Text:** کشتی هدف‌قرارگرفته در نزدیکی دبی.  The vessel targeted off Dubai.
+- **Last Message Time:** 2026-12-25 15:16:45 UTC
 
 ### 📌 حافظه وضعیت کانال‌ها (Channel Last Read Memory):
 - `@withyashar`: #30789 (2026-12-25 14:53:10 UTC)
-- `@Ali_bk_8`: #10697 (2026-12-25 15:09:25 UTC)
+- `@Ali_bk_8`: #10698 (2026-12-25 15:16:45 UTC)
 - `@VahidOnline`: #79573 (2026-12-25 01:12:20 UTC)
 - `@iliaen`: #4760 (2026-11-24 14:12:55 UTC)
 - `@netblocks`: #1593 (2026-12-21 16:28:14 UTC)
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 536m ago
-- `@DidehbanEghtesad`: Last loud alert 33140m ago
-- `@DidebanEterazat`: Last loud alert 7540m ago
+- `@DidebanJang`: Last loud alert 563m ago
+- `@DidehbanEghtesad`: Last loud alert 33167m ago
+- `@DidebanEterazat`: Last loud alert 7566m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
 - *(No active posts in 60m edit/delete window)*
