@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30867,
-      "last_read_time": "2026-12-26 21:04:00 UTC"
+      "last_read_id": 30870,
+      "last_read_time": "2026-12-26 21:32:12 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10809,
-      "last_read_time": "2026-12-26 21:00:16 UTC"
+      "last_read_id": 10811,
+      "last_read_time": "2026-12-26 21:24:19 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79584,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_10811": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1693,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 هم‌اکنون تیراندازی شدید در اطراف ساختمان سرای دولتی در بیروت، پایتخت لبنان، گزارش می‌شود.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10811\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1693,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 هم‌اکنون تیراندازی شدید در اطراف ساختمان سرای دولتی در بیروت، پایتخت لبنان، گزارش می‌شود.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10811\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10811,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "هم‌اکنون تیراندازی شدید در اطراف ساختمان سرای دولتی در بیروت، پایتخت لبنان، گزارش می‌شود.\n\nHeavy gunfire around the Grand Serail in the Lebanese capital, Beirut, now.",
+          "output_text": "هم‌اکنون تیراندازی شدید در اطراف ساختمان سرای دولتی در بیروت، پایتخت لبنان، گزارش می‌شود.",
+          "last_edit_timestamp": 1798320363.0738616
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10811",
+      "sent_timestamp": 1798320363.4763236,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10811,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "هم‌اکنون تیراندازی شدید در اطراف ساختمان سرای دولتی در بیروت، پایتخت لبنان، گزارش می‌شود.\n\nHeavy gunfire around the Grand Serail in the Lebanese capital, Beirut, now.",
+      "output_text": "هم‌اکنون تیراندازی شدید در اطراف ساختمان سرای دولتی در بیروت، پایتخت لبنان، گزارش می‌شود.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798320313.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-26T21:06:39.459429+00:00"
+  "updated_at": "2026-12-26T21:33:03.239193+00:00"
 }
