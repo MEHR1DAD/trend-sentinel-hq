@@ -1,16 +1,16 @@
 # Sentinel Session Report (v7.3.0 Zero-Race Engine)
 
-- **Uptime:** 26 minutes
-- **Messages Processed:** 6
-- **Alerts Dispatched:** 0
-- **Alerts Edited:** 1
+- **Uptime:** 7 minutes
+- **Messages Processed:** 2
+- **Alerts Dispatched:** 1
+- **Alerts Edited:** 0
 - **Alerts Deleted:** 0
 - **Active VIP Nodes:** 6 channels
-- **Last Message Text:** هم‌اکنون موشک‌ها در اطراف شهر تعز یمن فرود می‌آیند.  Missiles are falling around the Yemeni city of Taiz now.
-- **Last Message Time:** 2026-12-27 19:04:53 UTC
+- **Last Message Text:** بیانیه نیروهای مسلح یمن درباره اجرای چهار عملیات نظامی ویژه؛ عملیات نخست نیروگاه شماره (8) در ریاض، عملیات دوم چهار هدف 
+- **Last Message Time:** 2026-12-27 19:15:07 UTC
 
 ### 📌 حافظه وضعیت کانال‌ها (Channel Last Read Memory):
-- `@withyashar`: #30943 (2026-12-27 18:50:30 UTC)
+- `@withyashar`: #30944 (2026-12-27 19:09:27 UTC)
 - `@Ali_bk_8`: #10882 (2026-12-27 19:04:53 UTC)
 - `@VahidOnline`: #79598 (2026-12-27 18:28:53 UTC)
 - `@iliaen`: #4760 (2026-11-24 14:12:55 UTC)
@@ -18,9 +18,9 @@
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 592m ago
-- `@DidehbanEghtesad`: Last loud alert 585m ago
-- `@DidebanEterazat`: Last loud alert 10643m ago
+- `@DidebanJang`: Last loud alert 599m ago
+- `@DidehbanEghtesad`: Last loud alert 592m ago
+- `@DidebanEterazat`: Last loud alert 10651m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
-- `VahidOnline_79597` -> @DidehbanEghtesad (#201) (📷, 56m ago)
+- `Ali_bk_8_10883` -> @DidebanJang (#1702) (🎥, 0m ago)
