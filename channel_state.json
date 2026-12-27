@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30944,
-      "last_read_time": "2026-12-27 19:09:27 UTC"
+      "last_read_id": 30946,
+      "last_read_time": "2026-12-27 19:47:16 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10882,
-      "last_read_time": "2026-12-27 19:04:53 UTC"
+      "last_read_id": 10885,
+      "last_read_time": "2026-12-27 19:39:58 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79598,
@@ -26,7 +26,7 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1798362976.4071226,
+    "@DidebanJang": 1798400428.7185924,
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1797759903.5709198
   },
@@ -64,8 +64,42 @@
       "raw_text": "بیانیه نیروهای مسلح یمن درباره اجرای چهار عملیات نظامی ویژه؛ عملیات نخست نیروگاه شماره (8) در ریاض، عملیات دوم چهار هدف در بندر جده، عملیات سوم مقر نیروهای تیپ هجدهم در جیزان و عملیات چهارم هدفی حساس در پایتخت دشمن سعودی، ریاض را هدف قرار داد. به فضل خدا، این عملیات‌ها با موفقیت به اهداف خود دست یافتند.\n\nStatement by the Yemeni Armed Forces on the execution of four high-profile military operations. The first targeted Power Station No. (8) in Riyadh, the second targeted four sites at Jeddah Port, the third targeted the headquarters of the 18th Brigade forces in Jizan, and the fourth targeted a sensitive site in the capital of the Saudi enemy, Riyadh. Thanks to God, the operations successfully achieved their objectives.",
       "output_text": "بیانیه نیروهای مسلح یمن درباره اجرای چهار عملیات نظامی ویژه؛ عملیات نخست نیروگاه شماره (8) در ریاض، عملیات دوم چهار هدف در بندر جده، عملیات سوم مقر نیروهای تیپ هجدهم در جیزان و عملیات چهارم هدفی حساس در پایتخت دشمن سعودی، ریاض را هدف قرار داد. به فضل خدا، این عملیات‌ها با موفقیت به اهداف خود دست یافتند.",
       "is_seismic": false
+    },
+    "Ali_bk_8_10884": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1703,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 هواداران مقاومت در اطراف ساختمان دولت در پایتخت لبنان، بیروت، هم‌زمان با شنیده‌شدن صدای تیراندازی در منطقه.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10884\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1703,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 هواداران مقاومت در اطراف ساختمان دولت در پایتخت لبنان، بیروت، هم‌زمان با شنیده‌شدن صدای تیراندازی در منطقه.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10884\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10884,
+          "media_icons": "🎥",
+          "grouped_id": 14387203186988994,
+          "raw_text": "هواداران مقاومت در اطراف ساختمان دولت در پایتخت لبنان، بیروت، هم‌زمان با شنیده‌شدن صدای تیراندازی در منطقه.\n\nSupporters of the resistance near the Government Serail in the Lebanese capital, Beirut, as gunfire is heard in the area.",
+          "output_text": "هواداران مقاومت در اطراف ساختمان دولت در پایتخت لبنان، بیروت، هم‌زمان با شنیده‌شدن صدای تیراندازی در منطقه.",
+          "last_edit_timestamp": 1798400428.7185895
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10884",
+      "sent_timestamp": 1798400429.234188,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10884,
+      "media_icons": "🎥",
+      "grouped_id": 14387203186988994,
+      "raw_text": "هواداران مقاومت در اطراف ساختمان دولت در پایتخت لبنان، بیروت، هم‌زمان با شنیده‌شدن صدای تیراندازی در منطقه.\n\nSupporters of the resistance near the Government Serail in the Lebanese capital, Beirut, as gunfire is heard in the area.",
+      "output_text": "هواداران مقاومت در اطراف ساختمان دولت در پایتخت لبنان، بیروت، هم‌زمان با شنیده‌شدن صدای تیراندازی در منطقه.",
+      "is_seismic": false
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-27T19:16:09.185378+00:00"
+  "updated_at": "2026-12-27T19:59:27.307097+00:00"
 }
