@@ -1,16 +1,16 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30948,
-      "last_read_time": "2026-12-27 20:21:01 UTC"
+      "last_read_id": 30951,
+      "last_read_time": "2026-12-27 20:51:37 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10887,
-      "last_read_time": "2026-12-27 20:12:05 UTC"
+      "last_read_id": 10891,
+      "last_read_time": "2026-12-27 20:50:54 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79598,
-      "last_read_time": "2026-12-27 18:28:53 UTC"
+      "last_read_id": 79599,
+      "last_read_time": "2026-12-27 20:41:42 UTC"
     },
     "iliaen": {
       "last_read_id": 4760,
@@ -31,40 +31,6 @@
     "@DidebanEterazat": 1797759903.5709198
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10884": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1703,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 هواداران مقاومت در اطراف ساختمان دولت در پایتخت لبنان، بیروت، هم‌زمان با شنیده‌شدن صدای تیراندازی در منطقه.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10884\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1703,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 هواداران مقاومت در اطراف ساختمان دولت در پایتخت لبنان، بیروت، هم‌زمان با شنیده‌شدن صدای تیراندازی در منطقه.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/10884\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10884,
-          "media_icons": "🎥",
-          "grouped_id": 14387203186988994,
-          "raw_text": "هواداران مقاومت در اطراف ساختمان دولت در پایتخت لبنان، بیروت، هم‌زمان با شنیده‌شدن صدای تیراندازی در منطقه.\n\nSupporters of the resistance near the Government Serail in the Lebanese capital, Beirut, as gunfire is heard in the area.",
-          "output_text": "هواداران مقاومت در اطراف ساختمان دولت در پایتخت لبنان، بیروت، هم‌زمان با شنیده‌شدن صدای تیراندازی در منطقه.",
-          "last_edit_timestamp": 1798400428.7185895
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10884",
-      "sent_timestamp": 1798400429.234188,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10884,
-      "media_icons": "🎥",
-      "grouped_id": 14387203186988994,
-      "raw_text": "هواداران مقاومت در اطراف ساختمان دولت در پایتخت لبنان، بیروت، هم‌زمان با شنیده‌شدن صدای تیراندازی در منطقه.\n\nSupporters of the resistance near the Government Serail in the Lebanese capital, Beirut, as gunfire is heard in the area.",
-      "output_text": "هواداران مقاومت در اطراف ساختمان دولت در پایتخت لبنان، بیروت، هم‌زمان با شنیده‌شدن صدای تیراندازی در منطقه.",
-      "is_seismic": false
-    },
     "Ali_bk_8_10886": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1704,
@@ -102,5 +68,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-27T20:25:58.381475+00:00"
+  "updated_at": "2026-12-27T20:52:37.232597+00:00"
 }
