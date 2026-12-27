@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30890,
-      "last_read_time": "2026-12-27 07:29:26 UTC"
+      "last_read_id": 30894,
+      "last_read_time": "2026-12-27 07:54:35 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10823,
-      "last_read_time": "2026-12-27 06:49:13 UTC"
+      "last_read_id": 10825,
+      "last_read_time": "2026-12-27 07:54:18 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79585,
@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1797759903.5709198
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10822": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1694,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 نیروی دریایی ارتش ایران از انفجار دو نفتکش متخلف در شرق تنگه هرمز خبر داد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10822\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1694,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 نیروی دریایی ارتش ایران از انفجار دو نفتکش متخلف در شرق تنگه هرمز خبر داد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10822\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10822,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "نیروی دریایی ارتش ایران از انفجار دو نفتکش متخلف در شرق تنگه هرمز خبر داد.\n\nThe Iranian army's navy announces the explosion of two non-compliant oil tankers east of the Strait of Hormuz.",
-          "output_text": "نیروی دریایی ارتش ایران از انفجار دو نفتکش متخلف در شرق تنگه هرمز خبر داد.",
-          "last_edit_timestamp": 1798354125.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10822",
-      "sent_timestamp": 1798354118.275573,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10822,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "نیروی دریایی ارتش ایران از انفجار دو نفتکش متخلف در شرق تنگه هرمز خبر داد.\n\nThe Iranian army's navy announces the explosion of two non-compliant oil tankers east of the Strait of Hormuz.",
-      "output_text": "نیروی دریایی ارتش ایران از انفجار دو نفتکش متخلف در شرق تنگه هرمز خبر داد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798354125.0
-    },
     "withyashar_30883": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1695,
@@ -138,5 +103,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-27T07:30:06.231228+00:00"
+  "updated_at": "2026-12-27T07:56:35.288385+00:00"
 }
