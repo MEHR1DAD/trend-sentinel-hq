@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30906,
-      "last_read_time": "2026-12-27 09:38:58 UTC"
+      "last_read_id": 30908,
+      "last_read_time": "2026-12-27 10:02:42 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10831,
-      "last_read_time": "2026-12-27 08:56:02 UTC"
+      "last_read_id": 10833,
+      "last_read_time": "2026-12-27 09:52:21 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79585,
@@ -135,8 +135,43 @@
       "output_text": "نه نزدیک ۲ ساله جنگه رهخر رو زدن حملات سنگین نظامی و امنیتی، کشته شدن فرماندهان ارشد، آسیب به تأسیسات هسته‌ای، تشدید تحریم‌ها، اعتراضات گسترده و سرکوب داخلی مواجه شده است. جنگ با آمریکا و اسرائیل، تضعیف نیروهای نیابتی، محاصره دریایی، توقف تقریباً کامل صادرات دریایی نفت، سقوط ارزش ریال و تورم شدید، کشور را درگیر بحرانی عمیق در عرصه‌های نظامی، اقتصادی و سیاسی کرده است. همین خبر خاصی نیست\n@WarRoom",
       "is_seismic": false,
       "last_edit_timestamp": 1798363399.0
+    },
+    "Ali_bk_8_10832": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1701,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 سپاه پاسداران از انفجار دو نفتکش دخیل در این حادثه در شمال جزیره غنم و غرب تنگه هرمز خبر داد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10832\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1701,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 سپاه پاسداران از انفجار دو نفتکش دخیل در این حادثه در شمال جزیره غنم و غرب تنگه هرمز خبر داد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10832\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10832,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "سپاه پاسداران از انفجار دو نفتکش دخیل در این حادثه در شمال جزیره غنم و غرب تنگه هرمز خبر داد.\n\nThe IRGC announces the explosion of two oil tankers involved in the incident north of Ganam Island and west of the Strait of Hormuz.",
+          "output_text": "سپاه پاسداران از انفجار دو نفتکش دخیل در این حادثه در شمال جزیره غنم و غرب تنگه هرمز خبر داد.",
+          "last_edit_timestamp": 1798364694.5591953
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10832",
+      "sent_timestamp": 1798364695.11759,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10832,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "سپاه پاسداران از انفجار دو نفتکش دخیل در این حادثه در شمال جزیره غنم و غرب تنگه هرمز خبر داد.\n\nThe IRGC announces the explosion of two oil tankers involved in the incident north of Ganam Island and west of the Strait of Hormuz.",
+      "output_text": "سپاه پاسداران از انفجار دو نفتکش دخیل در این حادثه در شمال جزیره غنم و غرب تنگه هرمز خبر داد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798364692.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-27T09:42:45.864831+00:00"
+  "updated_at": "2026-12-27T10:09:21.840527+00:00"
 }
