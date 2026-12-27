@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30955,
-      "last_read_time": "2026-12-27 21:45:43 UTC"
+      "last_read_id": 30956,
+      "last_read_time": "2026-12-27 21:53:15 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10896,
-      "last_read_time": "2026-12-27 22:00:26 UTC"
+      "last_read_id": 10897,
+      "last_read_time": "2026-12-27 22:37:25 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79600,
@@ -26,47 +26,47 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1798402051.5865898,
+    "@DidebanJang": 1798411053.9991121,
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1797759903.5709198
   },
   "sent_alerts_map": {
-    "Ali_bk_8_10895": {
+    "Ali_bk_8_10897": {
       "target_channel": "@DidebanJang",
-      "bot_msg_id": 1706,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 نیروی دریایی بریتانیا اعلام کرد یک نفتکش در تنگه هرمز مورد حمله قرار گرفته است.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10895\">@Ali_bk_8</a>",
+      "bot_msg_id": 1707,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 حمله پهپادی به سمت پایتخت عربستان سعودی، ریاض.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10897\">@Ali_bk_8</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
-          "bot_msg_id": 1706,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 نیروی دریایی بریتانیا اعلام کرد یک نفتکش در تنگه هرمز مورد حمله قرار گرفته است.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10895\">@Ali_bk_8</a>"
+          "bot_msg_id": 1707,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 حمله پهپادی به سمت پایتخت عربستان سعودی، ریاض.\n\n📝 <a href=\"https://t.me/Ali_bk_8/10897\">@Ali_bk_8</a>"
         }
       ],
       "sources": [
         {
           "source_node": "Ali_bk_8",
-          "msg_id": 10895,
-          "media_icons": "📷",
+          "msg_id": 10897,
+          "media_icons": "📝",
           "grouped_id": null,
-          "raw_text": "نیروی دریایی بریتانیا اعلام کرد یک نفتکش در تنگه هرمز مورد حمله قرار گرفته است.\n\nThe British Navy announces that an oil tanker came under attack in the Strait of Hormuz.",
-          "output_text": "نیروی دریایی بریتانیا اعلام کرد یک نفتکش در تنگه هرمز مورد حمله قرار گرفته است.",
-          "last_edit_timestamp": 1798406886.0
+          "raw_text": "حمله پهپادی به سمت پایتخت عربستان سعودی، ریاض.\n\nDrone attack targeting the Saudi capital, Riyadh.",
+          "output_text": "حمله پهپادی به سمت پایتخت عربستان سعودی، ریاض.",
+          "last_edit_timestamp": 1798411057.0
         }
       ],
-      "active_text_source": "Ali_bk_8_10895",
-      "sent_timestamp": 1798406796.2891755,
+      "active_text_source": "Ali_bk_8_10897",
+      "sent_timestamp": 1798411054.5979846,
       "source_node": "Ali_bk_8",
-      "msg_id": 10895,
-      "media_icons": "📷",
+      "msg_id": 10897,
+      "media_icons": "📝",
       "grouped_id": null,
-      "raw_text": "نیروی دریایی بریتانیا اعلام کرد یک نفتکش در تنگه هرمز مورد حمله قرار گرفته است.\n\nThe British Navy announces that an oil tanker came under attack in the Strait of Hormuz.",
-      "output_text": "نیروی دریایی بریتانیا اعلام کرد یک نفتکش در تنگه هرمز مورد حمله قرار گرفته است.",
+      "raw_text": "حمله پهپادی به سمت پایتخت عربستان سعودی، ریاض.\n\nDrone attack targeting the Saudi capital, Riyadh.",
+      "output_text": "حمله پهپادی به سمت پایتخت عربستان سعودی، ریاض.",
       "is_seismic": false,
-      "last_edit_timestamp": 1798406886.0
+      "last_edit_timestamp": 1798411057.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-27T22:12:05.011678+00:00"
+  "updated_at": "2026-12-27T22:38:33.004313+00:00"
 }
