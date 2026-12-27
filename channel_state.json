@@ -1,16 +1,16 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30953,
-      "last_read_time": "2026-12-27 21:07:18 UTC"
+      "last_read_id": 30954,
+      "last_read_time": "2026-12-27 21:39:07 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10893,
-      "last_read_time": "2026-12-27 21:01:21 UTC"
+      "last_read_id": 10895,
+      "last_read_time": "2026-12-27 21:26:33 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79599,
-      "last_read_time": "2026-12-27 20:41:42 UTC"
+      "last_read_id": 79600,
+      "last_read_time": "2026-12-27 21:34:37 UTC"
     },
     "iliaen": {
       "last_read_id": 4760,
@@ -65,8 +65,43 @@
       "output_text": "جروزالم‌پست: کمی پیش یک پهپاد که گفته می‌شود قصد هدف قرار دادن یکی از گروه‌های کرد مخالف جمهوری اسلامی را داشت، در یک خانه مسکونی در اقلیم کردستان عراق سقوط کرد. تصاویر منتشرشده بقایای یک پهپاد بال‌مثلثی شاهد را نشان می‌دهد. منشأ حمله هنوز تأیید نشده است. \n@WarRoom",
       "is_seismic": false,
       "last_edit_timestamp": 1798404976.0
+    },
+    "Ali_bk_8_10895": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1706,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 نیروی دریایی بریتانیا اعلام کرد یک نفتکش در تنگه هرمز مورد حمله قرار گرفته است.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10895\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1706,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 نیروی دریایی بریتانیا اعلام کرد یک نفتکش در تنگه هرمز مورد حمله قرار گرفته است.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10895\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 10895,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "نیروی دریایی بریتانیا اعلام کرد یک نفتکش در تنگه هرمز مورد حمله قرار گرفته است.\n\nThe British Navy announces that an oil tanker came under attack in the Strait of Hormuz.",
+          "output_text": "نیروی دریایی بریتانیا اعلام کرد یک نفتکش در تنگه هرمز مورد حمله قرار گرفته است.",
+          "last_edit_timestamp": 1798406886.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_10895",
+      "sent_timestamp": 1798406796.2891755,
+      "source_node": "Ali_bk_8",
+      "msg_id": 10895,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "نیروی دریایی بریتانیا اعلام کرد یک نفتکش در تنگه هرمز مورد حمله قرار گرفته است.\n\nThe British Navy announces that an oil tanker came under attack in the Strait of Hormuz.",
+      "output_text": "نیروی دریایی بریتانیا اعلام کرد یک نفتکش در تنگه هرمز مورد حمله قرار گرفته است.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798406886.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-27T21:19:06.299581+00:00"
+  "updated_at": "2026-12-27T21:45:36.079224+00:00"
 }
