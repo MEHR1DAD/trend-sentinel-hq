@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30900,
-      "last_read_time": "2026-12-27 08:37:41 UTC"
+      "last_read_id": 30901,
+      "last_read_time": "2026-12-27 09:16:10 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10829,
-      "last_read_time": "2026-12-27 08:31:15 UTC"
+      "last_read_id": 10831,
+      "last_read_time": "2026-12-27 08:56:02 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79585,
@@ -26,81 +26,11 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1798358526.2916083,
+    "@DidebanJang": 1798362976.4071226,
     "@DidehbanEghtesad": 1796223873.642365,
     "@DidebanEterazat": 1797759903.5709198
   },
   "sent_alerts_map": {
-    "withyashar_30895": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1696,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 ‏رضایی به هیئت عراقی درباره کشته شدن اعضای سپاه در حمله پهپادی آمریکا در ذی‌قار عراق گفت که انتقام خون آنها را خواهند گرفت.\n\n📝 <a href=\"https://t.me/withyashar/30895\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1696,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 ‏رضایی به هیئت عراقی درباره کشته شدن اعضای سپاه در حمله پهپادی آمریکا در ذی‌قار عراق گفت که انتقام خون آنها را خواهند گرفت.\n\n📝 <a href=\"https://t.me/withyashar/30895\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 30895,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "‏رضایی به هیئت عراقی درباره کشته شدن اعضای سپاه در حمله پهپادی آمریکا در ذی‌قار عراق گفت که انتقام خون آنها را خواهند گرفت.\n@WarRoom",
-          "output_text": "‏رضایی به هیئت عراقی درباره کشته شدن اعضای سپاه در حمله پهپادی آمریکا در ذی‌قار عراق گفت که انتقام خون آنها را خواهند گرفت.\n@WarRoom",
-          "last_edit_timestamp": 1798358532.0
-        }
-      ],
-      "active_text_source": "withyashar_30895",
-      "sent_timestamp": 1798358526.6445124,
-      "source_node": "withyashar",
-      "msg_id": 30895,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "‏رضایی به هیئت عراقی درباره کشته شدن اعضای سپاه در حمله پهپادی آمریکا در ذی‌قار عراق گفت که انتقام خون آنها را خواهند گرفت.\n@WarRoom",
-      "output_text": "‏رضایی به هیئت عراقی درباره کشته شدن اعضای سپاه در حمله پهپادی آمریکا در ذی‌قار عراق گفت که انتقام خون آنها را خواهند گرفت.\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798358532.0
-    },
-    "Ali_bk_8_10827": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1697,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 نیروی دریایی بریتانیا اعلام کرد دومین نفتکش در تنگه هرمز هدف حمله قرار گرفت.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10827\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1697,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 نیروی دریایی بریتانیا اعلام کرد دومین نفتکش در تنگه هرمز هدف حمله قرار گرفت.\n\n📷 <a href=\"https://t.me/Ali_bk_8/10827\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 10827,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "نیروی دریایی بریتانیا اعلام کرد دومین نفتکش در تنگه هرمز هدف حمله قرار گرفت.\n\nThe British navy announces that a second oil tanker was targeted in the Strait of Hormuz.",
-          "output_text": "نیروی دریایی بریتانیا اعلام کرد دومین نفتکش در تنگه هرمز هدف حمله قرار گرفت.",
-          "last_edit_timestamp": 1798358919.419806
-        }
-      ],
-      "active_text_source": "Ali_bk_8_10827",
-      "sent_timestamp": 1798358919.7781384,
-      "source_node": "Ali_bk_8",
-      "msg_id": 10827,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "نیروی دریایی بریتانیا اعلام کرد دومین نفتکش در تنگه هرمز هدف حمله قرار گرفت.\n\nThe British navy announces that a second oil tanker was targeted in the Strait of Hormuz.",
-      "output_text": "نیروی دریایی بریتانیا اعلام کرد دومین نفتکش در تنگه هرمز هدف حمله قرار گرفت.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798358904.0
-    },
     "withyashar_30900": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1698,
@@ -135,8 +65,42 @@
       "output_text": "ارسالی : سلام یاشار ملارد لم آباد یه نفرو کشتن سر همه خیابونا مامور و آمبولانس هست . مشخص نیست ترور بوده یا نه\n@WarRoom",
       "is_seismic": false,
       "last_edit_timestamp": 1798360673.0
+    },
+    "withyashar_30901": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1699,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 ‏روابط عمومی سپاه استان تهران: صدای انفجار در حوالی پاکدشت در جنوب شرق استان تهران (پارچین رو میگه) ناشی از اجرای عملیات کنترل‌شده امحای مهمات (منظور باز کردن تونله) توسط نیروهای مسلح است.\n\n📝 <a href=\"https://t.me/withyashar/30901\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1699,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 ‏روابط عمومی سپاه استان تهران: صدای انفجار در حوالی پاکدشت در جنوب شرق استان تهران (پارچین رو میگه) ناشی از اجرای عملیات کنترل‌شده امحای مهمات (منظور باز کردن تونله) توسط نیروهای مسلح است.\n\n📝 <a href=\"https://t.me/withyashar/30901\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 30901,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "‏روابط عمومی سپاه استان تهران: صدای انفجار در حوالی پاکدشت در جنوب شرق استان تهران (پارچین رو میگه) ناشی از اجرای عملیات کنترل‌شده امحای مهمات (منظور باز کردن تونله) توسط نیروهای مسلح است.\n@WarRoom",
+          "output_text": "‏روابط عمومی سپاه استان تهران: صدای انفجار در حوالی پاکدشت در جنوب شرق استان تهران (پارچین رو میگه) ناشی از اجرای عملیات کنترل‌شده امحای مهمات (منظور باز کردن تونله) توسط نیروهای مسلح است.\n@WarRoom",
+          "last_edit_timestamp": 1798362976.4071202
+        }
+      ],
+      "active_text_source": "withyashar_30901",
+      "sent_timestamp": 1798362976.8127375,
+      "source_node": "withyashar",
+      "msg_id": 30901,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "‏روابط عمومی سپاه استان تهران: صدای انفجار در حوالی پاکدشت در جنوب شرق استان تهران (پارچین رو میگه) ناشی از اجرای عملیات کنترل‌شده امحای مهمات (منظور باز کردن تونله) توسط نیروهای مسلح است.\n@WarRoom",
+      "output_text": "‏روابط عمومی سپاه استان تهران: صدای انفجار در حوالی پاکدشت در جنوب شرق استان تهران (پارچین رو میگه) ناشی از اجرای عملیات کنترل‌شده امحای مهمات (منظور باز کردن تونله) توسط نیروهای مسلح است.\n@WarRoom",
+      "is_seismic": false
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-27T08:49:44.078951+00:00"
+  "updated_at": "2026-12-27T09:16:17.514573+00:00"
 }
