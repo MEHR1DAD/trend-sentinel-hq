@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 30911,
-      "last_read_time": "2026-12-27 12:16:26 UTC"
+      "last_read_id": 30914,
+      "last_read_time": "2026-12-27 13:21:20 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 10841,
-      "last_read_time": "2026-12-27 12:45:18 UTC"
+      "last_read_id": 10848,
+      "last_read_time": "2026-12-27 13:10:31 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79585,
@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1797759903.5709198
   },
-  "sent_alerts_map": {
-    "withyashar_30910": {
-      "target_channel": "@DidebanEterazat",
-      "bot_msg_id": 157,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 ‏محمدرضا عارف: طرح تبدیل زندان اوین به دانشگاه از محل مولدسازی اموال مازاد دولت را بار دیگر مطرح کرده‌ایم.\n\nیاشار : کلاس معارف کجا تشکیل میشه ؟ بند ۲۰۹ !\n\n📝 <a href=\"https://t.me/withyashar/30910\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanEterazat",
-          "bot_msg_id": 157,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 ‏محمدرضا عارف: طرح تبدیل زندان اوین به دانشگاه از محل مولدسازی اموال مازاد دولت را بار دیگر مطرح کرده‌ایم.\n\nیاشار : کلاس معارف کجا تشکیل میشه ؟ بند ۲۰۹ !\n\n📝 <a href=\"https://t.me/withyashar/30910\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 30910,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "‏محمدرضا عارف: طرح تبدیل زندان اوین به دانشگاه از محل مولدسازی اموال مازاد دولت را بار دیگر مطرح کرده‌ایم.\n@WarRoom\nیاشار : کلاس معارف کجا تشکیل میشه ؟ بند ۲۰۹ !",
-          "output_text": "‏محمدرضا عارف: طرح تبدیل زندان اوین به دانشگاه از محل مولدسازی اموال مازاد دولت را بار دیگر مطرح کرده‌ایم.\n@WarRoom\nیاشار : کلاس معارف کجا تشکیل میشه ؟ بند ۲۰۹ !",
-          "last_edit_timestamp": 1798372456.344859
-        }
-      ],
-      "active_text_source": "withyashar_30910",
-      "sent_timestamp": 1798372456.8399637,
-      "source_node": "withyashar",
-      "msg_id": 30910,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "‏محمدرضا عارف: طرح تبدیل زندان اوین به دانشگاه از محل مولدسازی اموال مازاد دولت را بار دیگر مطرح کرده‌ایم.\n@WarRoom\nیاشار : کلاس معارف کجا تشکیل میشه ؟ بند ۲۰۹ !",
-      "output_text": "‏محمدرضا عارف: طرح تبدیل زندان اوین به دانشگاه از محل مولدسازی اموال مازاد دولت را بار دیگر مطرح کرده‌ایم.\n@WarRoom\nیاشار : کلاس معارف کجا تشکیل میشه ؟ بند ۲۰۹ !",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798372433.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-27T12:54:02.146337+00:00"
+  "updated_at": "2026-12-27T13:23:47.366323+00:00"
 }
