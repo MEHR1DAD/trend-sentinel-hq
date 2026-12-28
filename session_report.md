@@ -1,26 +1,26 @@
 # Sentinel Session Report (v7.3.0 Zero-Race Engine)
 
 - **Uptime:** 26 minutes
-- **Messages Processed:** 5
-- **Alerts Dispatched:** 0
+- **Messages Processed:** 4
+- **Alerts Dispatched:** 1
 - **Alerts Edited:** 0
 - **Alerts Deleted:** 0
 - **Active VIP Nodes:** 6 channels
-- **Last Message Text:** ترامپ به فاکس‌نیوز: من احتمال تغییر نظام در کوبا را رد نکردم و به شباهت‌هایی با وضعیت ایران اشاره کردم. وقتی صحبت از ایر
-- **Last Message Time:** 2026-12-28 09:37:47 UTC
+- **Last Message Text:** گزارش هایی دارم پاساژ علائدین شلوغ شده فیلمی ‌هست بفرستین (بلور و تغییر صدا داده میشه) @WarRoom
+- **Last Message Time:** 2026-12-28 09:56:21 UTC
 
 ### 📌 حافظه وضعیت کانال‌ها (Channel Last Read Memory):
-- `@withyashar`: #31008 (2026-12-28 09:37:47 UTC)
-- `@Ali_bk_8`: #10955 (2026-12-28 09:22:55 UTC)
+- `@withyashar`: #31010 (2026-12-28 09:56:21 UTC)
+- `@Ali_bk_8`: #10956 (2026-12-28 09:43:28 UTC)
 - `@VahidOnline`: #79600 (2026-12-27 21:34:37 UTC)
-- `@iliaen`: #4760 (2026-11-24 14:12:55 UTC)
+- `@iliaen`: #4761 (2026-12-28 09:52:11 UTC)
 - `@netblocks`: #1593 (2026-12-21 16:28:14 UTC)
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 663m ago
-- `@DidehbanEghtesad`: Last loud alert 1457m ago
-- `@DidebanEterazat`: Last loud alert 11515m ago
+- `@DidebanJang`: Last loud alert 689m ago
+- `@DidehbanEghtesad`: Last loud alert 1484m ago
+- `@DidebanEterazat`: Last loud alert 11542m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
-- `withyashar_31002` -> @DidebanEterazat (#160) (📝, 52m ago)
+- `iliaen_4761` -> @DidebanEterazat (#161) (📝, 15m ago)
