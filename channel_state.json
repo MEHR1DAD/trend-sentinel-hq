@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31101,
-      "last_read_time": "2026-12-29 07:58:19 UTC"
+      "last_read_id": 31103,
+      "last_read_time": "2026-12-29 08:31:08 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 11002,
@@ -32,5 +32,5 @@
   },
   "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-29T08:07:18.936580+00:00"
+  "updated_at": "2026-12-29T08:34:02.251526+00:00"
 }
