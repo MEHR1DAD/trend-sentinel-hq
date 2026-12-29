@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31178,
-      "last_read_time": "2026-12-29 21:44:58 UTC"
+      "last_read_id": 31185,
+      "last_read_time": "2026-12-29 22:13:39 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11035,
-      "last_read_time": "2026-12-29 21:24:43 UTC"
+      "last_read_id": 11037,
+      "last_read_time": "2026-12-29 22:06:56 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79617,
@@ -30,78 +30,7 @@
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798512126.8274026
   },
-  "sent_alerts_map": {
-    "withyashar_31169": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1720,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 گزارش‌ ززززیاد از صدای‌ انفجار مهیب محدوده جنوب‌تهران/افسریه 🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/31169\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1720,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 گزارش‌ ززززیاد از صدای‌ انفجار مهیب محدوده جنوب‌تهران/افسریه 🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/31169\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 31169,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "گزارش‌ ززززیاد از صدای‌ انفجار مهیب محدوده جنوب‌تهران/افسریه\n@WarRoom 🚨🚨🚨",
-          "output_text": "گزارش‌ ززززیاد از صدای‌ انفجار مهیب محدوده جنوب‌تهران/افسریه\n@WarRoom 🚨🚨🚨",
-          "last_edit_timestamp": 1798578707.0
-        }
-      ],
-      "active_text_source": "withyashar_31169",
-      "sent_timestamp": 1798578508.0680108,
-      "source_node": "withyashar",
-      "msg_id": 31169,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "گزارش‌ ززززیاد از صدای‌ انفجار مهیب محدوده جنوب‌تهران/افسریه\n@WarRoom 🚨🚨🚨",
-      "output_text": "گزارش‌ ززززیاد از صدای‌ انفجار مهیب محدوده جنوب‌تهران/افسریه\n@WarRoom 🚨🚨🚨",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798578707.0
-    },
-    "Ali_bk_8_11034": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1721,
-      "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 تیراندازی شدید ساختمان‌ها و مغازه‌های تجاری را در خلده لبنان، در جنوب بیروت، هدف قرار می‌دهد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11034\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1721,
-          "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 تیراندازی شدید ساختمان‌ها و مغازه‌های تجاری را در خلده لبنان، در جنوب بیروت، هدف قرار می‌دهد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11034\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11034,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "تیراندازی شدید ساختمان‌ها و مغازه‌های تجاری را در خلده لبنان، در جنوب بیروت، هدف قرار می‌دهد.\n\nHeavy gunfire targets buildings and commercial shops in Lebanon's Khaldeh, south of Beirut.",
-          "output_text": "تیراندازی شدید ساختمان‌ها و مغازه‌های تجاری را در خلده لبنان، در جنوب بیروت، هدف قرار می‌دهد.",
-          "last_edit_timestamp": 1798579542.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11034",
-      "sent_timestamp": 1798579082.6460419,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11034,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "تیراندازی شدید ساختمان‌ها و مغازه‌های تجاری را در خلده لبنان، در جنوب بیروت، هدف قرار می‌دهد.\n\nHeavy gunfire targets buildings and commercial shops in Lebanon's Khaldeh, south of Beirut.",
-      "output_text": "تیراندازی شدید ساختمان‌ها و مغازه‌های تجاری را در خلده لبنان، در جنوب بیروت، هدف قرار می‌دهد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798579542.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-29T21:54:55.466163+00:00"
+  "updated_at": "2026-12-29T22:21:20.264886+00:00"
 }
