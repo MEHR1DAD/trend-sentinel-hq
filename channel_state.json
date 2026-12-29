@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798512126.8274026
   },
-  "sent_alerts_map": {
-    "withyashar_31111": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1716,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 فرمانده پایگاه دریابانی قشم: یک پهپاد لوکاس آمریکایی در سواحل قشم کشف شد\n\n📷 <a href=\"https://t.me/withyashar/31111\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1716,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 فرمانده پایگاه دریابانی قشم: یک پهپاد لوکاس آمریکایی در سواحل قشم کشف شد\n\n📷 <a href=\"https://t.me/withyashar/31111\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 31111,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "فرمانده پایگاه دریابانی قشم: یک پهپاد لوکاس آمریکایی در سواحل قشم کشف شد\n@WarRoom",
-          "output_text": "فرمانده پایگاه دریابانی قشم: یک پهپاد لوکاس آمریکایی در سواحل قشم کشف شد\n@WarRoom",
-          "last_edit_timestamp": 1798539755.021984
-        }
-      ],
-      "active_text_source": "withyashar_31111",
-      "sent_timestamp": 1798539755.4038916,
-      "source_node": "withyashar",
-      "msg_id": 31111,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "فرمانده پایگاه دریابانی قشم: یک پهپاد لوکاس آمریکایی در سواحل قشم کشف شد\n@WarRoom",
-      "output_text": "فرمانده پایگاه دریابانی قشم: یک پهپاد لوکاس آمریکایی در سواحل قشم کشف شد\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798539713.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-29T10:58:02.924934+00:00"
+  "updated_at": "2026-12-29T11:24:29.337449+00:00"
 }
