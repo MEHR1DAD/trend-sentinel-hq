@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31109,
-      "last_read_time": "2026-12-29 10:01:01 UTC"
+      "last_read_id": 31117,
+      "last_read_time": "2026-12-29 10:28:27 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 11003,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798512126.8274026
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "withyashar_31111": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1716,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 فرمانده پایگاه دریابانی قشم: یک پهپاد لوکاس آمریکایی در سواحل قشم کشف شد\n\n📷 <a href=\"https://t.me/withyashar/31111\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1716,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 فرمانده پایگاه دریابانی قشم: یک پهپاد لوکاس آمریکایی در سواحل قشم کشف شد\n\n📷 <a href=\"https://t.me/withyashar/31111\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 31111,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "فرمانده پایگاه دریابانی قشم: یک پهپاد لوکاس آمریکایی در سواحل قشم کشف شد\n@WarRoom",
+          "output_text": "فرمانده پایگاه دریابانی قشم: یک پهپاد لوکاس آمریکایی در سواحل قشم کشف شد\n@WarRoom",
+          "last_edit_timestamp": 1798539755.021984
+        }
+      ],
+      "active_text_source": "withyashar_31111",
+      "sent_timestamp": 1798539755.4038916,
+      "source_node": "withyashar",
+      "msg_id": 31111,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "فرمانده پایگاه دریابانی قشم: یک پهپاد لوکاس آمریکایی در سواحل قشم کشف شد\n@WarRoom",
+      "output_text": "فرمانده پایگاه دریابانی قشم: یک پهپاد لوکاس آمریکایی در سواحل قشم کشف شد\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798539713.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-29T10:05:03.931036+00:00"
+  "updated_at": "2026-12-29T10:31:35.176874+00:00"
 }
