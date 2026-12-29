@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31145,
-      "last_read_time": "2026-12-29 16:43:21 UTC"
+      "last_read_id": 31146,
+      "last_read_time": "2026-12-29 17:00:57 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11019,
-      "last_read_time": "2026-12-29 16:34:44 UTC"
+      "last_read_id": 11020,
+      "last_read_time": "2026-12-29 16:48:20 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79617,
@@ -31,40 +31,6 @@
     "@DidebanEterazat": 1798512126.8274026
   },
   "sent_alerts_map": {
-    "Ali_bk_8_11018": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1717,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 آکسیوس به نقل از دو منبع:\n\nترامپ همچنان در حال بررسی حمله به ایران در آینده نزدیک است.\n\nمعاون رئیس‌جمهور آمریکا امروز با مشاور امنیت ملی اسرائیل دیدار می‌کند تا درباره ایران و مسائل منطقه‌ای گفت‌وگو کند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/11018\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1717,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 آکسیوس به نقل از دو منبع:\n\nترامپ همچنان در حال بررسی حمله به ایران در آینده نزدیک است.\n\nمعاون رئیس‌جمهور آمریکا امروز با مشاور امنیت ملی اسرائیل دیدار می‌کند تا درباره ایران و مسائل منطقه‌ای گفت‌وگو کند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/11018\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11018,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "آکسیوس به نقل از دو منبع:\n\nترامپ همچنان در حال بررسی حمله به ایران در آینده نزدیک است.\n\nمعاون رئیس‌جمهور آمریکا امروز با مشاور امنیت ملی اسرائیل دیدار می‌کند تا درباره ایران و مسائل منطقه‌ای گفت‌وگو کند.\n\nAxios, citing two sources:\n\nTrump is still considering launching an attack on Iran in the near future.\n\nThe US vice president is meeting today with Israel's national security adviser to discuss Iran and regional issues.",
-          "output_text": "آکسیوس به نقل از دو منبع:\n\nترامپ همچنان در حال بررسی حمله به ایران در آینده نزدیک است.\n\nمعاون رئیس‌جمهور آمریکا امروز با مشاور امنیت ملی اسرائیل دیدار می‌کند تا درباره ایران و مسائل منطقه‌ای گفت‌وگو کند.",
-          "last_edit_timestamp": 1798559485.3370895
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11018",
-      "sent_timestamp": 1798559485.7772367,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11018,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "آکسیوس به نقل از دو منبع:\n\nترامپ همچنان در حال بررسی حمله به ایران در آینده نزدیک است.\n\nمعاون رئیس‌جمهور آمریکا امروز با مشاور امنیت ملی اسرائیل دیدار می‌کند تا درباره ایران و مسائل منطقه‌ای گفت‌وگو کند.\n\nAxios, citing two sources:\n\nTrump is still considering launching an attack on Iran in the near future.\n\nThe US vice president is meeting today with Israel's national security adviser to discuss Iran and regional issues.",
-      "output_text": "آکسیوس به نقل از دو منبع:\n\nترامپ همچنان در حال بررسی حمله به ایران در آینده نزدیک است.\n\nمعاون رئیس‌جمهور آمریکا امروز با مشاور امنیت ملی اسرائیل دیدار می‌کند تا درباره ایران و مسائل منطقه‌ای گفت‌وگو کند.",
-      "is_seismic": false
-    },
     "Ali_bk_8_11019": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1718,
@@ -102,5 +68,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-29T16:45:39.918574+00:00"
+  "updated_at": "2026-12-29T17:01:08.436563+00:00"
 }
