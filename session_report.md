@@ -18,9 +18,9 @@
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 37m ago
-- `@DidehbanEghtesad`: Last loud alert 2425m ago
-- `@DidebanEterazat`: Last loud alert 12483m ago
+- `@DidebanJang`: Last loud alert 64m ago
+- `@DidehbanEghtesad`: Last loud alert 2451m ago
+- `@DidebanEterazat`: Last loud alert 12510m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
-- `VahidOnline_79612` -> @DidebanJang (#1712) (📝, 37m ago)
+- *(No active posts in 60m edit/delete window)*
