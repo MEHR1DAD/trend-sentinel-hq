@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31161,
-      "last_read_time": "2026-12-29 18:47:41 UTC"
+      "last_read_id": 31164,
+      "last_read_time": "2026-12-29 19:37:01 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 11026,
@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798512126.8274026
   },
-  "sent_alerts_map": {
-    "withyashar_31159": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1719,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 شبکه کان اسرائیل: حمله به ایران ظرف دو هفته آینده انجام خواهد شد. 🚨🚨🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/31159\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1719,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 شبکه کان اسرائیل: حمله به ایران ظرف دو هفته آینده انجام خواهد شد. 🚨🚨🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/31159\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 31159,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "شبکه کان اسرائیل: حمله به ایران ظرف دو هفته آینده انجام خواهد شد.\n@WarRoom 🚨🚨🚨🚨🚨",
-          "output_text": "شبکه کان اسرائیل: حمله به ایران ظرف دو هفته آینده انجام خواهد شد.\n@WarRoom 🚨🚨🚨🚨🚨",
-          "last_edit_timestamp": 1798568540.0
-        }
-      ],
-      "active_text_source": "withyashar_31159",
-      "sent_timestamp": 1798568513.527093,
-      "source_node": "withyashar",
-      "msg_id": 31159,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "شبکه کان اسرائیل: حمله به ایران ظرف دو هفته آینده انجام خواهد شد.\n@WarRoom 🚨🚨🚨🚨🚨",
-      "output_text": "شبکه کان اسرائیل: حمله به ایران ظرف دو هفته آینده انجام خواهد شد.\n@WarRoom 🚨🚨🚨🚨🚨",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798568540.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-29T19:15:48.695250+00:00"
+  "updated_at": "2026-12-29T19:42:16.785798+00:00"
 }
