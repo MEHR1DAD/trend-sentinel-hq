@@ -6,21 +6,21 @@
 - **Alerts Edited:** 0
 - **Alerts Deleted:** 0
 - **Active VIP Nodes:** 6 channels
-- **Last Message Text:** فدرال ایرلاینز: سازمان هوانوردی فدرال ایالات متحده بار دیگر محدودیت‌های پرواز بر فراز کوبا را تمدید کرد. @WarRoom
-- **Last Message Time:** 2026-12-29 19:37:01 UTC
+- **Last Message Text:** وزارت امور خارجه ایران: تصمیم کره جنوبی مبنی بر گسترش دامنه فعالیت‌های یگان “چونگهای” به سمت تنگه هرمز، غیرمسئولانه و غی
+- **Last Message Time:** 2026-12-29 20:08:14 UTC
 
 ### 📌 حافظه وضعیت کانال‌ها (Channel Last Read Memory):
-- `@withyashar`: #31164 (2026-12-29 19:37:01 UTC)
-- `@Ali_bk_8`: #11026 (2026-12-29 17:46:07 UTC)
+- `@withyashar`: #31165 (2026-12-29 20:08:14 UTC)
+- `@Ali_bk_8`: #11028 (2026-12-29 20:01:38 UTC)
 - `@VahidOnline`: #79617 (2026-12-29 15:56:08 UTC)
 - `@iliaen`: #4761 (2026-12-28 09:52:11 UTC)
 - `@netblocks`: #1594 (2026-12-28 17:25:41 UTC)
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 80m ago
-- `@DidehbanEghtesad`: Last loud alert 3498m ago
-- `@DidebanEterazat`: Last loud alert 1020m ago
+- `@DidebanJang`: Last loud alert 106m ago
+- `@DidehbanEghtesad`: Last loud alert 3525m ago
+- `@DidebanEterazat`: Last loud alert 1046m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
 - *(No active posts in 60m edit/delete window)*
