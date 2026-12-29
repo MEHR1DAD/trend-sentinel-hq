@@ -1,16 +1,16 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31141,
-      "last_read_time": "2026-12-29 16:14:52 UTC"
+      "last_read_id": 31145,
+      "last_read_time": "2026-12-29 16:43:21 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11018,
-      "last_read_time": "2026-12-29 15:50:09 UTC"
+      "last_read_id": 11019,
+      "last_read_time": "2026-12-29 16:34:44 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79616,
-      "last_read_time": "2026-12-29 14:39:04 UTC"
+      "last_read_id": 79617,
+      "last_read_time": "2026-12-29 15:56:08 UTC"
     },
     "iliaen": {
       "last_read_id": 4761,
@@ -64,8 +64,43 @@
       "raw_text": "آکسیوس به نقل از دو منبع:\n\nترامپ همچنان در حال بررسی حمله به ایران در آینده نزدیک است.\n\nمعاون رئیس‌جمهور آمریکا امروز با مشاور امنیت ملی اسرائیل دیدار می‌کند تا درباره ایران و مسائل منطقه‌ای گفت‌وگو کند.\n\nAxios, citing two sources:\n\nTrump is still considering launching an attack on Iran in the near future.\n\nThe US vice president is meeting today with Israel's national security adviser to discuss Iran and regional issues.",
       "output_text": "آکسیوس به نقل از دو منبع:\n\nترامپ همچنان در حال بررسی حمله به ایران در آینده نزدیک است.\n\nمعاون رئیس‌جمهور آمریکا امروز با مشاور امنیت ملی اسرائیل دیدار می‌کند تا درباره ایران و مسائل منطقه‌ای گفت‌وگو کند.",
       "is_seismic": false
+    },
+    "Ali_bk_8_11019": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1718,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 یک کشتی یک ساعت پیش در تنگه هرمز هدف قرار گرفت و دود از آن برخاست.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11019\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1718,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 یک کشتی یک ساعت پیش در تنگه هرمز هدف قرار گرفت و دود از آن برخاست.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11019\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11019,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "یک کشتی یک ساعت پیش در تنگه هرمز هدف قرار گرفت و دود از آن برخاست.\n\nA ship was targeted in the Strait of Hormuz, with smoke rising from it, an hour ago.",
+          "output_text": "یک کشتی یک ساعت پیش در تنگه هرمز هدف قرار گرفت و دود از آن برخاست.",
+          "last_edit_timestamp": 1798562129.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11019",
+      "sent_timestamp": 1798562089.8289287,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11019,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "یک کشتی یک ساعت پیش در تنگه هرمز هدف قرار گرفت و دود از آن برخاست.\n\nA ship was targeted in the Strait of Hormuz, with smoke rising from it, an hour ago.",
+      "output_text": "یک کشتی یک ساعت پیش در تنگه هرمز هدف قرار گرفت و دود از آن برخاست.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798562129.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-29T16:19:10.351076+00:00"
+  "updated_at": "2026-12-29T16:45:39.918574+00:00"
 }
