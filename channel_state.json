@@ -5,8 +5,8 @@
       "last_read_time": "2026-12-30 09:41:12 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11050,
-      "last_read_time": "2026-12-30 09:36:52 UTC"
+      "last_read_id": 11051,
+      "last_read_time": "2026-12-30 09:51:31 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79617,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798512126.8274026
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_11051": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1726,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 پهپادهای انتحاری به‌سمت تنگه هرمز در حرکت هستند.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11051\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1726,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 پهپادهای انتحاری به‌سمت تنگه هرمز در حرکت هستند.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11051\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11051,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "پهپادهای انتحاری به‌سمت تنگه هرمز در حرکت هستند.\n\nSuicide drones heading toward the Strait of Hormuz.",
+          "output_text": "پهپادهای انتحاری به‌سمت تنگه هرمز در حرکت هستند.",
+          "last_edit_timestamp": 1798624325.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11051",
+      "sent_timestamp": 1798624313.02466,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11051,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "پهپادهای انتحاری به‌سمت تنگه هرمز در حرکت هستند.\n\nSuicide drones heading toward the Strait of Hormuz.",
+      "output_text": "پهپادهای انتحاری به‌سمت تنگه هرمز در حرکت هستند.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798624325.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-30T09:50:19.367999+00:00"
+  "updated_at": "2026-12-30T10:16:50.843004+00:00"
 }
