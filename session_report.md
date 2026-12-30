@@ -2,15 +2,15 @@
 
 - **Uptime:** 26 minutes
 - **Messages Processed:** 1
-- **Alerts Dispatched:** 0
+- **Alerts Dispatched:** 1
 - **Alerts Edited:** 0
 - **Alerts Deleted:** 0
 - **Active VIP Nodes:** 6 channels
-- **Last Message Text:** فردا میزارم نمیرسم 🥲
-- **Last Message Time:** 2026-12-29 23:52:40 UTC
+- **Last Message Text:** رویترز: اسرائیل در تابستان ۲۰۲۵ به ترامپ اطلاع داده بود که ایران پهپادهایی به کوبا تحویل داده که می‌توانند علیه آمریکا و
+- **Last Message Time:** 2026-12-30 00:15:10 UTC
 
 ### 📌 حافظه وضعیت کانال‌ها (Channel Last Read Memory):
-- `@withyashar`: #31192 (2026-12-29 23:52:40 UTC)
+- `@withyashar`: #31193 (2026-12-30 00:15:10 UTC)
 - `@Ali_bk_8`: #11039 (2026-12-29 23:45:17 UTC)
 - `@VahidOnline`: #79617 (2026-12-29 15:56:08 UTC)
 - `@iliaen`: #4761 (2026-12-28 09:52:11 UTC)
@@ -18,9 +18,9 @@
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 185m ago
-- `@DidehbanEghtesad`: Last loud alert 3770m ago
-- `@DidebanEterazat`: Last loud alert 1292m ago
+- `@DidebanJang`: Last loud alert 212m ago
+- `@DidehbanEghtesad`: Last loud alert 3797m ago
+- `@DidebanEterazat`: Last loud alert 1318m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
-- *(No active posts in 60m edit/delete window)*
+- `withyashar_31193` -> @DidebanJang (#1722) (📝, 24m ago)
