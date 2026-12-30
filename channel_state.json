@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31262,
-      "last_read_time": "2026-12-30 19:52:32 UTC"
+      "last_read_id": 31263,
+      "last_read_time": "2026-12-30 20:26:48 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11094,
-      "last_read_time": "2026-12-30 19:54:09 UTC"
+      "last_read_id": 11100,
+      "last_read_time": "2026-12-30 20:31:09 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79625,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798512126.8274026
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_11096": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1738,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 نیروی دریایی ارتش ایران از وقوع آتش‌سوزی در یک نفتکش متخلف در شرق تنگه هرمز پس از برخورد آن با یک مین دریایی خبر داد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11096\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1738,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 نیروی دریایی ارتش ایران از وقوع آتش‌سوزی در یک نفتکش متخلف در شرق تنگه هرمز پس از برخورد آن با یک مین دریایی خبر داد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11096\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11096,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "نیروی دریایی ارتش ایران از وقوع آتش‌سوزی در یک نفتکش متخلف در شرق تنگه هرمز پس از برخورد آن با یک مین دریایی خبر داد.\n\nThe Iranian army's navy announces that a fire has broken out aboard a noncompliant oil tanker east of the Strait of Hormuz after it struck a naval mine.",
+          "output_text": "نیروی دریایی ارتش ایران از وقوع آتش‌سوزی در یک نفتکش متخلف در شرق تنگه هرمز پس از برخورد آن با یک مین دریایی خبر داد.",
+          "last_edit_timestamp": 1798661712.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11096",
+      "sent_timestamp": 1798661636.3839085,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11096,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "نیروی دریایی ارتش ایران از وقوع آتش‌سوزی در یک نفتکش متخلف در شرق تنگه هرمز پس از برخورد آن با یک مین دریایی خبر داد.\n\nThe Iranian army's navy announces that a fire has broken out aboard a noncompliant oil tanker east of the Strait of Hormuz after it struck a naval mine.",
+      "output_text": "نیروی دریایی ارتش ایران از وقوع آتش‌سوزی در یک نفتکش متخلف در شرق تنگه هرمز پس از برخورد آن با یک مین دریایی خبر داد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798661712.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-30T20:08:50.911648+00:00"
+  "updated_at": "2026-12-30T20:35:22.477328+00:00"
 }
