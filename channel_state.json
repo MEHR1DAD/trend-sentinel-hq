@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798512126.8274026
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_11040": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1723,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 سپاه پاسداران:\n\nاز بامداد امروز، دو نفتکش متخلف که از مسیرهای جعلی و غیرقانونی در جنوب تنگه هرمز برای قاچاق نفت استفاده می‌کردند، دچار انفجار و آتش‌سوزی شدند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/11040\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1723,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 سپاه پاسداران:\n\nاز بامداد امروز، دو نفتکش متخلف که از مسیرهای جعلی و غیرقانونی در جنوب تنگه هرمز برای قاچاق نفت استفاده می‌کردند، دچار انفجار و آتش‌سوزی شدند.\n\n📷 <a href=\"https://t.me/Ali_bk_8/11040\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11040,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "سپاه پاسداران:\n\nاز بامداد امروز، دو نفتکش متخلف که از مسیرهای جعلی و غیرقانونی در جنوب تنگه هرمز برای قاچاق نفت استفاده می‌کردند، دچار انفجار و آتش‌سوزی شدند.\n\nThe IRGC:\n\nSince dawn today, two noncompliant oil tankers that were smuggling oil through fictitious and illegal routes south of the Strait of Hormuz were hit by explosions and caught fire.",
-          "output_text": "سپاه پاسداران:\n\nاز بامداد امروز، دو نفتکش متخلف که از مسیرهای جعلی و غیرقانونی در جنوب تنگه هرمز برای قاچاق نفت استفاده می‌کردند، دچار انفجار و آتش‌سوزی شدند.",
-          "last_edit_timestamp": 1798607369.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11040",
-      "sent_timestamp": 1798607285.8848665,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11040,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "سپاه پاسداران:\n\nاز بامداد امروز، دو نفتکش متخلف که از مسیرهای جعلی و غیرقانونی در جنوب تنگه هرمز برای قاچاق نفت استفاده می‌کردند، دچار انفجار و آتش‌سوزی شدند.\n\nThe IRGC:\n\nSince dawn today, two noncompliant oil tankers that were smuggling oil through fictitious and illegal routes south of the Strait of Hormuz were hit by explosions and caught fire.",
-      "output_text": "سپاه پاسداران:\n\nاز بامداد امروز، دو نفتکش متخلف که از مسیرهای جعلی و غیرقانونی در جنوب تنگه هرمز برای قاچاق نفت استفاده می‌کردند، دچار انفجار و آتش‌سوزی شدند.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798607369.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-30T05:33:04.740697+00:00"
+  "updated_at": "2026-12-30T06:18:26.571347+00:00"
 }
