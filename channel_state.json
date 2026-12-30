@@ -1,8 +1,8 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31204,
-      "last_read_time": "2026-12-30 07:03:24 UTC"
+      "last_read_id": 31207,
+      "last_read_time": "2026-12-30 07:19:08 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 11041,
@@ -65,8 +65,78 @@
       "output_text": "رویترز: جمهوری اسلامی برای جلوگیری از خلع سلاح و انحلال کتائب حزب‌الله عراق، ارسال قطعات موشکی و پهپادی و کمک‌های مالی به این گروه را افزایش داده است. منابع آگاه می‌گویند منابع مالی از طریق انتقال مخفیانه پول نقد، شرکت‌های پوششی ایرانی و عراقی مرتبط با سپاه و صرافی‌های کشورهای ثالث تأمین می‌شود. تهران نگران فروپاشی دومینویی نیروهای نیابتی‌اش و کاهش توان مقابله با آمریکاست. نیروهای امنیتی و نظامی عراق نیز در پی تهدیدهای کتائب حزب‌الله به حالت آماده‌باش درآمده‌اند.\n@WarRoom",
       "is_seismic": false,
       "last_edit_timestamp": 1798613700.0
+    },
+    "withyashar_31205": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1724,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 دیدبان اناق جنگ : از بهشت زهرا بندرعباس موشک زدن\n\n📷 <a href=\"https://t.me/withyashar/31205\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1724,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 دیدبان اناق جنگ : از بهشت زهرا بندرعباس موشک زدن\n\n📷 <a href=\"https://t.me/withyashar/31205\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 31205,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "دیدبان اناق جنگ : از بهشت زهرا بندرعباس موشک زدن\n@WarRoom",
+          "output_text": "دیدبان اناق جنگ : از بهشت زهرا بندرعباس موشک زدن\n@WarRoom",
+          "last_edit_timestamp": 1798614801.8417797
+        }
+      ],
+      "active_text_source": "withyashar_31205",
+      "sent_timestamp": 1798614802.3222282,
+      "source_node": "withyashar",
+      "msg_id": 31205,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "دیدبان اناق جنگ : از بهشت زهرا بندرعباس موشک زدن\n@WarRoom",
+      "output_text": "دیدبان اناق جنگ : از بهشت زهرا بندرعباس موشک زدن\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798614794.0
+    },
+    "withyashar_31207": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1725,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 دیدبان اتاق جنگ : پهپاد آمریکای سالمه ، الان بندر لنگه 🚨\n\n🎥 <a href=\"https://t.me/withyashar/31207\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1725,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 دیدبان اتاق جنگ : پهپاد آمریکای سالمه ، الان بندر لنگه 🚨\n\n🎥 <a href=\"https://t.me/withyashar/31207\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 31207,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "دیدبان اتاق جنگ : پهپاد آمریکای سالمه ، الان بندر لنگه\n@WarRoom 🚨",
+          "output_text": "دیدبان اتاق جنگ : پهپاد آمریکای سالمه ، الان بندر لنگه\n@WarRoom 🚨",
+          "last_edit_timestamp": 1798615164.5320797
+        }
+      ],
+      "active_text_source": "withyashar_31207",
+      "sent_timestamp": 1798615165.0081527,
+      "source_node": "withyashar",
+      "msg_id": 31207,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "دیدبان اتاق جنگ : پهپاد آمریکای سالمه ، الان بندر لنگه\n@WarRoom 🚨",
+      "output_text": "دیدبان اتاق جنگ : پهپاد آمریکای سالمه ، الان بندر لنگه\n@WarRoom 🚨",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798615161.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-30T07:11:20.535318+00:00"
+  "updated_at": "2026-12-30T07:37:49.763716+00:00"
 }
