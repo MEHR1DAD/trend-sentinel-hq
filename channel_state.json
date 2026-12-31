@@ -5,12 +5,12 @@
       "last_read_time": "2026-12-31 17:30:07 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11161,
-      "last_read_time": "2026-12-31 17:33:51 UTC"
+      "last_read_id": 11163,
+      "last_read_time": "2026-12-31 18:07:44 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79634,
-      "last_read_time": "2026-12-31 15:29:35 UTC"
+      "last_read_id": 79636,
+      "last_read_time": "2026-12-31 18:03:05 UTC"
     },
     "iliaen": {
       "last_read_id": 4761,
@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798512126.8274026
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_11158": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1755,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 سپاه پاسداران:\n\nاز ساعات اولیه امروز تاکنون، چهار نفتکش متخلف که مأموریت انتقال و قاچاق نفت از طریق انتقال کشتی‌به‌کشتی را بر عهده داشتند، منفجر شده و در آن‌ها آتش‌سوزی رخ داده است.\n\n📷 <a href=\"https://t.me/Ali_bk_8/11158\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1755,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 سپاه پاسداران:\n\nاز ساعات اولیه امروز تاکنون، چهار نفتکش متخلف که مأموریت انتقال و قاچاق نفت از طریق انتقال کشتی‌به‌کشتی را بر عهده داشتند، منفجر شده و در آن‌ها آتش‌سوزی رخ داده است.\n\n📷 <a href=\"https://t.me/Ali_bk_8/11158\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11158,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "سپاه پاسداران:\n\nاز ساعات اولیه امروز تاکنون، چهار نفتکش متخلف که مأموریت انتقال و قاچاق نفت از طریق انتقال کشتی‌به‌کشتی را بر عهده داشتند، منفجر شده و در آن‌ها آتش‌سوزی رخ داده است.\n\nThe IRGC:\n\nSince the early hours of today, four noncompliant oil tankers tasked with transporting and smuggling oil through ship-to-ship transfers have exploded, causing fires to break out on board.",
-          "output_text": "سپاه پاسداران:\n\nاز ساعات اولیه امروز تاکنون، چهار نفتکش متخلف که مأموریت انتقال و قاچاق نفت از طریق انتقال کشتی‌به‌کشتی را بر عهده داشتند، منفجر شده و در آن‌ها آتش‌سوزی رخ داده است.",
-          "last_edit_timestamp": 1798736990.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11158",
-      "sent_timestamp": 1798736872.080105,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11158,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "سپاه پاسداران:\n\nاز ساعات اولیه امروز تاکنون، چهار نفتکش متخلف که مأموریت انتقال و قاچاق نفت از طریق انتقال کشتی‌به‌کشتی را بر عهده داشتند، منفجر شده و در آن‌ها آتش‌سوزی رخ داده است.\n\nThe IRGC:\n\nSince the early hours of today, four noncompliant oil tankers tasked with transporting and smuggling oil through ship-to-ship transfers have exploded, causing fires to break out on board.",
-      "output_text": "سپاه پاسداران:\n\nاز ساعات اولیه امروز تاکنون، چهار نفتکش متخلف که مأموریت انتقال و قاچاق نفت از طریق انتقال کشتی‌به‌کشتی را بر عهده داشتند، منفجر شده و در آن‌ها آتش‌سوزی رخ داده است.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798736990.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-31T17:45:10.637213+00:00"
+  "updated_at": "2026-12-31T18:11:34.396847+00:00"
 }
