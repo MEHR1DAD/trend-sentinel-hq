@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31321,
-      "last_read_time": "2026-12-31 13:43:55 UTC"
+      "last_read_id": 31323,
+      "last_read_time": "2026-12-31 14:01:22 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11138,
-      "last_read_time": "2026-12-31 13:42:56 UTC"
+      "last_read_id": 11142,
+      "last_read_time": "2026-12-31 14:12:47 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79629,
@@ -30,7 +30,43 @@
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798512126.8274026
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_11139": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1752,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 ارتش ایران:\n\nدو نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/11139\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1752,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 ارتش ایران:\n\nدو نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/11139\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11139,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "ارتش ایران:\n\nدو نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شدند.\n\nIranian army:\n\nTwo noncompliant oil tankers caught fire east of the Strait of Hormuz.",
+          "output_text": "ارتش ایران:\n\nدو نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شدند.",
+          "last_edit_timestamp": 1798725136.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11139",
+      "sent_timestamp": 1798725114.1332219,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11139,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "ارتش ایران:\n\nدو نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شدند.\n\nIranian army:\n\nTwo noncompliant oil tankers caught fire east of the Strait of Hormuz.",
+      "output_text": "ارتش ایران:\n\nدو نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شدند.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798725136.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-31T13:50:21.710203+00:00"
+  "updated_at": "2026-12-31T14:12:52.726154+00:00"
 }
