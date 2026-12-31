@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31310,
-      "last_read_time": "2026-12-31 11:02:26 UTC"
+      "last_read_id": 31312,
+      "last_read_time": "2026-12-31 11:21:15 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11126,
-      "last_read_time": "2026-12-31 10:33:57 UTC"
+      "last_read_id": 11127,
+      "last_read_time": "2026-12-31 11:31:22 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79629,
@@ -26,7 +26,7 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1798714956.1322334,
+    "@DidebanJang": 1798715968.4514756,
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798512126.8274026
   },
@@ -65,8 +65,78 @@
       "output_text": "گزارشهای زیاد از صدای انفجار یا پرتاب از قشم\n@WarRoom 🚨🚨",
       "is_seismic": false,
       "last_edit_timestamp": 1798714953.0
+    },
+    "withyashar_31311": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1750,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 دیدبان اتاق جنگ : یاشاررر داداش این صدا انفجار سمت شهر درگهان بود و خیلی بلند بود\n\n📝 <a href=\"https://t.me/withyashar/31311\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1750,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 دیدبان اتاق جنگ : یاشاررر داداش این صدا انفجار سمت شهر درگهان بود و خیلی بلند بود\n\n📝 <a href=\"https://t.me/withyashar/31311\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 31311,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "دیدبان اتاق جنگ : یاشاررر داداش این صدا انفجار سمت شهر درگهان بود و خیلی بلند بود\n@WarRoom",
+          "output_text": "دیدبان اتاق جنگ : یاشاررر داداش این صدا انفجار سمت شهر درگهان بود و خیلی بلند بود\n@WarRoom",
+          "last_edit_timestamp": 1798715974.0
+        }
+      ],
+      "active_text_source": "withyashar_31311",
+      "sent_timestamp": 1798715968.9361243,
+      "source_node": "withyashar",
+      "msg_id": 31311,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "دیدبان اتاق جنگ : یاشاررر داداش این صدا انفجار سمت شهر درگهان بود و خیلی بلند بود\n@WarRoom",
+      "output_text": "دیدبان اتاق جنگ : یاشاررر داداش این صدا انفجار سمت شهر درگهان بود و خیلی بلند بود\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798715974.0
+    },
+    "withyashar_31312": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1751,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 دیدبان اتاق جنگ : داداش ده دقیقه قبل صدا انفجار اومد سمت روستا منصور آباد جزیره قشم انگار لانچر زدن بالا کوه دود دیده میشه\n\n📝 <a href=\"https://t.me/withyashar/31312\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1751,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 دیدبان اتاق جنگ : داداش ده دقیقه قبل صدا انفجار اومد سمت روستا منصور آباد جزیره قشم انگار لانچر زدن بالا کوه دود دیده میشه\n\n📝 <a href=\"https://t.me/withyashar/31312\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 31312,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "دیدبان اتاق جنگ : داداش ده دقیقه قبل صدا انفجار اومد سمت روستا منصور آباد جزیره قشم انگار لانچر زدن بالا کوه دود دیده میشه\n@WarRoom",
+          "output_text": "دیدبان اتاق جنگ : داداش ده دقیقه قبل صدا انفجار اومد سمت روستا منصور آباد جزیره قشم انگار لانچر زدن بالا کوه دود دیده میشه\n@WarRoom",
+          "last_edit_timestamp": 1798716084.1415825
+        }
+      ],
+      "active_text_source": "withyashar_31312",
+      "sent_timestamp": 1798716084.5847313,
+      "source_node": "withyashar",
+      "msg_id": 31312,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "دیدبان اتاق جنگ : داداش ده دقیقه قبل صدا انفجار اومد سمت روستا منصور آباد جزیره قشم انگار لانچر زدن بالا کوه دود دیده میشه\n@WarRoom",
+      "output_text": "دیدبان اتاق جنگ : داداش ده دقیقه قبل صدا انفجار اومد سمت روستا منصور آباد جزیره قشم انگار لانچر زدن بالا کوه دود دیده میشه\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798716082.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-31T11:10:59.661959+00:00"
+  "updated_at": "2026-12-31T11:37:23.653585+00:00"
 }
