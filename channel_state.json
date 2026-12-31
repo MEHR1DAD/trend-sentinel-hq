@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31354,
-      "last_read_time": "2026-12-31 20:21:47 UTC"
+      "last_read_id": 31356,
+      "last_read_time": "2026-12-31 20:41:29 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11170,
-      "last_read_time": "2026-12-31 20:21:19 UTC"
+      "last_read_id": 11173,
+      "last_read_time": "2026-12-31 20:48:11 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79636,
@@ -65,8 +65,43 @@
       "output_text": "رئیس مرکز تحقیقات راهبردی ارتش ایران:\n\nدشمن ممکن است تلاش کند عملیاتی را آغاز کند، اما اگرچه آغاز این عملیات با دشمن خواهد بود، پایان آن در دستان ما خواهد بود.\n\nنیروهای سپاه پاسداران، ارتش، پلیس و نیروهای اطلاعاتی و امنیتی در آماده‌باش کامل هستند و تحرکات منطقه‌ای و بین‌المللی به‌طور مستمر رصد می‌شوند.\n\nتمامی سربازان و نیروهای سپاه پاسداران آماده هستند و اگر دشمن تلاش کند هر اقدامی انجام دهد، با پاسخی قاطع و دردناک مواجه خواهد شد.\n\nدیگر در این زمینه جغرافیا را در نظر نمی‌گیریم و هر کشوری در شرق آسیا، غرب آسیا یا اروپا که منشأ حمله به ایران باشد، قطعاً هدف موشک‌های ما قرار خواهد گرفت.",
       "is_seismic": false,
       "last_edit_timestamp": 1798747613.0
+    },
+    "Ali_bk_8_11172": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1758,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 رژه موشک‌های بالستیک در میدان انقلاب تهران، پایتخت ایران.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11172\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1758,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 رژه موشک‌های بالستیک در میدان انقلاب تهران، پایتخت ایران.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11172\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11172,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "رژه موشک‌های بالستیک در میدان انقلاب تهران، پایتخت ایران.\n\nA display of ballistic missiles in Revolution Square in the Iranian capital, Tehran.",
+          "output_text": "رژه موشک‌های بالستیک در میدان انقلاب تهران، پایتخت ایران.",
+          "last_edit_timestamp": 1798749854.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11172",
+      "sent_timestamp": 1798749826.2184453,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11172,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "رژه موشک‌های بالستیک در میدان انقلاب تهران، پایتخت ایران.\n\nA display of ballistic missiles in Revolution Square in the Iranian capital, Tehran.",
+      "output_text": "رژه موشک‌های بالستیک در میدان انقلاب تهران، پایتخت ایران.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798749854.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-31T20:24:08.255728+00:00"
+  "updated_at": "2026-12-31T20:50:38.668820+00:00"
 }
