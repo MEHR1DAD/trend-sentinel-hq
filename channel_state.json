@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798512126.8274026
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_11113": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1745,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 عربستان سعودی تأیید کرد که پایتخت این کشور، ریاض، هدف یک موشک بالستیک از یمن قرار گرفته است.\n\n📝 <a href=\"https://t.me/Ali_bk_8/11113\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1745,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 عربستان سعودی تأیید کرد که پایتخت این کشور، ریاض، هدف یک موشک بالستیک از یمن قرار گرفته است.\n\n📝 <a href=\"https://t.me/Ali_bk_8/11113\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11113,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "عربستان سعودی تأیید کرد که پایتخت این کشور، ریاض، هدف یک موشک بالستیک از یمن قرار گرفته است.\n\nSaudi Arabia confirms that its capital, Riyadh, was targeted by a ballistic missile from Yemen.",
-          "output_text": "عربستان سعودی تأیید کرد که پایتخت این کشور، ریاض، هدف یک موشک بالستیک از یمن قرار گرفته است.",
-          "last_edit_timestamp": 1798677162.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11113",
-      "sent_timestamp": 1798677089.115706,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11113,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "عربستان سعودی تأیید کرد که پایتخت این کشور، ریاض، هدف یک موشک بالستیک از یمن قرار گرفته است.\n\nSaudi Arabia confirms that its capital, Riyadh, was targeted by a ballistic missile from Yemen.",
-      "output_text": "عربستان سعودی تأیید کرد که پایتخت این کشور، ریاض، هدف یک موشک بالستیک از یمن قرار گرفته است.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798677162.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2026-12-31T01:08:58.728133+00:00"
+  "updated_at": "2026-12-31T01:35:42.585425+00:00"
 }
