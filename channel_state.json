@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31347,
-      "last_read_time": "2026-12-31 18:50:54 UTC"
+      "last_read_id": 31350,
+      "last_read_time": "2026-12-31 19:19:20 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11166,
-      "last_read_time": "2026-12-31 18:55:27 UTC"
+      "last_read_id": 11167,
+      "last_read_time": "2026-12-31 19:22:15 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79636,
@@ -26,11 +26,47 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1798727003.2704613,
+    "@DidebanJang": 1798744970.3254943,
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798512126.8274026
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_11167": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1756,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 شبکه ۱۵ عبری به نقل از دو مقام آمریکایی:\n\nترامپ طی چند روز آینده تصمیم خود را درباره حمله به ایران نهایی خواهد کرد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11167\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1756,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 شبکه ۱۵ عبری به نقل از دو مقام آمریکایی:\n\nترامپ طی چند روز آینده تصمیم خود را درباره حمله به ایران نهایی خواهد کرد.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11167\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11167,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "شبکه ۱۵ عبری به نقل از دو مقام آمریکایی:\n\nترامپ طی چند روز آینده تصمیم خود را درباره حمله به ایران نهایی خواهد کرد.\n\nHebrew Channel 15, citing two US officials:\n\nTrump will make his decision on attacking Iran within days.",
+          "output_text": "شبکه ۱۵ عبری به نقل از دو مقام آمریکایی:\n\nترامپ طی چند روز آینده تصمیم خود را درباره حمله به ایران نهایی خواهد کرد.",
+          "last_edit_timestamp": 1798745261.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11167",
+      "sent_timestamp": 1798744970.685055,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11167,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "شبکه ۱۵ عبری به نقل از دو مقام آمریکایی:\n\nترامپ طی چند روز آینده تصمیم خود را درباره حمله به ایران نهایی خواهد کرد.\n\nHebrew Channel 15, citing two US officials:\n\nTrump will make his decision on attacking Iran within days.",
+      "output_text": "شبکه ۱۵ عبری به نقل از دو مقام آمریکایی:\n\nترامپ طی چند روز آینده تصمیم خود را درباره حمله به ایران نهایی خواهد کرد.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798745261.0
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2026-12-31T19:04:48.684053+00:00"
+  "updated_at": "2026-12-31T19:31:18.148540+00:00"
 }
