@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31324,
-      "last_read_time": "2026-12-31 14:29:33 UTC"
+      "last_read_id": 31327,
+      "last_read_time": "2026-12-31 14:54:32 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11146,
-      "last_read_time": "2026-12-31 14:33:54 UTC"
+      "last_read_id": 11148,
+      "last_read_time": "2026-12-31 14:48:24 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79633,
@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1798512126.8274026
   },
   "sent_alerts_map": {
-    "Ali_bk_8_11139": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1752,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 ارتش ایران:\n\nدو نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/11139\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1752,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 ارتش ایران:\n\nدو نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شدند.\n\n📝 <a href=\"https://t.me/Ali_bk_8/11139\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11139,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "ارتش ایران:\n\nدو نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شدند.\n\nIranian army:\n\nTwo noncompliant oil tankers caught fire east of the Strait of Hormuz.",
-          "output_text": "ارتش ایران:\n\nدو نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شدند.",
-          "last_edit_timestamp": 1798725136.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11139",
-      "sent_timestamp": 1798725114.1332219,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11139,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "ارتش ایران:\n\nدو نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شدند.\n\nIranian army:\n\nTwo noncompliant oil tankers caught fire east of the Strait of Hormuz.",
-      "output_text": "ارتش ایران:\n\nدو نفتکش متخلف در شرق تنگه هرمز دچار آتش‌سوزی شدند.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798725136.0
-    },
     "VahidOnline_79630": {
       "target_channel": "@DidebanEterazat",
       "bot_msg_id": 171,
@@ -168,8 +133,43 @@
       "raw_text": "دلار آزاد دوباره به ۳۰۰ هزار تومان رسید\n\nدلار در بازار آزاد تهران امروز پنجشنبه ۱۰ دی به حدود ۳۰۰ هزار تومان رسید. یک سال پیش حدود ۱۳۸ هزار تومان بود؛ یعنی قیمت آن بیش از دو برابر شده است.\n\nبیشترِ این افزایش در پنج ماه اخیر رخ داده است؛ دلار در مرداد حدود ۱۹۴ هزار تومان بود.\n\nکارشناسان اقتصادی در ایران کاهش درآمد نفتی در پی محاصره دریایی و تورم را از دلایل اصلی می‌دانند. مرکز آمار تورم نقطه‌به‌نقطه آذر را ۹۴٫۹ درصد اعلام کرده است.\n@VahidOOnLine\n\n📡 @VahidOnline",
       "output_text": "دلار آزاد دوباره به ۳۰۰ هزار تومان رسید\n\nدلار در بازار آزاد تهران امروز پنجشنبه ۱۰ دی به حدود ۳۰۰ هزار تومان رسید. یک سال پیش حدود ۱۳۸ هزار تومان بود؛ یعنی قیمت آن بیش از دو برابر شده است.\n\nبیشترِ این افزایش در پنج ماه اخیر رخ داده است؛ دلار در مرداد حدود ۱۹۴ هزار تومان بود.\n\nکارشناسان اقتصادی در ایران کاهش درآمد نفتی در پی محاصره دریایی و تورم را از دلایل اصلی می‌دانند. مرکز آمار تورم نقطه‌به‌نقطه آذر را ۹۴٫۹ درصد اعلام کرده است.\n@VahidOOnLine\n\n📡 @VahidOnline",
       "is_seismic": false
+    },
+    "Ali_bk_8_11148": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1754,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 یک کشتی دیگر در تنگه هرمز هدف قرار گرفت و دود از آن به هوا برخاست.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11148\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1754,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 یک کشتی دیگر در تنگه هرمز هدف قرار گرفت و دود از آن به هوا برخاست.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11148\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11148,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "یک کشتی دیگر در تنگه هرمز هدف قرار گرفت و دود از آن به هوا برخاست.\n\nAnother ship targeted in the Strait of Hormuz, with smoke rising from it.",
+          "output_text": "یک کشتی دیگر در تنگه هرمز هدف قرار گرفت و دود از آن به هوا برخاست.",
+          "last_edit_timestamp": 1798728519.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11148",
+      "sent_timestamp": 1798728508.48832,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11148,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "یک کشتی دیگر در تنگه هرمز هدف قرار گرفت و دود از آن به هوا برخاست.\n\nAnother ship targeted in the Strait of Hormuz, with smoke rising from it.",
+      "output_text": "یک کشتی دیگر در تنگه هرمز هدف قرار گرفت و دود از آن به هوا برخاست.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798728519.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-31T14:39:48.808601+00:00"
+  "updated_at": "2026-12-31T15:06:18.451030+00:00"
 }
