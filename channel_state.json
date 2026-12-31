@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31356,
-      "last_read_time": "2026-12-31 20:41:29 UTC"
+      "last_read_id": 31358,
+      "last_read_time": "2026-12-31 21:12:29 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11173,
-      "last_read_time": "2026-12-31 20:48:11 UTC"
+      "last_read_id": 11174,
+      "last_read_time": "2026-12-31 21:01:19 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79636,
@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1798512126.8274026
   },
   "sent_alerts_map": {
-    "Ali_bk_8_11168": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1757,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 رئیس مرکز تحقیقات راهبردی ارتش ایران:\n\nدشمن ممکن است تلاش کند عملیاتی را آغاز کند، اما اگرچه آغاز این عملیات با دشمن خواهد بود، پایان آن در دستان ما خواهد بود.\n\nنیروهای سپاه پاسداران، ارتش، پلیس و نیروهای اطلاعاتی و امنیتی در آماده‌باش کامل هستند و تحرکات منطقه‌ای و بین‌المللی به‌طور مستمر رصد می‌شوند.\n\nتمامی سربازان و نیروهای سپاه پاسداران آماده هستند و اگر دشمن تلاش کند هر اقدامی انجام دهد، با پاسخی قاطع و دردناک مواجه خواهد شد.\n\nدیگر در این زمینه جغرافیا را در نظر نمی‌گیریم و هر کشوری در شرق آسیا، غرب آسیا یا اروپا که منشأ حمله به ایران باشد، قطعاً هدف موشک‌های ما قرار خواهد گرفت.\n\n📝 <a href=\"https://t.me/Ali_bk_8/11168\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1757,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 رئیس مرکز تحقیقات راهبردی ارتش ایران:\n\nدشمن ممکن است تلاش کند عملیاتی را آغاز کند، اما اگرچه آغاز این عملیات با دشمن خواهد بود، پایان آن در دستان ما خواهد بود.\n\nنیروهای سپاه پاسداران، ارتش، پلیس و نیروهای اطلاعاتی و امنیتی در آماده‌باش کامل هستند و تحرکات منطقه‌ای و بین‌المللی به‌طور مستمر رصد می‌شوند.\n\nتمامی سربازان و نیروهای سپاه پاسداران آماده هستند و اگر دشمن تلاش کند هر اقدامی انجام دهد، با پاسخی قاطع و دردناک مواجه خواهد شد.\n\nدیگر در این زمینه جغرافیا را در نظر نمی‌گیریم و هر کشوری در شرق آسیا، غرب آسیا یا اروپا که منشأ حمله به ایران باشد، قطعاً هدف موشک‌های ما قرار خواهد گرفت.\n\n📝 <a href=\"https://t.me/Ali_bk_8/11168\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11168,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "رئیس مرکز تحقیقات راهبردی ارتش ایران:\n\nدشمن ممکن است تلاش کند عملیاتی را آغاز کند، اما اگرچه آغاز این عملیات با دشمن خواهد بود، پایان آن در دستان ما خواهد بود.\n\nنیروهای سپاه پاسداران، ارتش، پلیس و نیروهای اطلاعاتی و امنیتی در آماده‌باش کامل هستند و تحرکات منطقه‌ای و بین‌المللی به‌طور مستمر رصد می‌شوند.\n\nتمامی سربازان و نیروهای سپاه پاسداران آماده هستند و اگر دشمن تلاش کند هر اقدامی انجام دهد، با پاسخی قاطع و دردناک مواجه خواهد شد.\n\nدیگر در این زمینه جغرافیا را در نظر نمی‌گیریم و هر کشوری در شرق آسیا، غرب آسیا یا اروپا که منشأ حمله به ایران باشد، قطعاً هدف موشک‌های ما قرار خواهد گرفت.\n\n﻿\n\nThe head of the Iranian army's Strategic Research Center:\n\nThe enemy may try to launch an operation, but while the enemy will determine its beginning, its end will be in our hands.\n\nIRGC, army, police, intelligence and security forces are on full alert, and regional and international movements are being continuously monitored.\n\nAll soldiers and IRGC personnel are ready, and if the enemy attempts any action, it will face a decisive and painful response.\n\nWe no longer take geography into consideration in this regard. Any country in East Asia, West Asia or Europe that serves as a source of an attack on Iran will certainly be hit by our missiles.\n\n‎",
-          "output_text": "رئیس مرکز تحقیقات راهبردی ارتش ایران:\n\nدشمن ممکن است تلاش کند عملیاتی را آغاز کند، اما اگرچه آغاز این عملیات با دشمن خواهد بود، پایان آن در دستان ما خواهد بود.\n\nنیروهای سپاه پاسداران، ارتش، پلیس و نیروهای اطلاعاتی و امنیتی در آماده‌باش کامل هستند و تحرکات منطقه‌ای و بین‌المللی به‌طور مستمر رصد می‌شوند.\n\nتمامی سربازان و نیروهای سپاه پاسداران آماده هستند و اگر دشمن تلاش کند هر اقدامی انجام دهد، با پاسخی قاطع و دردناک مواجه خواهد شد.\n\nدیگر در این زمینه جغرافیا را در نظر نمی‌گیریم و هر کشوری در شرق آسیا، غرب آسیا یا اروپا که منشأ حمله به ایران باشد، قطعاً هدف موشک‌های ما قرار خواهد گرفت.",
-          "last_edit_timestamp": 1798747613.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11168",
-      "sent_timestamp": 1798747602.650917,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11168,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "رئیس مرکز تحقیقات راهبردی ارتش ایران:\n\nدشمن ممکن است تلاش کند عملیاتی را آغاز کند، اما اگرچه آغاز این عملیات با دشمن خواهد بود، پایان آن در دستان ما خواهد بود.\n\nنیروهای سپاه پاسداران، ارتش، پلیس و نیروهای اطلاعاتی و امنیتی در آماده‌باش کامل هستند و تحرکات منطقه‌ای و بین‌المللی به‌طور مستمر رصد می‌شوند.\n\nتمامی سربازان و نیروهای سپاه پاسداران آماده هستند و اگر دشمن تلاش کند هر اقدامی انجام دهد، با پاسخی قاطع و دردناک مواجه خواهد شد.\n\nدیگر در این زمینه جغرافیا را در نظر نمی‌گیریم و هر کشوری در شرق آسیا، غرب آسیا یا اروپا که منشأ حمله به ایران باشد، قطعاً هدف موشک‌های ما قرار خواهد گرفت.\n\n﻿\n\nThe head of the Iranian army's Strategic Research Center:\n\nThe enemy may try to launch an operation, but while the enemy will determine its beginning, its end will be in our hands.\n\nIRGC, army, police, intelligence and security forces are on full alert, and regional and international movements are being continuously monitored.\n\nAll soldiers and IRGC personnel are ready, and if the enemy attempts any action, it will face a decisive and painful response.\n\nWe no longer take geography into consideration in this regard. Any country in East Asia, West Asia or Europe that serves as a source of an attack on Iran will certainly be hit by our missiles.\n\n‎",
-      "output_text": "رئیس مرکز تحقیقات راهبردی ارتش ایران:\n\nدشمن ممکن است تلاش کند عملیاتی را آغاز کند، اما اگرچه آغاز این عملیات با دشمن خواهد بود، پایان آن در دستان ما خواهد بود.\n\nنیروهای سپاه پاسداران، ارتش، پلیس و نیروهای اطلاعاتی و امنیتی در آماده‌باش کامل هستند و تحرکات منطقه‌ای و بین‌المللی به‌طور مستمر رصد می‌شوند.\n\nتمامی سربازان و نیروهای سپاه پاسداران آماده هستند و اگر دشمن تلاش کند هر اقدامی انجام دهد، با پاسخی قاطع و دردناک مواجه خواهد شد.\n\nدیگر در این زمینه جغرافیا را در نظر نمی‌گیریم و هر کشوری در شرق آسیا، غرب آسیا یا اروپا که منشأ حمله به ایران باشد، قطعاً هدف موشک‌های ما قرار خواهد گرفت.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798747613.0
-    },
     "Ali_bk_8_11172": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1758,
@@ -87,7 +52,7 @@
           "grouped_id": null,
           "raw_text": "رژه موشک‌های بالستیک در میدان انقلاب تهران، پایتخت ایران.\n\nA display of ballistic missiles in Revolution Square in the Iranian capital, Tehran.",
           "output_text": "رژه موشک‌های بالستیک در میدان انقلاب تهران، پایتخت ایران.",
-          "last_edit_timestamp": 1798749854.0
+          "last_edit_timestamp": 1798751616.0
         }
       ],
       "active_text_source": "Ali_bk_8_11172",
@@ -99,9 +64,9 @@
       "raw_text": "رژه موشک‌های بالستیک در میدان انقلاب تهران، پایتخت ایران.\n\nA display of ballistic missiles in Revolution Square in the Iranian capital, Tehran.",
       "output_text": "رژه موشک‌های بالستیک در میدان انقلاب تهران، پایتخت ایران.",
       "is_seismic": false,
-      "last_edit_timestamp": 1798749854.0
+      "last_edit_timestamp": 1798751616.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-31T20:50:38.668820+00:00"
+  "updated_at": "2026-12-31T21:17:08.755277+00:00"
 }
