@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31327,
-      "last_read_time": "2026-12-31 14:54:32 UTC"
+      "last_read_id": 31330,
+      "last_read_time": "2026-12-31 15:44:04 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11151,
-      "last_read_time": "2026-12-31 15:23:40 UTC"
+      "last_read_id": 11152,
+      "last_read_time": "2026-12-31 15:46:55 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79634,
@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1798512126.8274026
   },
   "sent_alerts_map": {
-    "Ali_bk_8_11148": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1754,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 یک کشتی دیگر در تنگه هرمز هدف قرار گرفت و دود از آن به هوا برخاست.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11148\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1754,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 یک کشتی دیگر در تنگه هرمز هدف قرار گرفت و دود از آن به هوا برخاست.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11148\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11148,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "یک کشتی دیگر در تنگه هرمز هدف قرار گرفت و دود از آن به هوا برخاست.\n\nAnother ship targeted in the Strait of Hormuz, with smoke rising from it.",
-          "output_text": "یک کشتی دیگر در تنگه هرمز هدف قرار گرفت و دود از آن به هوا برخاست.",
-          "last_edit_timestamp": 1798728519.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11148",
-      "sent_timestamp": 1798728508.48832,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11148,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "یک کشتی دیگر در تنگه هرمز هدف قرار گرفت و دود از آن به هوا برخاست.\n\nAnother ship targeted in the Strait of Hormuz, with smoke rising from it.",
-      "output_text": "یک کشتی دیگر در تنگه هرمز هدف قرار گرفت و دود از آن به هوا برخاست.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798728519.0
-    },
     "VahidOnline_79634": {
       "target_channel": "@DidehbanEghtesad",
       "bot_msg_id": 204,
@@ -102,5 +67,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2026-12-31T15:32:49.758457+00:00"
+  "updated_at": "2026-12-31T15:59:23.383407+00:00"
 }
