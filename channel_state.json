@@ -1,20 +1,20 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31501,
-      "last_read_time": "2027-01-01 22:26:29 UTC"
+      "last_read_id": 31523,
+      "last_read_time": "2027-01-01 22:57:19 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11272,
-      "last_read_time": "2027-01-01 22:31:46 UTC"
+      "last_read_id": 11305,
+      "last_read_time": "2027-01-01 22:56:36 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79656,
-      "last_read_time": "2027-01-01 22:29:05 UTC"
+      "last_read_id": 79665,
+      "last_read_time": "2027-01-01 22:53:17 UTC"
     },
     "iliaen": {
-      "last_read_id": 4765,
-      "last_read_time": "2027-01-01 22:24:56 UTC"
+      "last_read_id": 4767,
+      "last_read_time": "2027-01-01 22:42:57 UTC"
     },
     "netblocks": {
       "last_read_id": 1595,
@@ -26,7 +26,7 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1798842411.8333647,
+    "@DidebanJang": 1798843393.20847,
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798806954.1508427
   },
@@ -245,13 +245,13 @@
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1790,
       "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 تصاویر پخش شده با شرح  انفجار در مشهد\n\n📷🎥 <a href=\"https://t.me/VahidOnline/79652\">@VahidOnline</a>",
+      "last_formatted_text": "🚨🔕 تصاویر پخش شده در منابع دیگر با شرح  انفجار در مشهد\n\n📷🎥 <a href=\"https://t.me/VahidOnline/79652\">@VahidOnline</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
           "bot_msg_id": 1790,
           "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 تصاویر پخش شده با شرح  انفجار در مشهد\n\n📷🎥 <a href=\"https://t.me/VahidOnline/79652\">@VahidOnline</a>"
+          "last_formatted_text": "🚨🔕 تصاویر پخش شده در منابع دیگر با شرح  انفجار در مشهد\n\n📷🎥 <a href=\"https://t.me/VahidOnline/79652\">@VahidOnline</a>"
         }
       ],
       "sources": [
@@ -260,9 +260,9 @@
           "msg_id": 79652,
           "media_icons": "📷🎥",
           "grouped_id": 14390740360756985,
-          "raw_text": "تصاویر پخش شده با شرح  انفجار در مشهد\n\n📡 @VahidOnline",
-          "output_text": "تصاویر پخش شده با شرح  انفجار در مشهد\n\n📡 @VahidOnline",
-          "last_edit_timestamp": 1798842658.2553766
+          "raw_text": "تصاویر پخش شده در منابع دیگر با شرح  انفجار در مشهد\n\n📡 @VahidOnline",
+          "output_text": "تصاویر پخش شده در منابع دیگر با شرح  انفجار در مشهد\n\n📡 @VahidOnline",
+          "last_edit_timestamp": 1798842844.0
         }
       ],
       "active_text_source": "VahidOnline_79652",
@@ -271,12 +271,788 @@
       "msg_id": 79652,
       "media_icons": "📷🎥",
       "grouped_id": 14390740360756985,
-      "raw_text": "تصاویر پخش شده با شرح  انفجار در مشهد\n\n📡 @VahidOnline",
-      "output_text": "تصاویر پخش شده با شرح  انفجار در مشهد\n\n📡 @VahidOnline",
+      "raw_text": "تصاویر پخش شده در منابع دیگر با شرح  انفجار در مشهد\n\n📡 @VahidOnline",
+      "output_text": "تصاویر پخش شده در منابع دیگر با شرح  انفجار در مشهد\n\n📡 @VahidOnline",
       "is_seismic": false,
-      "last_edit_timestamp": 1798842654.0
+      "last_edit_timestamp": 1798842844.0
+    },
+    "VahidOnline_79661": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1791,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 سلام شب بخیر سمت ابهر صدای انفجار شنیدیم\n\nدرود همین الان نزدیکیای ابهر (زنجان )صدای انفجار\n\nقزوین همین الان صدای یه انفجار اومد.\n\n📝 <a href=\"https://t.me/VahidOnline/79661\">@VahidOnline</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1791,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 سلام شب بخیر سمت ابهر صدای انفجار شنیدیم\n\nدرود همین الان نزدیکیای ابهر (زنجان )صدای انفجار\n\nقزوین همین الان صدای یه انفجار اومد.\n\n📝 <a href=\"https://t.me/VahidOnline/79661\">@VahidOnline</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "VahidOnline",
+          "msg_id": 79661,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "سلام شب بخیر سمت ابهر صدای انفجار شنیدیم\n\n\nدرود همین الان نزدیکیای ابهر (زنجان )صدای انفجار\n\nقزوین همین الان صدای یه انفجار اومد.",
+          "output_text": "سلام شب بخیر سمت ابهر صدای انفجار شنیدیم\n\n\nدرود همین الان نزدیکیای ابهر (زنجان )صدای انفجار\n\nقزوین همین الان صدای یه انفجار اومد.",
+          "last_edit_timestamp": 1798842983.1197972
+        }
+      ],
+      "active_text_source": "VahidOnline_79661",
+      "sent_timestamp": 1798842983.5485291,
+      "source_node": "VahidOnline",
+      "msg_id": 79661,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "سلام شب بخیر سمت ابهر صدای انفجار شنیدیم\n\n\nدرود همین الان نزدیکیای ابهر (زنجان )صدای انفجار\n\nقزوین همین الان صدای یه انفجار اومد.",
+      "output_text": "سلام شب بخیر سمت ابهر صدای انفجار شنیدیم\n\n\nدرود همین الان نزدیکیای ابهر (زنجان )صدای انفجار\n\nقزوین همین الان صدای یه انفجار اومد.",
+      "is_seismic": false
+    },
+    "withyashar_31506": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1792,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 کرج صدای انفجار\n\n📝 <a href=\"https://t.me/withyashar/31506\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1792,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 کرج صدای انفجار\n\n📝 <a href=\"https://t.me/withyashar/31506\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 31506,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "کرج صدای انفجار",
+          "output_text": "کرج صدای انفجار",
+          "last_edit_timestamp": 1798843022.4801466
+        }
+      ],
+      "active_text_source": "withyashar_31506",
+      "sent_timestamp": 1798843022.9196477,
+      "source_node": "withyashar",
+      "msg_id": 31506,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "کرج صدای انفجار",
+      "output_text": "کرج صدای انفجار",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798843005.0
+    },
+    "withyashar_31507": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1793,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 کرج چند انفجار 🚨🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/31507\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1793,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 کرج چند انفجار 🚨🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/31507\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 31507,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "کرج چند انفجار\n@WarRoom 🚨🚨🚨🚨",
+          "output_text": "کرج چند انفجار\n@WarRoom 🚨🚨🚨🚨",
+          "last_edit_timestamp": 1798843022.966744
+        }
+      ],
+      "active_text_source": "withyashar_31507",
+      "sent_timestamp": 1798843023.5218236,
+      "source_node": "withyashar",
+      "msg_id": 31507,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "کرج چند انفجار\n@WarRoom 🚨🚨🚨🚨",
+      "output_text": "کرج چند انفجار\n@WarRoom 🚨🚨🚨🚨",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798843018.0
+    },
+    "Ali_bk_8_11276": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1794,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 صدای انفجار در استان زنجان ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11276\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1794,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 صدای انفجار در استان زنجان ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11276\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11276,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "صدای انفجار در استان زنجان ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAn explosion was heard in Iran's Zanjan province.",
+          "output_text": "صدای انفجار در استان زنجان ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798843043.1162174
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11276",
+      "sent_timestamp": 1798843043.5477388,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11276,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "صدای انفجار در استان زنجان ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAn explosion was heard in Iran's Zanjan province.",
+      "output_text": "صدای انفجار در استان زنجان ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798843031.0
+    },
+    "Ali_bk_8_11277": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1795,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 پدافند هوایی در پایتخت ایران، تهران، فعال شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11301\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1795,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 پدافند هوایی در پایتخت ایران، تهران، فعال شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11301\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11277,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "انفجار در تهران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nExplosion in Tehran",
+          "output_text": "انفجار در تهران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798843053.96492
+        },
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11280,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "پدافند هوایی در پایتخت ایران، تهران، فعال شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAir defences activated in the Iranian capital, Tehran.",
+          "output_text": "پدافند هوایی در پایتخت ایران، تهران، فعال شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798843146.6809843
+        },
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11281,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "صدای انفجار در غرب تهران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nExplosions heard in western Tehran",
+          "output_text": "صدای انفجار در غرب تهران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798843163.1171317
+        },
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11283,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "انفجارها در مرکزی باراک\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nExplosions in Markazi Barak",
+          "output_text": "انفجارها در مرکزی باراک\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798843224.0
+        },
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11296,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "پدافند هوایی در تهران فعال شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAir defenses activated in Tehran.",
+          "output_text": "پدافند هوایی در تهران فعال شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798843782.0
+        },
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11301,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "شنیده شدن صدای انفجارهای جدید در شرق تهران.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nNew explosions heard in eastern Tehran.",
+          "output_text": "شنیده شدن صدای انفجارهای جدید در شرق تهران.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798844071.2267563
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11280",
+      "sent_timestamp": 1798843054.3887014,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11277,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "پدافند هوایی در پایتخت ایران، تهران، فعال شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAir defences activated in the Iranian capital, Tehran.",
+      "output_text": "پدافند هوایی در پایتخت ایران، تهران، فعال شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798844071.0
+    },
+    "iliaen_4766": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1796,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 ساعت ۰۲:۰۷ صبح شنبه؛ چندین انفجار در تهران شنیده شد.\n\n📝 <a href=\"https://t.me/iliaen/4766\">@iliaen</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1796,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 ساعت ۰۲:۰۷ صبح شنبه؛ چندین انفجار در تهران شنیده شد.\n\n📝 <a href=\"https://t.me/iliaen/4766\">@iliaen</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "iliaen",
+          "msg_id": 4766,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "ساعت ۰۲:۰۷ صبح شنبه؛ چندین انفجار در تهران شنیده شد.\n\n@iliaen",
+          "output_text": "ساعت ۰۲:۰۷ صبح شنبه؛ چندین انفجار در تهران شنیده شد.\n\n@iliaen",
+          "last_edit_timestamp": 1798843085.082312
+        }
+      ],
+      "active_text_source": "iliaen_4766",
+      "sent_timestamp": 1798843085.5337121,
+      "source_node": "iliaen",
+      "msg_id": 4766,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "ساعت ۰۲:۰۷ صبح شنبه؛ چندین انفجار در تهران شنیده شد.\n\n@iliaen",
+      "output_text": "ساعت ۰۲:۰۷ صبح شنبه؛ چندین انفجار در تهران شنیده شد.\n\n@iliaen",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798843068.0
+    },
+    "Ali_bk_8_11282": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1797,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 صدای انفجارها در کرج ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11282\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1797,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 صدای انفجارها در کرج ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11282\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11282,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "صدای انفجارها در کرج ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nExplosions heard in Iran's Karaj",
+          "output_text": "صدای انفجارها در کرج ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798843208.7727258
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11282",
+      "sent_timestamp": 1798843209.3842998,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11282,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "صدای انفجارها در کرج ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nExplosions heard in Iran's Karaj",
+      "output_text": "صدای انفجارها در کرج ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798843184.0
+    },
+    "Ali_bk_8_11287": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1798,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 صدای یک انفجار در شهر نجف‌آباد ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11287\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1798,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 صدای یک انفجار در شهر نجف‌آباد ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11287\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11287,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "صدای یک انفجار در شهر نجف‌آباد ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAn explosion heard in the Iranian city of Najafabad.",
+          "output_text": "صدای یک انفجار در شهر نجف‌آباد ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798843393.2084675
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11287",
+      "sent_timestamp": 1798843393.6780267,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11287,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "صدای یک انفجار در شهر نجف‌آباد ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAn explosion heard in the Iranian city of Najafabad.",
+      "output_text": "صدای یک انفجار در شهر نجف‌آباد ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798843378.0
+    },
+    "iliaen_4767": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1799,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 ساعت ۰۲:۱۰ صبح شنبه؛ انفجارها در تهران، کرج، فردیس، اسلامشهر، ملارد، بیدگنه و شهریار شنیده می‌شود.\n\n📝 <a href=\"https://t.me/iliaen/4767\">@iliaen</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1799,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 ساعت ۰۲:۱۰ صبح شنبه؛ انفجارها در تهران، کرج، فردیس، اسلامشهر، ملارد، بیدگنه و شهریار شنیده می‌شود.\n\n📝 <a href=\"https://t.me/iliaen/4767\">@iliaen</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "iliaen",
+          "msg_id": 4767,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "ساعت ۰۲:۱۰ صبح شنبه؛ انفجارها در تهران، کرج، فردیس، اسلامشهر، ملارد، بیدگنه و شهریار شنیده می‌شود.\n\n@iliaen",
+          "output_text": "ساعت ۰۲:۱۰ صبح شنبه؛ انفجارها در تهران، کرج، فردیس، اسلامشهر، ملارد، بیدگنه و شهریار شنیده می‌شود.\n\n@iliaen",
+          "last_edit_timestamp": 1798843393.7706518
+        }
+      ],
+      "active_text_source": "iliaen_4767",
+      "sent_timestamp": 1798843394.417623,
+      "source_node": "iliaen",
+      "msg_id": 4767,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "ساعت ۰۲:۱۰ صبح شنبه؛ انفجارها در تهران، کرج، فردیس، اسلامشهر، ملارد، بیدگنه و شهریار شنیده می‌شود.\n\n@iliaen",
+      "output_text": "ساعت ۰۲:۱۰ صبح شنبه؛ انفجارها در تهران، کرج، فردیس، اسلامشهر، ملارد، بیدگنه و شهریار شنیده می‌شود.\n\n@iliaen",
+      "is_seismic": false
+    },
+    "Ali_bk_8_11288": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1800,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 وقوع انفجار در شهر قزوین ایران.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11288\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1800,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 وقوع انفجار در شهر قزوین ایران.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11288\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11288,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "وقوع انفجار در شهر قزوین ایران.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAn explosion in the Iranian city of Qazvin.",
+          "output_text": "وقوع انفجار در شهر قزوین ایران.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798843394.4771216
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11288",
+      "sent_timestamp": 1798843394.896304,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11288,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "وقوع انفجار در شهر قزوین ایران.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAn explosion in the Iranian city of Qazvin.",
+      "output_text": "وقوع انفجار در شهر قزوین ایران.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798843393.0
+    },
+    "withyashar_31517": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1801,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 دیدبان اتاق جنگ پردیس ویلای چهار ترور 🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/31517\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1801,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 دیدبان اتاق جنگ پردیس ویلای چهار ترور 🚨🚨🚨🚨🚨🚨🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/31517\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 31517,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "دیدبان اتاق جنگ پردیس ویلای چهار ترور\n@WarRoom 🚨🚨🚨🚨🚨🚨🚨🚨🚨",
+          "output_text": "دیدبان اتاق جنگ پردیس ویلای چهار ترور\n@WarRoom 🚨🚨🚨🚨🚨🚨🚨🚨🚨",
+          "last_edit_timestamp": 1798843687.0
+        }
+      ],
+      "active_text_source": "withyashar_31517",
+      "sent_timestamp": 1798843547.0001454,
+      "source_node": "withyashar",
+      "msg_id": 31517,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "دیدبان اتاق جنگ پردیس ویلای چهار ترور\n@WarRoom 🚨🚨🚨🚨🚨🚨🚨🚨🚨",
+      "output_text": "دیدبان اتاق جنگ پردیس ویلای چهار ترور\n@WarRoom 🚨🚨🚨🚨🚨🚨🚨🚨🚨",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798843687.0
+    },
+    "Ali_bk_8_11290": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1802,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 موشک‌های صهیونیستی از حریم هوایی سوریه به سمت ایران شلیک می‌شوند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11290\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1802,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 موشک‌های صهیونیستی از حریم هوایی سوریه به سمت ایران شلیک می‌شوند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11290\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11290,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "موشک‌های صهیونیستی از حریم هوایی سوریه به سمت ایران شلیک می‌شوند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nZionist missiles heading towards Iran from Syrian airspace.",
+          "output_text": "موشک‌های صهیونیستی از حریم هوایی سوریه به سمت ایران شلیک می‌شوند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798843577.9739194
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11290",
+      "sent_timestamp": 1798843578.4133334,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11290,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "موشک‌های صهیونیستی از حریم هوایی سوریه به سمت ایران شلیک می‌شوند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nZionist missiles heading towards Iran from Syrian airspace.",
+      "output_text": "موشک‌های صهیونیستی از حریم هوایی سوریه به سمت ایران شلیک می‌شوند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false
+    },
+    "VahidOnline_79663": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1803,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 هر دقیقه صدها پیام از مناطق مختلف شهر تهران و استان تهران و البرز دریافت می‌کنم درباره شنیدن صدای انفجار.\n\nبین اون‌ها پیام‌هایی از سنندج و کرمانشاه و خرم‌آباد هم می‌بینم.\n\n📝 <a href=\"https://t.me/VahidOnline/79663\">@VahidOnline</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1803,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 هر دقیقه صدها پیام از مناطق مختلف شهر تهران و استان تهران و البرز دریافت می‌کنم درباره شنیدن صدای انفجار.\n\nبین اون‌ها پیام‌هایی از سنندج و کرمانشاه و خرم‌آباد هم می‌بینم.\n\n📝 <a href=\"https://t.me/VahidOnline/79663\">@VahidOnline</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "VahidOnline",
+          "msg_id": 79663,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "هر دقیقه صدها پیام از مناطق مختلف شهر تهران و استان تهران و البرز دریافت می‌کنم درباره شنیدن صدای انفجار.\n\nبین اون‌ها پیام‌هایی از سنندج و کرمانشاه و خرم‌آباد هم می‌بینم.",
+          "output_text": "هر دقیقه صدها پیام از مناطق مختلف شهر تهران و استان تهران و البرز دریافت می‌کنم درباره شنیدن صدای انفجار.\n\nبین اون‌ها پیام‌هایی از سنندج و کرمانشاه و خرم‌آباد هم می‌بینم.",
+          "last_edit_timestamp": 1798843664.0
+        }
+      ],
+      "active_text_source": "VahidOnline_79663",
+      "sent_timestamp": 1798843609.5738263,
+      "source_node": "VahidOnline",
+      "msg_id": 79663,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "هر دقیقه صدها پیام از مناطق مختلف شهر تهران و استان تهران و البرز دریافت می‌کنم درباره شنیدن صدای انفجار.\n\nبین اون‌ها پیام‌هایی از سنندج و کرمانشاه و خرم‌آباد هم می‌بینم.",
+      "output_text": "هر دقیقه صدها پیام از مناطق مختلف شهر تهران و استان تهران و البرز دریافت می‌کنم درباره شنیدن صدای انفجار.\n\nبین اون‌ها پیام‌هایی از سنندج و کرمانشاه و خرم‌آباد هم می‌بینم.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798843664.0
+    },
+    "Ali_bk_8_11292": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1804,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 آکسیوس به نقل از دو منبع:\n\nحمله به شهر مشهد ایران، تلاش اسرائیل برای ترور یک مقام ارشد ایرانی بود.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11292\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1804,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 آکسیوس به نقل از دو منبع:\n\nحمله به شهر مشهد ایران، تلاش اسرائیل برای ترور یک مقام ارشد ایرانی بود.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11292\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11292,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "آکسیوس به نقل از دو منبع:\n\nحمله به شهر مشهد ایران، تلاش اسرائیل برای ترور یک مقام ارشد ایرانی بود.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAxios, citing two sources:\n\nThe attack targeting the Iranian city of Mashhad was an Israeli assassination attempt targeting a senior Iranian official.",
+          "output_text": "آکسیوس به نقل از دو منبع:\n\nحمله به شهر مشهد ایران، تلاش اسرائیل برای ترور یک مقام ارشد ایرانی بود.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798843609.6716557
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11292",
+      "sent_timestamp": 1798843612.858338,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11292,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "آکسیوس به نقل از دو منبع:\n\nحمله به شهر مشهد ایران، تلاش اسرائیل برای ترور یک مقام ارشد ایرانی بود.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAxios, citing two sources:\n\nThe attack targeting the Iranian city of Mashhad was an Israeli assassination attempt targeting a senior Iranian official.",
+      "output_text": "آکسیوس به نقل از دو منبع:\n\nحمله به شهر مشهد ایران، تلاش اسرائیل برای ترور یک مقام ارشد ایرانی بود.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798843599.0
+    },
+    "Ali_bk_8_11293": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1805,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 پدافند هوایی در همدان فعال شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11293\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1805,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 پدافند هوایی در همدان فعال شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11293\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11293,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "پدافند هوایی در همدان فعال شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAir defenses activated in Hamadan.",
+          "output_text": "پدافند هوایی در همدان فعال شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798843639.6365633
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11293",
+      "sent_timestamp": 1798843640.1192498,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11293,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "پدافند هوایی در همدان فعال شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAir defenses activated in Hamadan.",
+      "output_text": "پدافند هوایی در همدان فعال شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798843632.0
+    },
+    "withyashar_31518": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1806,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 لشکری تهران‌سر ترور\n\n🎥 <a href=\"https://t.me/withyashar/31518\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1806,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 لشکری تهران‌سر ترور\n\n🎥 <a href=\"https://t.me/withyashar/31518\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 31518,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "لشکری تهران‌سر ترور\n@WarRoom",
+          "output_text": "لشکری تهران‌سر ترور\n@WarRoom",
+          "last_edit_timestamp": 1798843776.0
+        }
+      ],
+      "active_text_source": "withyashar_31518",
+      "sent_timestamp": 1798843672.713278,
+      "source_node": "withyashar",
+      "msg_id": 31518,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "لشکری تهران‌سر ترور\n@WarRoom",
+      "output_text": "لشکری تهران‌سر ترور\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798843776.0
+    },
+    "Ali_bk_8_11295": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1807,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 صدای انفجارهای جدیدی در شهر اهواز ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11295\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1807,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 صدای انفجارهای جدیدی در شهر اهواز ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11295\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11295,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "صدای انفجارهای جدیدی در شهر اهواز ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nNew explosions heard in the Iranian city of Ahvaz.",
+          "output_text": "صدای انفجارهای جدیدی در شهر اهواز ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798843705.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11295",
+      "sent_timestamp": 1798843703.6033323,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11295,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "صدای انفجارهای جدیدی در شهر اهواز ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nNew explosions heard in the Iranian city of Ahvaz.",
+      "output_text": "صدای انفجارهای جدیدی در شهر اهواز ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798843705.0
+    },
+    "Ali_bk_8_11297": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1808,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 صدای انفجار در:\n\nایلام، قزوین، مریوان و اصفهان ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11297\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1808,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 صدای انفجار در:\n\nایلام، قزوین، مریوان و اصفهان ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11297\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11297,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "صدای انفجار در:\n\nایلام، قزوین، مریوان و اصفهان ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nExplosions heard in:\n\nIlam, Qazvin, Marivan, and Isfahan, Iran.",
+          "output_text": "صدای انفجار در:\n\nایلام، قزوین، مریوان و اصفهان ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798843855.477522
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11297",
+      "sent_timestamp": 1798843855.9423835,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11297,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "صدای انفجار در:\n\nایلام، قزوین، مریوان و اصفهان ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nExplosions heard in:\n\nIlam, Qazvin, Marivan, and Isfahan, Iran.",
+      "output_text": "صدای انفجار در:\n\nایلام، قزوین، مریوان و اصفهان ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798843853.0
+    },
+    "VahidOnline_79665": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1809,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 ⭕️آکسیوس به نقل از مقام‌های آمریکایی و اسرائیلی: آمریکا و اسرائیل حملات گسترده‌ای علیه ایران آغاز کردند\n\n♦️آمریکا و اسرائیل پس از ماه‌ها فشار اقتصادی و تلاش‌های دیپلماتیک بی‌نتیجه برای پایان دادن به جنگ با ایران، عملیات نظامی گسترده علیه این کشور را از سر گرفتند. همزمان، رسانه‌های ایران از وقوع انفجارهایی در تهران، مشهد و برخی دیگر از مناطق کشور خبر دادند.\n\nآکسیوس بامداد شنبه ۱۲ دی‌ماه (دوم ژانویه) به وقت ایران، به نقل از مقام‌های آمریکایی و اسرائیلی گزارش داد که نیروهای نظامی دو کشور اهداف متعددی را در ایران هدف قرار داده‌اند. به گفتهٔ یک مقام آمریکایی، دونالد ترامپ، رئیس‌جمهوری آمریکا، شامگاه پنجشنبه تصمیم گرفت جنگ را از سر بگیرد، هرچند شماری از مشاوران او در جریان رایزنی‌های داخلی تلاش کردند وی را از این تصمیم منصرف کنند.\n\nبه نوشتهٔ آکسیوس، این حملات پس از دیدار ترامپ با تیم امنیت ملی خود و در آستانهٔ آغاز به کار کنگرهٔ جدید آمریکا با اکثریت دموکرات‌ها صورت گرفت. رهبران دموکرات اعلام کرده‌اند که برای پایان دادن به جنگ با ایران تلاش خواهند کرد.\n\n📷 <a href=\"https://t.me/VahidOnline/79665\">@VahidOnline</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1809,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 ⭕️آکسیوس به نقل از مقام‌های آمریکایی و اسرائیلی: آمریکا و اسرائیل حملات گسترده‌ای علیه ایران آغاز کردند\n\n♦️آمریکا و اسرائیل پس از ماه‌ها فشار اقتصادی و تلاش‌های دیپلماتیک بی‌نتیجه برای پایان دادن به جنگ با ایران، عملیات نظامی گسترده علیه این کشور را از سر گرفتند. همزمان، رسانه‌های ایران از وقوع انفجارهایی در تهران، مشهد و برخی دیگر از مناطق کشور خبر دادند.\n\nآکسیوس بامداد شنبه ۱۲ دی‌ماه (دوم ژانویه) به وقت ایران، به نقل از مقام‌های آمریکایی و اسرائیلی گزارش داد که نیروهای نظامی دو کشور اهداف متعددی را در ایران هدف قرار داده‌اند. به گفتهٔ یک مقام آمریکایی، دونالد ترامپ، رئیس‌جمهوری آمریکا، شامگاه پنجشنبه تصمیم گرفت جنگ را از سر بگیرد، هرچند شماری از مشاوران او در جریان رایزنی‌های داخلی تلاش کردند وی را از این تصمیم منصرف کنند.\n\nبه نوشتهٔ آکسیوس، این حملات پس از دیدار ترامپ با تیم امنیت ملی خود و در آستانهٔ آغاز به کار کنگرهٔ جدید آمریکا با اکثریت دموکرات‌ها صورت گرفت. رهبران دموکرات اعلام کرده‌اند که برای پایان دادن به جنگ با ایران تلاش خواهند کرد.\n\n📷 <a href=\"https://t.me/VahidOnline/79665\">@VahidOnline</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "VahidOnline",
+          "msg_id": 79665,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "⭕️آکسیوس به نقل از مقام‌های آمریکایی و اسرائیلی: آمریکا و اسرائیل حملات گسترده‌ای علیه ایران آغاز کردند\n\n♦️آمریکا و اسرائیل پس از ماه‌ها فشار اقتصادی و تلاش‌های دیپلماتیک بی‌نتیجه برای پایان دادن به جنگ با ایران، عملیات نظامی گسترده علیه این کشور را از سر گرفتند. همزمان، رسانه‌های ایران از وقوع انفجارهایی در تهران، مشهد و برخی دیگر از مناطق کشور خبر دادند.\n\nآکسیوس بامداد شنبه ۱۲ دی‌ماه (دوم ژانویه) به وقت ایران، به نقل از مقام‌های آمریکایی و اسرائیلی گزارش داد که نیروهای نظامی دو کشور اهداف متعددی را در ایران هدف قرار داده‌اند. به گفتهٔ یک مقام آمریکایی، دونالد ترامپ، رئیس‌جمهوری آمریکا، شامگاه پنجشنبه تصمیم گرفت جنگ را از سر بگیرد، هرچند شماری از مشاوران او در جریان رایزنی‌های داخلی تلاش کردند وی را از این تصمیم منصرف کنند.\n\nبه نوشتهٔ آکسیوس، این حملات پس از دیدار ترامپ با تیم امنیت ملی خود و در آستانهٔ آغاز به کار کنگرهٔ جدید آمریکا با اکثریت دموکرات‌ها صورت گرفت. رهبران دموکرات اعلام کرده‌اند که برای پایان دادن به جنگ با ایران تلاش خواهند کرد.\n@VahidOOnLine\n\n📡 @VahidOnline",
+          "output_text": "⭕️آکسیوس به نقل از مقام‌های آمریکایی و اسرائیلی: آمریکا و اسرائیل حملات گسترده‌ای علیه ایران آغاز کردند\n\n♦️آمریکا و اسرائیل پس از ماه‌ها فشار اقتصادی و تلاش‌های دیپلماتیک بی‌نتیجه برای پایان دادن به جنگ با ایران، عملیات نظامی گسترده علیه این کشور را از سر گرفتند. همزمان، رسانه‌های ایران از وقوع انفجارهایی در تهران، مشهد و برخی دیگر از مناطق کشور خبر دادند.\n\nآکسیوس بامداد شنبه ۱۲ دی‌ماه (دوم ژانویه) به وقت ایران، به نقل از مقام‌های آمریکایی و اسرائیلی گزارش داد که نیروهای نظامی دو کشور اهداف متعددی را در ایران هدف قرار داده‌اند. به گفتهٔ یک مقام آمریکایی، دونالد ترامپ، رئیس‌جمهوری آمریکا، شامگاه پنجشنبه تصمیم گرفت جنگ را از سر بگیرد، هرچند شماری از مشاوران او در جریان رایزنی‌های داخلی تلاش کردند وی را از این تصمیم منصرف کنند.\n\nبه نوشتهٔ آکسیوس، این حملات پس از دیدار ترامپ با تیم امنیت ملی خود و در آستانهٔ آغاز به کار کنگرهٔ جدید آمریکا با اکثریت دموکرات‌ها صورت گرفت. رهبران دموکرات اعلام کرده‌اند که برای پایان دادن به جنگ با ایران تلاش خواهند کرد.\n@VahidOOnLine\n\n📡 @VahidOnline",
+          "last_edit_timestamp": 1798844005.0090125
+        }
+      ],
+      "active_text_source": "VahidOnline_79665",
+      "sent_timestamp": 1798844005.6772928,
+      "source_node": "VahidOnline",
+      "msg_id": 79665,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "⭕️آکسیوس به نقل از مقام‌های آمریکایی و اسرائیلی: آمریکا و اسرائیل حملات گسترده‌ای علیه ایران آغاز کردند\n\n♦️آمریکا و اسرائیل پس از ماه‌ها فشار اقتصادی و تلاش‌های دیپلماتیک بی‌نتیجه برای پایان دادن به جنگ با ایران، عملیات نظامی گسترده علیه این کشور را از سر گرفتند. همزمان، رسانه‌های ایران از وقوع انفجارهایی در تهران، مشهد و برخی دیگر از مناطق کشور خبر دادند.\n\nآکسیوس بامداد شنبه ۱۲ دی‌ماه (دوم ژانویه) به وقت ایران، به نقل از مقام‌های آمریکایی و اسرائیلی گزارش داد که نیروهای نظامی دو کشور اهداف متعددی را در ایران هدف قرار داده‌اند. به گفتهٔ یک مقام آمریکایی، دونالد ترامپ، رئیس‌جمهوری آمریکا، شامگاه پنجشنبه تصمیم گرفت جنگ را از سر بگیرد، هرچند شماری از مشاوران او در جریان رایزنی‌های داخلی تلاش کردند وی را از این تصمیم منصرف کنند.\n\nبه نوشتهٔ آکسیوس، این حملات پس از دیدار ترامپ با تیم امنیت ملی خود و در آستانهٔ آغاز به کار کنگرهٔ جدید آمریکا با اکثریت دموکرات‌ها صورت گرفت. رهبران دموکرات اعلام کرده‌اند که برای پایان دادن به جنگ با ایران تلاش خواهند کرد.\n@VahidOOnLine\n\n📡 @VahidOnline",
+      "output_text": "⭕️آکسیوس به نقل از مقام‌های آمریکایی و اسرائیلی: آمریکا و اسرائیل حملات گسترده‌ای علیه ایران آغاز کردند\n\n♦️آمریکا و اسرائیل پس از ماه‌ها فشار اقتصادی و تلاش‌های دیپلماتیک بی‌نتیجه برای پایان دادن به جنگ با ایران، عملیات نظامی گسترده علیه این کشور را از سر گرفتند. همزمان، رسانه‌های ایران از وقوع انفجارهایی در تهران، مشهد و برخی دیگر از مناطق کشور خبر دادند.\n\nآکسیوس بامداد شنبه ۱۲ دی‌ماه (دوم ژانویه) به وقت ایران، به نقل از مقام‌های آمریکایی و اسرائیلی گزارش داد که نیروهای نظامی دو کشور اهداف متعددی را در ایران هدف قرار داده‌اند. به گفتهٔ یک مقام آمریکایی، دونالد ترامپ، رئیس‌جمهوری آمریکا، شامگاه پنجشنبه تصمیم گرفت جنگ را از سر بگیرد، هرچند شماری از مشاوران او در جریان رایزنی‌های داخلی تلاش کردند وی را از این تصمیم منصرف کنند.\n\nبه نوشتهٔ آکسیوس، این حملات پس از دیدار ترامپ با تیم امنیت ملی خود و در آستانهٔ آغاز به کار کنگرهٔ جدید آمریکا با اکثریت دموکرات‌ها صورت گرفت. رهبران دموکرات اعلام کرده‌اند که برای پایان دادن به جنگ با ایران تلاش خواهند کرد.\n@VahidOOnLine\n\n📡 @VahidOnline",
+      "is_seismic": false
+    },
+    "Ali_bk_8_11298": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1810,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 لحظات اولیه پس از انفجار در شهر مشهد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11298\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1810,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 لحظات اولیه پس از انفجار در شهر مشهد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11298\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11298,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "لحظات اولیه پس از انفجار در شهر مشهد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nThe first moments after the explosion in the city of Mashhad.",
+          "output_text": "لحظات اولیه پس از انفجار در شهر مشهد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798844039.7543337
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11298",
+      "sent_timestamp": 1798844040.2417977,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11298,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "لحظات اولیه پس از انفجار در شهر مشهد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nThe first moments after the explosion in the city of Mashhad.",
+      "output_text": "لحظات اولیه پس از انفجار در شهر مشهد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798844030.0
+    },
+    "withyashar_31521": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1811,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 منابع عربی نوشته‌اند که موشک‌هایی از کویت و عراق به سمت ایران شلیک شده است.\n\n📝 <a href=\"https://t.me/withyashar/31521\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1811,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 منابع عربی نوشته‌اند که موشک‌هایی از کویت و عراق به سمت ایران شلیک شده است.\n\n📝 <a href=\"https://t.me/withyashar/31521\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 31521,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "منابع عربی نوشته‌اند که موشک‌هایی از کویت و عراق به سمت ایران شلیک شده است. \n@WarRoom",
+          "output_text": "منابع عربی نوشته‌اند که موشک‌هایی از کویت و عراق به سمت ایران شلیک شده است. \n@WarRoom",
+          "last_edit_timestamp": 1798844104.0
+        }
+      ],
+      "active_text_source": "withyashar_31521",
+      "sent_timestamp": 1798844102.8895335,
+      "source_node": "withyashar",
+      "msg_id": 31521,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "منابع عربی نوشته‌اند که موشک‌هایی از کویت و عراق به سمت ایران شلیک شده است. \n@WarRoom",
+      "output_text": "منابع عربی نوشته‌اند که موشک‌هایی از کویت و عراق به سمت ایران شلیک شده است. \n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798844104.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2027-01-01T22:31:59.502775+00:00"
+  "updated_at": "2027-01-01T22:58:23.951935+00:00"
 }
