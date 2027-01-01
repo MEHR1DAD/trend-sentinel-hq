@@ -1,16 +1,16 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31385,
-      "last_read_time": "2027-01-01 00:12:06 UTC"
+      "last_read_id": 31391,
+      "last_read_time": "2027-01-01 00:43:04 UTC"
     },
     "Ali_bk_8": {
       "last_read_id": 11186,
       "last_read_time": "2027-01-01 00:17:19 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79638,
-      "last_read_time": "2026-12-31 23:02:36 UTC"
+      "last_read_id": 79639,
+      "last_read_time": "2027-01-01 00:41:04 UTC"
     },
     "iliaen": {
       "last_read_id": 4761,
@@ -26,46 +26,11 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1798759894.3131473,
+    "@DidebanJang": 1798764084.8552012,
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798512126.8274026
   },
   "sent_alerts_map": {
-    "Ali_bk_8_11182": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1764,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 لحظه شنیده شدن صدای انفجارها در بندرعباس دقایقی پیش\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11182\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1764,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 لحظه شنیده شدن صدای انفجارها در بندرعباس دقایقی پیش\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11182\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11182,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "لحظه شنیده شدن صدای انفجارها در بندرعباس دقایقی پیش\n\nThe moment explosions rocked Bandar Abbas a short while ago.",
-          "output_text": "لحظه شنیده شدن صدای انفجارها در بندرعباس دقایقی پیش",
-          "last_edit_timestamp": 1798759938.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11182",
-      "sent_timestamp": 1798759894.7782404,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11182,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "لحظه شنیده شدن صدای انفجارها در بندرعباس دقایقی پیش\n\nThe moment explosions rocked Bandar Abbas a short while ago.",
-      "output_text": "لحظه شنیده شدن صدای انفجارها در بندرعباس دقایقی پیش",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798759938.0
-    },
     "Ali_bk_8_11184": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1765,
@@ -135,8 +100,42 @@
       "output_text": "استانداری هرمزگان اصابت به فرودگاه بندرعباس را تکذیب کرد و در اطلاعیه‌ای اعلام کرد که اخبار منتشرشده در این خصوص صحت ندارد و از مردم خواست ضمن حفظ آرامش، اخبار را صرفاً از منابع رسمی دنبال کنند.\n@WarRoom\nیاشار : گزارش های انفجار از پایگاه‌هوایی بود نه فرودگاه!",
       "is_seismic": false,
       "last_edit_timestamp": 1798762309.0
+    },
+    "VahidOnline_79639": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1767,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 هانا برنت، خبرنگار شبکه نیوزنیشن، در پی انتشار گزارش‌هایی درباره شنیده شدن صدای انفجار در ایران، به نقل از یک منبع در فرماندهی مرکزی ارتش آمریکا (سنتکام) نوشت: «خبر جعلی است. هیچ حمله‌ای از سوی آمریکا صورت نگرفته است.» HannahBrandt_TV پیش‌تر استانداری هرمزگان  گزارش‌هایی منتشرشده در شبکه‌های اجتماعی درباره حمله به فرودگاه بندرعباس را تکذیب کرده بود.\n\n📝 <a href=\"https://t.me/VahidOnline/79639\">@VahidOnline</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1767,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 هانا برنت، خبرنگار شبکه نیوزنیشن، در پی انتشار گزارش‌هایی درباره شنیده شدن صدای انفجار در ایران، به نقل از یک منبع در فرماندهی مرکزی ارتش آمریکا (سنتکام) نوشت: «خبر جعلی است. هیچ حمله‌ای از سوی آمریکا صورت نگرفته است.» HannahBrandt_TV پیش‌تر استانداری هرمزگان  گزارش‌هایی منتشرشده در شبکه‌های اجتماعی درباره حمله به فرودگاه بندرعباس را تکذیب کرده بود.\n\n📝 <a href=\"https://t.me/VahidOnline/79639\">@VahidOnline</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "VahidOnline",
+          "msg_id": 79639,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "هانا برنت، خبرنگار شبکه نیوزنیشن، در پی انتشار گزارش‌هایی درباره شنیده شدن صدای انفجار در ایران، به نقل از یک منبع در فرماندهی مرکزی ارتش آمریکا (سنتکام) نوشت: «خبر جعلی است. هیچ حمله‌ای از سوی آمریکا صورت نگرفته است.»\nHannahBrandt_TV\nپیش‌تر استانداری هرمزگان  گزارش‌هایی منتشرشده در شبکه‌های اجتماعی درباره حمله به فرودگاه بندرعباس را تکذیب کرده بود.\n@VahidOnLive\n\n📡 @VahidOnline",
+          "output_text": "هانا برنت، خبرنگار شبکه نیوزنیشن، در پی انتشار گزارش‌هایی درباره شنیده شدن صدای انفجار در ایران، به نقل از یک منبع در فرماندهی مرکزی ارتش آمریکا (سنتکام) نوشت: «خبر جعلی است. هیچ حمله‌ای از سوی آمریکا صورت نگرفته است.»\nHannahBrandt_TV\nپیش‌تر استانداری هرمزگان  گزارش‌هایی منتشرشده در شبکه‌های اجتماعی درباره حمله به فرودگاه بندرعباس را تکذیب کرده بود.\n@VahidOnLive\n\n📡 @VahidOnline",
+          "last_edit_timestamp": 1798764084.8551981
+        }
+      ],
+      "active_text_source": "VahidOnline_79639",
+      "sent_timestamp": 1798764085.2449644,
+      "source_node": "VahidOnline",
+      "msg_id": 79639,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "هانا برنت، خبرنگار شبکه نیوزنیشن، در پی انتشار گزارش‌هایی درباره شنیده شدن صدای انفجار در ایران، به نقل از یک منبع در فرماندهی مرکزی ارتش آمریکا (سنتکام) نوشت: «خبر جعلی است. هیچ حمله‌ای از سوی آمریکا صورت نگرفته است.»\nHannahBrandt_TV\nپیش‌تر استانداری هرمزگان  گزارش‌هایی منتشرشده در شبکه‌های اجتماعی درباره حمله به فرودگاه بندرعباس را تکذیب کرده بود.\n@VahidOnLive\n\n📡 @VahidOnline",
+      "output_text": "هانا برنت، خبرنگار شبکه نیوزنیشن، در پی انتشار گزارش‌هایی درباره شنیده شدن صدای انفجار در ایران، به نقل از یک منبع در فرماندهی مرکزی ارتش آمریکا (سنتکام) نوشت: «خبر جعلی است. هیچ حمله‌ای از سوی آمریکا صورت نگرفته است.»\nHannahBrandt_TV\nپیش‌تر استانداری هرمزگان  گزارش‌هایی منتشرشده در شبکه‌های اجتماعی درباره حمله به فرودگاه بندرعباس را تکذیب کرده بود.\n@VahidOnLive\n\n📡 @VahidOnline",
+      "is_seismic": false
     }
   },
   "pending_translations": {},
-  "updated_at": "2027-01-01T00:21:57.026023+00:00"
+  "updated_at": "2027-01-01T00:48:24.137858+00:00"
 }
