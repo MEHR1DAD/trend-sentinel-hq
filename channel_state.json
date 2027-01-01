@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31468,
-      "last_read_time": "2027-01-01 18:50:02 UTC"
+      "last_read_id": 31470,
+      "last_read_time": "2027-01-01 19:44:06 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11217,
-      "last_read_time": "2027-01-01 19:05:53 UTC"
+      "last_read_id": 11218,
+      "last_read_time": "2027-01-01 19:45:08 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79647,
@@ -30,7 +30,42 @@
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798806954.1508427
   },
-  "sent_alerts_map": {},
+  "sent_alerts_map": {
+    "Ali_bk_8_11218": {
+      "target_channel": "@DidehbanEghtesad",
+      "bot_msg_id": 206,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 نیروی دریایی بریتانیا از هدف قرار گرفتن یک نفتکش در تنگه هرمز در همین لحظه خبر داد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/11218\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidehbanEghtesad",
+          "bot_msg_id": 206,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 نیروی دریایی بریتانیا از هدف قرار گرفتن یک نفتکش در تنگه هرمز در همین لحظه خبر داد.\n\n📷 <a href=\"https://t.me/Ali_bk_8/11218\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11218,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "نیروی دریایی بریتانیا از هدف قرار گرفتن یک نفتکش در تنگه هرمز در همین لحظه خبر داد.\n\nThe British Navy announces that an oil tanker has been targeted in the Strait of Hormuz just now.",
+          "output_text": "نیروی دریایی بریتانیا از هدف قرار گرفتن یک نفتکش در تنگه هرمز در همین لحظه خبر داد.",
+          "last_edit_timestamp": 1798832773.0631292
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11218",
+      "sent_timestamp": 1798832773.6363285,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11218,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "نیروی دریایی بریتانیا از هدف قرار گرفتن یک نفتکش در تنگه هرمز در همین لحظه خبر داد.\n\nThe British Navy announces that an oil tanker has been targeted in the Strait of Hormuz just now.",
+      "output_text": "نیروی دریایی بریتانیا از هدف قرار گرفتن یک نفتکش در تنگه هرمز در همین لحظه خبر داد.",
+      "is_seismic": false
+    }
+  },
   "pending_translations": {},
-  "updated_at": "2027-01-01T19:26:46.521710+00:00"
+  "updated_at": "2027-01-01T19:53:13.725221+00:00"
 }
