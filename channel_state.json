@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31429,
-      "last_read_time": "2027-01-01 11:01:44 UTC"
+      "last_read_id": 31431,
+      "last_read_time": "2027-01-01 11:21:50 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11193,
-      "last_read_time": "2027-01-01 11:07:48 UTC"
+      "last_read_id": 11195,
+      "last_read_time": "2027-01-01 11:16:44 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79640,
@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798512126.8274026
   },
-  "sent_alerts_map": {
-    "Ali_bk_8_11192": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1774,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 سپاه پاسداران اعلام کرد دو نفتکش غول‌پیکر در تنگه هرمز پس از برخورد با مین‌های دریایی دچار انفجار شدند.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11192\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1774,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 سپاه پاسداران اعلام کرد دو نفتکش غول‌پیکر در تنگه هرمز پس از برخورد با مین‌های دریایی دچار انفجار شدند.\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11192\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11192,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "سپاه پاسداران اعلام کرد دو نفتکش غول‌پیکر در تنگه هرمز پس از برخورد با مین‌های دریایی دچار انفجار شدند.\n\nThe IRGC announces that two giant oil tankers exploded in the Strait of Hormuz after striking naval mines.",
-          "output_text": "سپاه پاسداران اعلام کرد دو نفتکش غول‌پیکر در تنگه هرمز پس از برخورد با مین‌های دریایی دچار انفجار شدند.",
-          "last_edit_timestamp": 1798799167.205129
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11192",
-      "sent_timestamp": 1798799167.6892107,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11192,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "سپاه پاسداران اعلام کرد دو نفتکش غول‌پیکر در تنگه هرمز پس از برخورد با مین‌های دریایی دچار انفجار شدند.\n\nThe IRGC announces that two giant oil tankers exploded in the Strait of Hormuz after striking naval mines.",
-      "output_text": "سپاه پاسداران اعلام کرد دو نفتکش غول‌پیکر در تنگه هرمز پس از برخورد با مین‌های دریایی دچار انفجار شدند.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798799137.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2027-01-01T11:09:12.697732+00:00"
+  "updated_at": "2027-01-01T11:35:39.085705+00:00"
 }
