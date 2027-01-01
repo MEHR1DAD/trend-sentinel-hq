@@ -9,8 +9,8 @@
       "last_read_time": "2027-01-01 00:17:19 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79639,
-      "last_read_time": "2027-01-01 00:41:04 UTC"
+      "last_read_id": 79640,
+      "last_read_time": "2027-01-01 02:28:53 UTC"
     },
     "iliaen": {
       "last_read_id": 4761,
@@ -30,43 +30,7 @@
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798512126.8274026
   },
-  "sent_alerts_map": {
-    "withyashar_31393": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1768,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 رعد و برق های‌ بوشهر که رسانه‌ها انفجار‌ اعلام کردند\n\n🎥 <a href=\"https://t.me/withyashar/31393\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1768,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 رعد و برق های‌ بوشهر که رسانه‌ها انفجار‌ اعلام کردند\n\n🎥 <a href=\"https://t.me/withyashar/31393\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 31393,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "رعد و برق های‌ بوشهر که رسانه‌ها انفجار‌ اعلام کردند\n@WarRoom",
-          "output_text": "رعد و برق های‌ بوشهر که رسانه‌ها انفجار‌ اعلام کردند\n@WarRoom",
-          "last_edit_timestamp": 1798766333.0
-        }
-      ],
-      "active_text_source": "withyashar_31393",
-      "sent_timestamp": 1798766323.0923033,
-      "source_node": "withyashar",
-      "msg_id": 31393,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "رعد و برق های‌ بوشهر که رسانه‌ها انفجار‌ اعلام کردند\n@WarRoom",
-      "output_text": "رعد و برق های‌ بوشهر که رسانه‌ها انفجار‌ اعلام کردند\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798766333.0
-    }
-  },
+  "sent_alerts_map": {},
   "pending_translations": {},
-  "updated_at": "2027-01-01T02:07:34.367292+00:00"
+  "updated_at": "2027-01-01T02:33:58.740081+00:00"
 }
