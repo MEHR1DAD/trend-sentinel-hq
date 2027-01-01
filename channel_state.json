@@ -31,76 +31,6 @@
     "@DidebanEterazat": 1798512126.8274026
   },
   "sent_alerts_map": {
-    "Ali_bk_8_11184": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1765,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 یک مقام آمریکایی حمله هوایی آمریکا به ایران را تکذیب کرد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/11184\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1765,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 یک مقام آمریکایی حمله هوایی آمریکا به ایران را تکذیب کرد.\n\n📝 <a href=\"https://t.me/Ali_bk_8/11184\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11184,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "یک مقام آمریکایی حمله هوایی آمریکا به ایران را تکذیب کرد.\n\nA US official denies that the United States has carried out airstrikes on Iran.",
-          "output_text": "یک مقام آمریکایی حمله هوایی آمریکا به ایران را تکذیب کرد.",
-          "last_edit_timestamp": 1798761978.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11184",
-      "sent_timestamp": 1798761971.127613,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11184,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "یک مقام آمریکایی حمله هوایی آمریکا به ایران را تکذیب کرد.\n\nA US official denies that the United States has carried out airstrikes on Iran.",
-      "output_text": "یک مقام آمریکایی حمله هوایی آمریکا به ایران را تکذیب کرد.",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798761978.0
-    },
-    "withyashar_31384": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1766,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 استانداری هرمزگان اصابت به فرودگاه بندرعباس را تکذیب کرد و در اطلاعیه‌ای اعلام کرد که اخبار منتشرشده در این خصوص صحت ندارد و از مردم خواست ضمن حفظ آرامش، اخبار را صرفاً از منابع رسمی دنبال کنند.\n\nیاشار : گزارش های انفجار از پایگاه‌هوایی بود نه فرودگاه!\n\n📝 <a href=\"https://t.me/withyashar/31384\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1766,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 استانداری هرمزگان اصابت به فرودگاه بندرعباس را تکذیب کرد و در اطلاعیه‌ای اعلام کرد که اخبار منتشرشده در این خصوص صحت ندارد و از مردم خواست ضمن حفظ آرامش، اخبار را صرفاً از منابع رسمی دنبال کنند.\n\nیاشار : گزارش های انفجار از پایگاه‌هوایی بود نه فرودگاه!\n\n📝 <a href=\"https://t.me/withyashar/31384\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 31384,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "استانداری هرمزگان اصابت به فرودگاه بندرعباس را تکذیب کرد و در اطلاعیه‌ای اعلام کرد که اخبار منتشرشده در این خصوص صحت ندارد و از مردم خواست ضمن حفظ آرامش، اخبار را صرفاً از منابع رسمی دنبال کنند.\n@WarRoom\nیاشار : گزارش های انفجار از پایگاه‌هوایی بود نه فرودگاه!",
-          "output_text": "استانداری هرمزگان اصابت به فرودگاه بندرعباس را تکذیب کرد و در اطلاعیه‌ای اعلام کرد که اخبار منتشرشده در این خصوص صحت ندارد و از مردم خواست ضمن حفظ آرامش، اخبار را صرفاً از منابع رسمی دنبال کنند.\n@WarRoom\nیاشار : گزارش های انفجار از پایگاه‌هوایی بود نه فرودگاه!",
-          "last_edit_timestamp": 1798762317.4825962
-        }
-      ],
-      "active_text_source": "withyashar_31384",
-      "sent_timestamp": 1798762318.104702,
-      "source_node": "withyashar",
-      "msg_id": 31384,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "استانداری هرمزگان اصابت به فرودگاه بندرعباس را تکذیب کرد و در اطلاعیه‌ای اعلام کرد که اخبار منتشرشده در این خصوص صحت ندارد و از مردم خواست ضمن حفظ آرامش، اخبار را صرفاً از منابع رسمی دنبال کنند.\n@WarRoom\nیاشار : گزارش های انفجار از پایگاه‌هوایی بود نه فرودگاه!",
-      "output_text": "استانداری هرمزگان اصابت به فرودگاه بندرعباس را تکذیب کرد و در اطلاعیه‌ای اعلام کرد که اخبار منتشرشده در این خصوص صحت ندارد و از مردم خواست ضمن حفظ آرامش، اخبار را صرفاً از منابع رسمی دنبال کنند.\n@WarRoom\nیاشار : گزارش های انفجار از پایگاه‌هوایی بود نه فرودگاه!",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798762309.0
-    },
     "VahidOnline_79639": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1767,
@@ -137,5 +67,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2027-01-01T00:48:24.137858+00:00"
+  "updated_at": "2027-01-01T01:14:46.711371+00:00"
 }
