@@ -1,20 +1,20 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31523,
-      "last_read_time": "2027-01-01 22:57:19 UTC"
+      "last_read_id": 31542,
+      "last_read_time": "2027-01-01 23:24:39 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11305,
-      "last_read_time": "2027-01-01 22:56:36 UTC"
+      "last_read_id": 11339,
+      "last_read_time": "2027-01-01 23:21:53 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79665,
-      "last_read_time": "2027-01-01 22:53:17 UTC"
+      "last_read_id": 79673,
+      "last_read_time": "2027-01-01 23:24:21 UTC"
     },
     "iliaen": {
-      "last_read_id": 4767,
-      "last_read_time": "2027-01-01 22:42:57 UTC"
+      "last_read_id": 4780,
+      "last_read_time": "2027-01-01 23:22:35 UTC"
     },
     "netblocks": {
       "last_read_id": 1595,
@@ -26,151 +26,11 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1798843393.20847,
+    "@DidebanJang": 1798845326.7354324,
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798806954.1508427
   },
   "sent_alerts_map": {
-    "withyashar_31488": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1784,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 مشهد میگن صدای انفجار میاد ، من دیدبان قدیمی‌ندارم مشهدهمه جدیدن\n\n📝 <a href=\"https://t.me/withyashar/31488\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1784,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 مشهد میگن صدای انفجار میاد ، من دیدبان قدیمی‌ندارم مشهدهمه جدیدن\n\n📝 <a href=\"https://t.me/withyashar/31488\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 31488,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "مشهد میگن صدای انفجار میاد ، من دیدبان قدیمی‌ندارم مشهدهمه جدیدن\n@WarRoom",
-          "output_text": "مشهد میگن صدای انفجار میاد ، من دیدبان قدیمی‌ندارم مشهدهمه جدیدن\n@WarRoom",
-          "last_edit_timestamp": 1798841117.9502318
-        }
-      ],
-      "active_text_source": "withyashar_31488",
-      "sent_timestamp": 1798841118.6450727,
-      "source_node": "withyashar",
-      "msg_id": 31488,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "مشهد میگن صدای انفجار میاد ، من دیدبان قدیمی‌ندارم مشهدهمه جدیدن\n@WarRoom",
-      "output_text": "مشهد میگن صدای انفجار میاد ، من دیدبان قدیمی‌ندارم مشهدهمه جدیدن\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798841106.0
-    },
-    "VahidOnline_79651": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1785,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 پیام‌های دریافتی:\n\nالان 1.23 مشهد دو صدای انفجار شدید خونه لرزید\n\nدرود وحید جان یه چیزی مثل صدای جنگنده یا موشک از آسمون نیشابور شنیده شد صدا خیلی بلند بود مردم همه بیدار شدن\n\nمشهد صدا انفجار اومد سمت راه آهن چند تا\n\nمشهد الان دوتا صدای انفجار اومد 1:34\n\nمشهد صدای انفجار شدید\n\nمشهد الان صدا انفجار اومد\n\nمشهد ۲ تا صدا شبیه انفجار یا بمب و‌صدای جنگنده ساعت ۱:۵۰\n\nهمین الان صدای انفجار اومد مشهد فک کنم دو یا سه تا پشت هم بود\n\nساعت ۱:۳۲ بامداد صدای چند انفجار بلند از مشهد\n\nالان از مشهد پیام میدم ، سه تا صدای انفجار اومد و موجش خونه ی ما را لرزاند . ما میدان سعدی هستیم و از سمت شرق صدا اومد\n\nمشهد چندین صدای انفجار شنیده شد\n\nحوالی ساعت ۱:۳۰ دقیقه سمت مرکز شهر مشهد چند تا صدای مشابه انفجار پشت سرهم شنیده شد نمیدونم صدای پدافند بود یا انفجار، ولی هرچی بود صدای عادی نبود\n\nسلام مشهد دوتا صدای خیلی عجیب اومد اصلا شبی قبلیا نبوده\n\nسلام وحید جان مشهد ۳ بار انفجار مهیب الان مثل بمب بود\n\nهمین الان حدود یکی دو دقیقه پیش صدای جنگنده و موشک بالاسر مشهد سمت راه آهن شنیده شد ۲ تا هم بود\n\nآپدیت: خبرگزاری فارس و تسنیم: 🔴 شنیده‌شدن صدای انفجار در مشهد 🔹دقایقی پیش صدای ۳ انفجار در مشهد شنیده شد. 🔹هنوز ماهیت و محل دقیق این انفجارها مشخص نیست. اخبار تکمیلی متعاقبا اعلام می‌شود.\n\n📝 <a href=\"https://t.me/VahidOnline/79651\">@VahidOnline</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1785,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 پیام‌های دریافتی:\n\nالان 1.23 مشهد دو صدای انفجار شدید خونه لرزید\n\nدرود وحید جان یه چیزی مثل صدای جنگنده یا موشک از آسمون نیشابور شنیده شد صدا خیلی بلند بود مردم همه بیدار شدن\n\nمشهد صدا انفجار اومد سمت راه آهن چند تا\n\nمشهد الان دوتا صدای انفجار اومد 1:34\n\nمشهد صدای انفجار شدید\n\nمشهد الان صدا انفجار اومد\n\nمشهد ۲ تا صدا شبیه انفجار یا بمب و‌صدای جنگنده ساعت ۱:۵۰\n\nهمین الان صدای انفجار اومد مشهد فک کنم دو یا سه تا پشت هم بود\n\nساعت ۱:۳۲ بامداد صدای چند انفجار بلند از مشهد\n\nالان از مشهد پیام میدم ، سه تا صدای انفجار اومد و موجش خونه ی ما را لرزاند . ما میدان سعدی هستیم و از سمت شرق صدا اومد\n\nمشهد چندین صدای انفجار شنیده شد\n\nحوالی ساعت ۱:۳۰ دقیقه سمت مرکز شهر مشهد چند تا صدای مشابه انفجار پشت سرهم شنیده شد نمیدونم صدای پدافند بود یا انفجار، ولی هرچی بود صدای عادی نبود\n\nسلام مشهد دوتا صدای خیلی عجیب اومد اصلا شبی قبلیا نبوده\n\nسلام وحید جان مشهد ۳ بار انفجار مهیب الان مثل بمب بود\n\nهمین الان حدود یکی دو دقیقه پیش صدای جنگنده و موشک بالاسر مشهد سمت راه آهن شنیده شد ۲ تا هم بود\n\nآپدیت: خبرگزاری فارس و تسنیم: 🔴 شنیده‌شدن صدای انفجار در مشهد 🔹دقایقی پیش صدای ۳ انفجار در مشهد شنیده شد. 🔹هنوز ماهیت و محل دقیق این انفجارها مشخص نیست. اخبار تکمیلی متعاقبا اعلام می‌شود.\n\n📝 <a href=\"https://t.me/VahidOnline/79651\">@VahidOnline</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "VahidOnline",
-          "msg_id": 79651,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "پیام‌های دریافتی:\n\nالان 1.23 مشهد دو صدای انفجار شدید خونه لرزید\n\n\nدرود وحید جان یه چیزی مثل صدای جنگنده یا موشک از آسمون نیشابور شنیده شد صدا خیلی بلند بود مردم همه بیدار شدن\n\nمشهد صدا انفجار اومد سمت راه آهن\nچند تا\n\nمشهد الان دوتا صدای انفجار اومد 1:34\n\nمشهد صدای انفجار شدید\n\n\nمشهد الان صدا انفجار اومد\n\nمشهد ۲ تا صدا شبیه انفجار یا بمب و‌صدای جنگنده \nساعت ۱:۵۰\n\nهمین الان صدای انفجار اومد مشهد فک کنم \nدو یا سه تا پشت هم بود\n\nساعت ۱:۳۲ بامداد\nصدای چند انفجار بلند از مشهد\n\nالان از مشهد پیام میدم ، سه تا صدای انفجار اومد و موجش خونه ی ما را لرزاند . ما میدان سعدی هستیم و از سمت شرق صدا اومد\n\n\nمشهد چندین صدای انفجار شنیده شد\n\n\nحوالی ساعت ۱:۳۰ دقیقه سمت مرکز شهر مشهد چند تا صدای مشابه انفجار پشت سرهم شنیده شد\nنمیدونم صدای پدافند بود یا انفجار، ولی هرچی بود صدای عادی نبود\n\n\nسلام مشهد دوتا صدای خیلی عجیب اومد اصلا شبی قبلیا نبوده\n\nسلام وحید جان مشهد ۳ بار انفجار مهیب الان مثل بمب بود\n\nهمین الان حدود یکی دو دقیقه پیش صدای جنگنده و موشک بالاسر مشهد سمت راه آهن شنیده شد\n۲ تا هم بود\n\nآپدیت:\nخبرگزاری فارس و تسنیم:\n🔴 شنیده‌شدن صدای انفجار در مشهد\n🔹دقایقی پیش صدای ۳ انفجار در مشهد شنیده شد.\n🔹هنوز ماهیت و محل دقیق این انفجارها مشخص نیست. اخبار تکمیلی متعاقبا اعلام می‌شود.\n\n📡 @VahidOnline",
-          "output_text": "پیام‌های دریافتی:\n\nالان 1.23 مشهد دو صدای انفجار شدید خونه لرزید\n\n\nدرود وحید جان یه چیزی مثل صدای جنگنده یا موشک از آسمون نیشابور شنیده شد صدا خیلی بلند بود مردم همه بیدار شدن\n\nمشهد صدا انفجار اومد سمت راه آهن\nچند تا\n\nمشهد الان دوتا صدای انفجار اومد 1:34\n\nمشهد صدای انفجار شدید\n\n\nمشهد الان صدا انفجار اومد\n\nمشهد ۲ تا صدا شبیه انفجار یا بمب و‌صدای جنگنده \nساعت ۱:۵۰\n\nهمین الان صدای انفجار اومد مشهد فک کنم \nدو یا سه تا پشت هم بود\n\nساعت ۱:۳۲ بامداد\nصدای چند انفجار بلند از مشهد\n\nالان از مشهد پیام میدم ، سه تا صدای انفجار اومد و موجش خونه ی ما را لرزاند . ما میدان سعدی هستیم و از سمت شرق صدا اومد\n\n\nمشهد چندین صدای انفجار شنیده شد\n\n\nحوالی ساعت ۱:۳۰ دقیقه سمت مرکز شهر مشهد چند تا صدای مشابه انفجار پشت سرهم شنیده شد\nنمیدونم صدای پدافند بود یا انفجار، ولی هرچی بود صدای عادی نبود\n\n\nسلام مشهد دوتا صدای خیلی عجیب اومد اصلا شبی قبلیا نبوده\n\nسلام وحید جان مشهد ۳ بار انفجار مهیب الان مثل بمب بود\n\nهمین الان حدود یکی دو دقیقه پیش صدای جنگنده و موشک بالاسر مشهد سمت راه آهن شنیده شد\n۲ تا هم بود\n\nآپدیت:\nخبرگزاری فارس و تسنیم:\n🔴 شنیده‌شدن صدای انفجار در مشهد\n🔹دقایقی پیش صدای ۳ انفجار در مشهد شنیده شد.\n🔹هنوز ماهیت و محل دقیق این انفجارها مشخص نیست. اخبار تکمیلی متعاقبا اعلام می‌شود.\n\n📡 @VahidOnline",
-          "last_edit_timestamp": 1798841744.0
-        }
-      ],
-      "active_text_source": "VahidOnline_79651",
-      "sent_timestamp": 1798841251.9468968,
-      "source_node": "VahidOnline",
-      "msg_id": 79651,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "پیام‌های دریافتی:\n\nالان 1.23 مشهد دو صدای انفجار شدید خونه لرزید\n\n\nدرود وحید جان یه چیزی مثل صدای جنگنده یا موشک از آسمون نیشابور شنیده شد صدا خیلی بلند بود مردم همه بیدار شدن\n\nمشهد صدا انفجار اومد سمت راه آهن\nچند تا\n\nمشهد الان دوتا صدای انفجار اومد 1:34\n\nمشهد صدای انفجار شدید\n\n\nمشهد الان صدا انفجار اومد\n\nمشهد ۲ تا صدا شبیه انفجار یا بمب و‌صدای جنگنده \nساعت ۱:۵۰\n\nهمین الان صدای انفجار اومد مشهد فک کنم \nدو یا سه تا پشت هم بود\n\nساعت ۱:۳۲ بامداد\nصدای چند انفجار بلند از مشهد\n\nالان از مشهد پیام میدم ، سه تا صدای انفجار اومد و موجش خونه ی ما را لرزاند . ما میدان سعدی هستیم و از سمت شرق صدا اومد\n\n\nمشهد چندین صدای انفجار شنیده شد\n\n\nحوالی ساعت ۱:۳۰ دقیقه سمت مرکز شهر مشهد چند تا صدای مشابه انفجار پشت سرهم شنیده شد\nنمیدونم صدای پدافند بود یا انفجار، ولی هرچی بود صدای عادی نبود\n\n\nسلام مشهد دوتا صدای خیلی عجیب اومد اصلا شبی قبلیا نبوده\n\nسلام وحید جان مشهد ۳ بار انفجار مهیب الان مثل بمب بود\n\nهمین الان حدود یکی دو دقیقه پیش صدای جنگنده و موشک بالاسر مشهد سمت راه آهن شنیده شد\n۲ تا هم بود\n\nآپدیت:\nخبرگزاری فارس و تسنیم:\n🔴 شنیده‌شدن صدای انفجار در مشهد\n🔹دقایقی پیش صدای ۳ انفجار در مشهد شنیده شد.\n🔹هنوز ماهیت و محل دقیق این انفجارها مشخص نیست. اخبار تکمیلی متعاقبا اعلام می‌شود.\n\n📡 @VahidOnline",
-      "output_text": "پیام‌های دریافتی:\n\nالان 1.23 مشهد دو صدای انفجار شدید خونه لرزید\n\n\nدرود وحید جان یه چیزی مثل صدای جنگنده یا موشک از آسمون نیشابور شنیده شد صدا خیلی بلند بود مردم همه بیدار شدن\n\nمشهد صدا انفجار اومد سمت راه آهن\nچند تا\n\nمشهد الان دوتا صدای انفجار اومد 1:34\n\nمشهد صدای انفجار شدید\n\n\nمشهد الان صدا انفجار اومد\n\nمشهد ۲ تا صدا شبیه انفجار یا بمب و‌صدای جنگنده \nساعت ۱:۵۰\n\nهمین الان صدای انفجار اومد مشهد فک کنم \nدو یا سه تا پشت هم بود\n\nساعت ۱:۳۲ بامداد\nصدای چند انفجار بلند از مشهد\n\nالان از مشهد پیام میدم ، سه تا صدای انفجار اومد و موجش خونه ی ما را لرزاند . ما میدان سعدی هستیم و از سمت شرق صدا اومد\n\n\nمشهد چندین صدای انفجار شنیده شد\n\n\nحوالی ساعت ۱:۳۰ دقیقه سمت مرکز شهر مشهد چند تا صدای مشابه انفجار پشت سرهم شنیده شد\nنمیدونم صدای پدافند بود یا انفجار، ولی هرچی بود صدای عادی نبود\n\n\nسلام مشهد دوتا صدای خیلی عجیب اومد اصلا شبی قبلیا نبوده\n\nسلام وحید جان مشهد ۳ بار انفجار مهیب الان مثل بمب بود\n\nهمین الان حدود یکی دو دقیقه پیش صدای جنگنده و موشک بالاسر مشهد سمت راه آهن شنیده شد\n۲ تا هم بود\n\nآپدیت:\nخبرگزاری فارس و تسنیم:\n🔴 شنیده‌شدن صدای انفجار در مشهد\n🔹دقایقی پیش صدای ۳ انفجار در مشهد شنیده شد.\n🔹هنوز ماهیت و محل دقیق این انفجارها مشخص نیست. اخبار تکمیلی متعاقبا اعلام می‌شود.\n\n📡 @VahidOnline",
-      "is_seismic": true,
-      "last_edit_timestamp": 1798841744.0
-    },
-    "Ali_bk_8_11256": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1786,
-      "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 فعال شدن پدافند هوایی در شهر مقدس مشهد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11256\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1786,
-          "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 فعال شدن پدافند هوایی در شهر مقدس مشهد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11256\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11256,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "فعال شدن پدافند هوایی در شهر مقدس مشهد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAir defences activated in the holy city of Mashhad.",
-          "output_text": "فعال شدن پدافند هوایی در شهر مقدس مشهد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-          "last_edit_timestamp": 1798841318.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11256",
-      "sent_timestamp": 1798841313.4223528,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11256,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "فعال شدن پدافند هوایی در شهر مقدس مشهد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAir defences activated in the holy city of Mashhad.",
-      "output_text": "فعال شدن پدافند هوایی در شهر مقدس مشهد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798841318.0
-    },
-    "Ali_bk_8_11267": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1787,
-      "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 خبرگزاری فارس شنیده شدن صدای 3 انفجار در شهر مشهد ایران را تأیید می‌کند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11267\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1787,
-          "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 خبرگزاری فارس شنیده شدن صدای 3 انفجار در شهر مشهد ایران را تأیید می‌کند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11267\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11267,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "خبرگزاری فارس شنیده شدن صدای 3 انفجار در شهر مشهد ایران را تأیید می‌کند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nFars News Agency confirms hearing 3 explosions in the Iranian city of Mashhad.",
-          "output_text": "خبرگزاری فارس شنیده شدن صدای 3 انفجار در شهر مشهد ایران را تأیید می‌کند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-          "last_edit_timestamp": 1798841988.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11267",
-      "sent_timestamp": 1798841923.6944852,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11267,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "خبرگزاری فارس شنیده شدن صدای 3 انفجار در شهر مشهد ایران را تأیید می‌کند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nFars News Agency confirms hearing 3 explosions in the Iranian city of Mashhad.",
-      "output_text": "خبرگزاری فارس شنیده شدن صدای 3 انفجار در شهر مشهد ایران را تأیید می‌کند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798841988.0
-    },
     "iliaen_4765": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1788,
@@ -569,13 +429,13 @@
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1798,
       "status_icon": "🚨",
-      "last_formatted_text": "🚨 صدای یک انفجار در شهر نجف‌آباد ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11287\">@Ali_bk_8</a>",
+      "last_formatted_text": "🚨 صدای یک انفجار در شهر نجف‌آباد ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11331\">@Ali_bk_8</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
           "bot_msg_id": 1798,
           "status_icon": "🚨",
-          "last_formatted_text": "🚨 صدای یک انفجار در شهر نجف‌آباد ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11287\">@Ali_bk_8</a>"
+          "last_formatted_text": "🚨 صدای یک انفجار در شهر نجف‌آباد ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11331\">@Ali_bk_8</a>"
         }
       ],
       "sources": [
@@ -587,6 +447,15 @@
           "raw_text": "صدای یک انفجار در شهر نجف‌آباد ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAn explosion heard in the Iranian city of Najafabad.",
           "output_text": "صدای یک انفجار در شهر نجف‌آباد ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
           "last_edit_timestamp": 1798843393.2084675
+        },
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11331,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "انفجارهایی در شهرهای ملایر و نجف‌آباد\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nExplosions in the cities of Malayer and Najafabad.",
+          "output_text": "انفجارهایی در شهرهای ملایر و نجف‌آباد\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798845521.0
         }
       ],
       "active_text_source": "Ali_bk_8_11287",
@@ -598,7 +467,7 @@
       "raw_text": "صدای یک انفجار در شهر نجف‌آباد ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAn explosion heard in the Iranian city of Najafabad.",
       "output_text": "صدای یک انفجار در شهر نجف‌آباد ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
       "is_seismic": false,
-      "last_edit_timestamp": 1798843378.0
+      "last_edit_timestamp": 1798845521.0
     },
     "iliaen_4767": {
       "target_channel": "@DidebanJang",
@@ -742,36 +611,36 @@
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1803,
       "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 هر دقیقه صدها پیام از مناطق مختلف شهر تهران و استان تهران و البرز دریافت می‌کنم درباره شنیدن صدای انفجار.\n\nبین اون‌ها پیام‌هایی از سنندج و کرمانشاه و خرم‌آباد هم می‌بینم.\n\n📝 <a href=\"https://t.me/VahidOnline/79663\">@VahidOnline</a>",
+      "last_formatted_text": "🚨🔕 هر دقیقه صدها پیام از مناطق مختلف شهر تهران و استان تهران و البرز دریافت می‌کنم درباره شنیدن صدای انفجار.\n\nبین اون‌ها پیام‌هایی از سنندج و کرمانشاه و خرم‌آباد هم می‌بینم.\n\nتصویر بالا با شرح پتروشیمی سنندج پخش شده\n\n📷 <a href=\"https://t.me/VahidOnline/79663\">@VahidOnline</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
           "bot_msg_id": 1803,
           "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 هر دقیقه صدها پیام از مناطق مختلف شهر تهران و استان تهران و البرز دریافت می‌کنم درباره شنیدن صدای انفجار.\n\nبین اون‌ها پیام‌هایی از سنندج و کرمانشاه و خرم‌آباد هم می‌بینم.\n\n📝 <a href=\"https://t.me/VahidOnline/79663\">@VahidOnline</a>"
+          "last_formatted_text": "🚨🔕 هر دقیقه صدها پیام از مناطق مختلف شهر تهران و استان تهران و البرز دریافت می‌کنم درباره شنیدن صدای انفجار.\n\nبین اون‌ها پیام‌هایی از سنندج و کرمانشاه و خرم‌آباد هم می‌بینم.\n\nتصویر بالا با شرح پتروشیمی سنندج پخش شده\n\n📷 <a href=\"https://t.me/VahidOnline/79663\">@VahidOnline</a>"
         }
       ],
       "sources": [
         {
           "source_node": "VahidOnline",
           "msg_id": 79663,
-          "media_icons": "📝",
+          "media_icons": "📷",
           "grouped_id": null,
-          "raw_text": "هر دقیقه صدها پیام از مناطق مختلف شهر تهران و استان تهران و البرز دریافت می‌کنم درباره شنیدن صدای انفجار.\n\nبین اون‌ها پیام‌هایی از سنندج و کرمانشاه و خرم‌آباد هم می‌بینم.",
-          "output_text": "هر دقیقه صدها پیام از مناطق مختلف شهر تهران و استان تهران و البرز دریافت می‌کنم درباره شنیدن صدای انفجار.\n\nبین اون‌ها پیام‌هایی از سنندج و کرمانشاه و خرم‌آباد هم می‌بینم.",
-          "last_edit_timestamp": 1798843664.0
+          "raw_text": "هر دقیقه صدها پیام از مناطق مختلف شهر تهران و استان تهران و البرز دریافت می‌کنم درباره شنیدن صدای انفجار.\n\nبین اون‌ها پیام‌هایی از سنندج و کرمانشاه و خرم‌آباد هم می‌بینم.\n\nتصویر بالا با شرح پتروشیمی سنندج پخش شده",
+          "output_text": "هر دقیقه صدها پیام از مناطق مختلف شهر تهران و استان تهران و البرز دریافت می‌کنم درباره شنیدن صدای انفجار.\n\nبین اون‌ها پیام‌هایی از سنندج و کرمانشاه و خرم‌آباد هم می‌بینم.\n\nتصویر بالا با شرح پتروشیمی سنندج پخش شده",
+          "last_edit_timestamp": 1798844918.0
         }
       ],
       "active_text_source": "VahidOnline_79663",
       "sent_timestamp": 1798843609.5738263,
       "source_node": "VahidOnline",
       "msg_id": 79663,
-      "media_icons": "📝",
+      "media_icons": "📷",
       "grouped_id": null,
-      "raw_text": "هر دقیقه صدها پیام از مناطق مختلف شهر تهران و استان تهران و البرز دریافت می‌کنم درباره شنیدن صدای انفجار.\n\nبین اون‌ها پیام‌هایی از سنندج و کرمانشاه و خرم‌آباد هم می‌بینم.",
-      "output_text": "هر دقیقه صدها پیام از مناطق مختلف شهر تهران و استان تهران و البرز دریافت می‌کنم درباره شنیدن صدای انفجار.\n\nبین اون‌ها پیام‌هایی از سنندج و کرمانشاه و خرم‌آباد هم می‌بینم.",
+      "raw_text": "هر دقیقه صدها پیام از مناطق مختلف شهر تهران و استان تهران و البرز دریافت می‌کنم درباره شنیدن صدای انفجار.\n\nبین اون‌ها پیام‌هایی از سنندج و کرمانشاه و خرم‌آباد هم می‌بینم.\n\nتصویر بالا با شرح پتروشیمی سنندج پخش شده",
+      "output_text": "هر دقیقه صدها پیام از مناطق مختلف شهر تهران و استان تهران و البرز دریافت می‌کنم درباره شنیدن صدای انفجار.\n\nبین اون‌ها پیام‌هایی از سنندج و کرمانشاه و خرم‌آباد هم می‌بینم.\n\nتصویر بالا با شرح پتروشیمی سنندج پخش شده",
       "is_seismic": false,
-      "last_edit_timestamp": 1798843664.0
+      "last_edit_timestamp": 1798844918.0
     },
     "Ali_bk_8_11292": {
       "target_channel": "@DidebanJang",
@@ -1038,7 +907,7 @@
           "grouped_id": null,
           "raw_text": "منابع عربی نوشته‌اند که موشک‌هایی از کویت و عراق به سمت ایران شلیک شده است. \n@WarRoom",
           "output_text": "منابع عربی نوشته‌اند که موشک‌هایی از کویت و عراق به سمت ایران شلیک شده است. \n@WarRoom",
-          "last_edit_timestamp": 1798844104.0
+          "last_edit_timestamp": 1798844328.0
         }
       ],
       "active_text_source": "withyashar_31521",
@@ -1050,9 +919,853 @@
       "raw_text": "منابع عربی نوشته‌اند که موشک‌هایی از کویت و عراق به سمت ایران شلیک شده است. \n@WarRoom",
       "output_text": "منابع عربی نوشته‌اند که موشک‌هایی از کویت و عراق به سمت ایران شلیک شده است. \n@WarRoom",
       "is_seismic": false,
-      "last_edit_timestamp": 1798844104.0
+      "last_edit_timestamp": 1798844328.0
+    },
+    "iliaen_4768": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1812,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 ساعت ۰۲:۱۵ صبح شنبه؛ چند انفجار در اصفهان، سنندج، اهواز، دزفول و رودهن شنیده شد.\n\n📝 <a href=\"https://t.me/iliaen/4768\">@iliaen</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1812,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 ساعت ۰۲:۱۵ صبح شنبه؛ چند انفجار در اصفهان، سنندج، اهواز، دزفول و رودهن شنیده شد.\n\n📝 <a href=\"https://t.me/iliaen/4768\">@iliaen</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "iliaen",
+          "msg_id": 4768,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "ساعت ۰۲:۱۵ صبح شنبه؛ چند انفجار در اصفهان، سنندج، اهواز، دزفول و رودهن شنیده شد.\n\n@iliaen",
+          "output_text": "ساعت ۰۲:۱۵ صبح شنبه؛ چند انفجار در اصفهان، سنندج، اهواز، دزفول و رودهن شنیده شد.\n\n@iliaen",
+          "last_edit_timestamp": 1798844333.7843046
+        }
+      ],
+      "active_text_source": "iliaen_4768",
+      "sent_timestamp": 1798844334.2759879,
+      "source_node": "iliaen",
+      "msg_id": 4768,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "ساعت ۰۲:۱۵ صبح شنبه؛ چند انفجار در اصفهان، سنندج، اهواز، دزفول و رودهن شنیده شد.\n\n@iliaen",
+      "output_text": "ساعت ۰۲:۱۵ صبح شنبه؛ چند انفجار در اصفهان، سنندج، اهواز، دزفول و رودهن شنیده شد.\n\n@iliaen",
+      "is_seismic": false
+    },
+    "iliaen_4769": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1813,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 ساعت ۰۲:۲۵ صبح شنبه؛ صدای انفجار در بندرعباس شنیده شد.\n\n📝 <a href=\"https://t.me/iliaen/4769\">@iliaen</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1813,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 ساعت ۰۲:۲۵ صبح شنبه؛ صدای انفجار در بندرعباس شنیده شد.\n\n📝 <a href=\"https://t.me/iliaen/4769\">@iliaen</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "iliaen",
+          "msg_id": 4769,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "ساعت ۰۲:۲۵ صبح شنبه؛ صدای انفجار در بندرعباس شنیده شد.\n\n@iliaen",
+          "output_text": "ساعت ۰۲:۲۵ صبح شنبه؛ صدای انفجار در بندرعباس شنیده شد.\n\n@iliaen",
+          "last_edit_timestamp": 1798844334.4164622
+        }
+      ],
+      "active_text_source": "iliaen_4769",
+      "sent_timestamp": 1798844334.9640498,
+      "source_node": "iliaen",
+      "msg_id": 4769,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "ساعت ۰۲:۲۵ صبح شنبه؛ صدای انفجار در بندرعباس شنیده شد.\n\n@iliaen",
+      "output_text": "ساعت ۰۲:۲۵ صبح شنبه؛ صدای انفجار در بندرعباس شنیده شد.\n\n@iliaen",
+      "is_seismic": false
+    },
+    "Ali_bk_8_11306": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1814,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 منابع ما در بحرین:\n\nدقایقی پیش موشک‌هایی از خاک بحرین به سمت ایران شلیک شدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11310\">@Ali_bk_8</a>\n📝 <a href=\"https://t.me/iliaen/4770\">@iliaen</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1814,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 منابع ما در بحرین:\n\nدقایقی پیش موشک‌هایی از خاک بحرین به سمت ایران شلیک شدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11310\">@Ali_bk_8</a>\n📝 <a href=\"https://t.me/iliaen/4770\">@iliaen</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11306,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "منابع ما در بحرین:\n\nدقایقی پیش موشک‌هایی از خاک بحرین به سمت ایران شلیک شدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nOur sources in Bahrain:\n\nMissiles were launched from Bahraini territory a short while ago towards Iran.",
+          "output_text": "منابع ما در بحرین:\n\nدقایقی پیش موشک‌هایی از خاک بحرین به سمت ایران شلیک شدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798844389.8893895
+        },
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11310,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "موشک‌های آمریکایی از بحرین به سمت ایران.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nUS missiles from Bahrain towards Iran.",
+          "output_text": "موشک‌های آمریکایی از بحرین به سمت ایران.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798844507.0
+        },
+        {
+          "source_node": "iliaen",
+          "msg_id": 4770,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "جمهوری اسلامی درحال شلیک موشک از پایگاه کرمانشاه و همدان به سمت اسرائیل است.\n\n@iliaen",
+          "output_text": "جمهوری اسلامی درحال شلیک موشک از پایگاه کرمانشاه و همدان به سمت اسرائیل است.\n\n@iliaen",
+          "last_edit_timestamp": 1798844489.9897337
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11306",
+      "sent_timestamp": 1798844390.381625,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11306,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "منابع ما در بحرین:\n\nدقایقی پیش موشک‌هایی از خاک بحرین به سمت ایران شلیک شدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nOur sources in Bahrain:\n\nMissiles were launched from Bahraini territory a short while ago towards Iran.",
+      "output_text": "منابع ما در بحرین:\n\nدقایقی پیش موشک‌هایی از خاک بحرین به سمت ایران شلیک شدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798844507.0
+    },
+    "VahidOnline_79666": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1815,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 دوباره کلی پیام با این مضمون:\n\nصدای انفجار بندرعباس ‌۰۲:۲۷ دقیقه\n\nو پیام‌هایی از تبریز و شیراز و اصفهان\n\n📝 <a href=\"https://t.me/VahidOnline/79666\">@VahidOnline</a>\n📝 <a href=\"https://t.me/iliaen/4773\">@iliaen</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1815,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 دوباره کلی پیام با این مضمون:\n\nصدای انفجار بندرعباس ‌۰۲:۲۷ دقیقه\n\nو پیام‌هایی از تبریز و شیراز و اصفهان\n\n📝 <a href=\"https://t.me/VahidOnline/79666\">@VahidOnline</a>\n📝 <a href=\"https://t.me/iliaen/4773\">@iliaen</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "VahidOnline",
+          "msg_id": 79666,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "دوباره کلی پیام با این مضمون:\n\nصدای انفجار بندرعباس ‌۰۲:۲۷ دقیقه\n\nو پیام‌هایی از تبریز و شیراز و اصفهان",
+          "output_text": "دوباره کلی پیام با این مضمون:\n\nصدای انفجار بندرعباس ‌۰۲:۲۷ دقیقه\n\nو پیام‌هایی از تبریز و شیراز و اصفهان",
+          "last_edit_timestamp": 1798845264.0
+        },
+        {
+          "source_node": "iliaen",
+          "msg_id": 4773,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "ساعت ۰۲:۳۸ صبح شنبه؛ چند انفجار در تبریز شنیده شد.\n\n@iliaen",
+          "output_text": "ساعت ۰۲:۳۸ صبح شنبه؛ چند انفجار در تبریز شنیده شد.\n\n@iliaen",
+          "last_edit_timestamp": 1798845048.7425702
+        }
+      ],
+      "active_text_source": "VahidOnline_79666",
+      "sent_timestamp": 1798844491.1527634,
+      "source_node": "VahidOnline",
+      "msg_id": 79666,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "دوباره کلی پیام با این مضمون:\n\nصدای انفجار بندرعباس ‌۰۲:۲۷ دقیقه\n\nو پیام‌هایی از تبریز و شیراز و اصفهان",
+      "output_text": "دوباره کلی پیام با این مضمون:\n\nصدای انفجار بندرعباس ‌۰۲:۲۷ دقیقه\n\nو پیام‌هایی از تبریز و شیراز و اصفهان",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798845264.0
+    },
+    "Ali_bk_8_11311": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1816,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 ده‌ها موشک صهیونیستی از آسمان سوریه به‌سوی ایران شلیک شدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11311\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1816,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 ده‌ها موشک صهیونیستی از آسمان سوریه به‌سوی ایران شلیک شدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11311\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11311,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "ده‌ها موشک صهیونیستی از آسمان سوریه به‌سوی ایران شلیک شدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nDozens of Zionist missiles heading towards Iran from Syrian airspace.",
+          "output_text": "ده‌ها موشک صهیونیستی از آسمان سوریه به‌سوی ایران شلیک شدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798844653.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11311",
+      "sent_timestamp": 1798844630.4732482,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11311,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "ده‌ها موشک صهیونیستی از آسمان سوریه به‌سوی ایران شلیک شدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nDozens of Zionist missiles heading towards Iran from Syrian airspace.",
+      "output_text": "ده‌ها موشک صهیونیستی از آسمان سوریه به‌سوی ایران شلیک شدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798844653.0
+    },
+    "withyashar_31531": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1817,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 ۳ انفجار‌ کرمانشاه 🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/31531\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1817,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 ۳ انفجار‌ کرمانشاه 🚨🚨🚨\n\n📝 <a href=\"https://t.me/withyashar/31531\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 31531,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "۳ انفجار‌ کرمانشاه\n@WarRoom 🚨🚨🚨",
+          "output_text": "۳ انفجار‌ کرمانشاه\n@WarRoom 🚨🚨🚨",
+          "last_edit_timestamp": 1798844789.0
+        }
+      ],
+      "active_text_source": "withyashar_31531",
+      "sent_timestamp": 1798844750.3171237,
+      "source_node": "withyashar",
+      "msg_id": 31531,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "۳ انفجار‌ کرمانشاه\n@WarRoom 🚨🚨🚨",
+      "output_text": "۳ انفجار‌ کرمانشاه\n@WarRoom 🚨🚨🚨",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798844789.0
+    },
+    "iliaen_4771": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1818,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 موج پیام‌ها از شیراز درباره شنیده شدن دو صدای انفجار از ساعت ۲:۴۱\n\nو پیام‌هایی از دزفول و اصفهان\n\n📝 <a href=\"https://t.me/iliaen/4771\">@iliaen</a>\n📝 <a href=\"https://t.me/VahidOnline/79668\">@VahidOnline</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1818,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 موج پیام‌ها از شیراز درباره شنیده شدن دو صدای انفجار از ساعت ۲:۴۱\n\nو پیام‌هایی از دزفول و اصفهان\n\n📝 <a href=\"https://t.me/iliaen/4771\">@iliaen</a>\n📝 <a href=\"https://t.me/VahidOnline/79668\">@VahidOnline</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "iliaen",
+          "msg_id": 4771,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "ساعت ۰۲:۳۰ صبح شنبه؛ صدای چند انفجار در اطراف شیراز شنیده شد.\n\n@iliaen",
+          "output_text": "ساعت ۰۲:۳۰ صبح شنبه؛ صدای چند انفجار در اطراف شیراز شنیده شد.\n\n@iliaen",
+          "last_edit_timestamp": 1798844767.1164157
+        },
+        {
+          "source_node": "VahidOnline",
+          "msg_id": 79668,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "موج پیام‌ها از شیراز درباره شنیده شدن دو صدای انفجار از ساعت ۲:۴۱\n\nو پیام‌هایی از دزفول و اصفهان",
+          "output_text": "موج پیام‌ها از شیراز درباره شنیده شدن دو صدای انفجار از ساعت ۲:۴۱\n\nو پیام‌هایی از دزفول و اصفهان",
+          "last_edit_timestamp": 1798845580.0
+        }
+      ],
+      "active_text_source": "VahidOnline_79668",
+      "sent_timestamp": 1798844767.6032248,
+      "source_node": "iliaen",
+      "msg_id": 4771,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "موج پیام‌ها از شیراز درباره شنیده شدن دو صدای انفجار از ساعت ۲:۴۱\n\nو پیام‌هایی از دزفول و اصفهان",
+      "output_text": "موج پیام‌ها از شیراز درباره شنیده شدن دو صدای انفجار از ساعت ۲:۴۱\n\nو پیام‌هایی از دزفول و اصفهان",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798845580.0
+    },
+    "iliaen_4772": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1819,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 ساعت ۰۲:۳۷ صبح شنبه؛ چند موشک به اطراف اسلکه سیریک برخورد کرد.\n\n📝 <a href=\"https://t.me/iliaen/4772\">@iliaen</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1819,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 ساعت ۰۲:۳۷ صبح شنبه؛ چند موشک به اطراف اسلکه سیریک برخورد کرد.\n\n📝 <a href=\"https://t.me/iliaen/4772\">@iliaen</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "iliaen",
+          "msg_id": 4772,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "ساعت ۰۲:۳۷ صبح شنبه؛ چند موشک به اطراف اسلکه سیریک برخورد کرد.\n\n@iliaen",
+          "output_text": "ساعت ۰۲:۳۷ صبح شنبه؛ چند موشک به اطراف اسلکه سیریک برخورد کرد.\n\n@iliaen",
+          "last_edit_timestamp": 1798844953.6623175
+        }
+      ],
+      "active_text_source": "iliaen_4772",
+      "sent_timestamp": 1798844954.1601894,
+      "source_node": "iliaen",
+      "msg_id": 4772,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "ساعت ۰۲:۳۷ صبح شنبه؛ چند موشک به اطراف اسلکه سیریک برخورد کرد.\n\n@iliaen",
+      "output_text": "ساعت ۰۲:۳۷ صبح شنبه؛ چند موشک به اطراف اسلکه سیریک برخورد کرد.\n\n@iliaen",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798844943.0
+    },
+    "Ali_bk_8_11318": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1820,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 صدای انفجارهایی در بندرعباس شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11318\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1820,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 صدای انفجارهایی در بندرعباس شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11318\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11318,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "صدای انفجارهایی در بندرعباس شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nExplosions heard in Bandar Abbas.",
+          "output_text": "صدای انفجارهایی در بندرعباس شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798844985.0869672
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11318",
+      "sent_timestamp": 1798844985.5957005,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11318,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "صدای انفجارهایی در بندرعباس شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nExplosions heard in Bandar Abbas.",
+      "output_text": "صدای انفجارهایی در بندرعباس شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798844961.0
+    },
+    "Ali_bk_8_11319": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1821,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 صدای انفجارهایی در سیریک ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11319\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1821,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 صدای انفجارهایی در سیریک ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11319\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11319,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "صدای انفجارهایی در سیریک ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nExplosions heard in Iran's Sirik.",
+          "output_text": "صدای انفجارهایی در سیریک ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798845047.8315325
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11319",
+      "sent_timestamp": 1798845048.5718515,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11319,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "صدای انفجارهایی در سیریک ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nExplosions heard in Iran's Sirik.",
+      "output_text": "صدای انفجارهایی در سیریک ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798845028.0
+    },
+    "VahidOnline_79667": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1822,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 آکسیوس: منابع می‌گویند اسرائیل برای ترور مجتبی خامنه‌ای، رهبر ایران، تلاش کرده است\n\nترجمه ماشین: به گفته سه منبع که در جریان این موضوع قرار گرفته‌اند، اسرائیل تلاش کرده است مجتبی خامنه‌ای، رهبر ایران، را در شهر مشهد در شمال شرق ایران ترور کند.\n\nچرا مهم است؟ این سوءقصد به معنای تشدید چشمگیر جنگ ایران است. این دومین تلاش در کمتر از یک سال برای کشتن رهبر ایران است. نخستین تلاش در آغاز جنگ به کشته شدن پدر خامنه‌ای انجامید.\n\nاین سوءقصد همچنین نشان داد که حملات آمریکا و اسرائیل به زیرساخت‌های هسته‌ای و انرژی ایران محدود نخواهد شد. axios.com\n\n📝 <a href=\"https://t.me/VahidOnline/79667\">@VahidOnline</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1822,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 آکسیوس: منابع می‌گویند اسرائیل برای ترور مجتبی خامنه‌ای، رهبر ایران، تلاش کرده است\n\nترجمه ماشین: به گفته سه منبع که در جریان این موضوع قرار گرفته‌اند، اسرائیل تلاش کرده است مجتبی خامنه‌ای، رهبر ایران، را در شهر مشهد در شمال شرق ایران ترور کند.\n\nچرا مهم است؟ این سوءقصد به معنای تشدید چشمگیر جنگ ایران است. این دومین تلاش در کمتر از یک سال برای کشتن رهبر ایران است. نخستین تلاش در آغاز جنگ به کشته شدن پدر خامنه‌ای انجامید.\n\nاین سوءقصد همچنین نشان داد که حملات آمریکا و اسرائیل به زیرساخت‌های هسته‌ای و انرژی ایران محدود نخواهد شد. axios.com\n\n📝 <a href=\"https://t.me/VahidOnline/79667\">@VahidOnline</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "VahidOnline",
+          "msg_id": 79667,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "آکسیوس: منابع می‌گویند اسرائیل برای ترور مجتبی خامنه‌ای، رهبر ایران، تلاش کرده است\n\nترجمه ماشین:\nبه گفته سه منبع که در جریان این موضوع قرار گرفته‌اند، اسرائیل تلاش کرده است مجتبی خامنه‌ای، رهبر ایران، را در شهر مشهد در شمال شرق ایران ترور کند.\n\nچرا مهم است؟\nاین سوءقصد به معنای تشدید چشمگیر جنگ ایران است. این دومین تلاش در کمتر از یک سال برای کشتن رهبر ایران است. نخستین تلاش در آغاز جنگ به کشته شدن پدر خامنه‌ای انجامید.\n\nاین سوءقصد همچنین نشان داد که حملات آمریکا و اسرائیل به زیرساخت‌های هسته‌ای و انرژی ایران محدود نخواهد شد.\naxios.com\n\n📡 @VahidOnline",
+          "output_text": "آکسیوس: منابع می‌گویند اسرائیل برای ترور مجتبی خامنه‌ای، رهبر ایران، تلاش کرده است\n\nترجمه ماشین:\nبه گفته سه منبع که در جریان این موضوع قرار گرفته‌اند، اسرائیل تلاش کرده است مجتبی خامنه‌ای، رهبر ایران، را در شهر مشهد در شمال شرق ایران ترور کند.\n\nچرا مهم است؟\nاین سوءقصد به معنای تشدید چشمگیر جنگ ایران است. این دومین تلاش در کمتر از یک سال برای کشتن رهبر ایران است. نخستین تلاش در آغاز جنگ به کشته شدن پدر خامنه‌ای انجامید.\n\nاین سوءقصد همچنین نشان داد که حملات آمریکا و اسرائیل به زیرساخت‌های هسته‌ای و انرژی ایران محدود نخواهد شد.\naxios.com\n\n📡 @VahidOnline",
+          "last_edit_timestamp": 1798845332.0
+        }
+      ],
+      "active_text_source": "VahidOnline_79667",
+      "sent_timestamp": 1798845140.6119707,
+      "source_node": "VahidOnline",
+      "msg_id": 79667,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "آکسیوس: منابع می‌گویند اسرائیل برای ترور مجتبی خامنه‌ای، رهبر ایران، تلاش کرده است\n\nترجمه ماشین:\nبه گفته سه منبع که در جریان این موضوع قرار گرفته‌اند، اسرائیل تلاش کرده است مجتبی خامنه‌ای، رهبر ایران، را در شهر مشهد در شمال شرق ایران ترور کند.\n\nچرا مهم است؟\nاین سوءقصد به معنای تشدید چشمگیر جنگ ایران است. این دومین تلاش در کمتر از یک سال برای کشتن رهبر ایران است. نخستین تلاش در آغاز جنگ به کشته شدن پدر خامنه‌ای انجامید.\n\nاین سوءقصد همچنین نشان داد که حملات آمریکا و اسرائیل به زیرساخت‌های هسته‌ای و انرژی ایران محدود نخواهد شد.\naxios.com\n\n📡 @VahidOnline",
+      "output_text": "آکسیوس: منابع می‌گویند اسرائیل برای ترور مجتبی خامنه‌ای، رهبر ایران، تلاش کرده است\n\nترجمه ماشین:\nبه گفته سه منبع که در جریان این موضوع قرار گرفته‌اند، اسرائیل تلاش کرده است مجتبی خامنه‌ای، رهبر ایران، را در شهر مشهد در شمال شرق ایران ترور کند.\n\nچرا مهم است؟\nاین سوءقصد به معنای تشدید چشمگیر جنگ ایران است. این دومین تلاش در کمتر از یک سال برای کشتن رهبر ایران است. نخستین تلاش در آغاز جنگ به کشته شدن پدر خامنه‌ای انجامید.\n\nاین سوءقصد همچنین نشان داد که حملات آمریکا و اسرائیل به زیرساخت‌های هسته‌ای و انرژی ایران محدود نخواهد شد.\naxios.com\n\n📡 @VahidOnline",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798845332.0
+    },
+    "withyashar_31535": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1823,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 تصاویری از شلیک موشک به ایران از کویت\n\n🎥 <a href=\"https://t.me/withyashar/31535\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1823,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 تصاویری از شلیک موشک به ایران از کویت\n\n🎥 <a href=\"https://t.me/withyashar/31535\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 31535,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "تصاویری از شلیک موشک به \n ایران از کویت\n@WarRoom",
+          "output_text": "تصاویری از شلیک موشک به \n ایران از کویت\n@WarRoom",
+          "last_edit_timestamp": 1798845297.0
+        }
+      ],
+      "active_text_source": "withyashar_31535",
+      "sent_timestamp": 1798845232.080727,
+      "source_node": "withyashar",
+      "msg_id": 31535,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "تصاویری از شلیک موشک به \n ایران از کویت\n@WarRoom",
+      "output_text": "تصاویری از شلیک موشک به \n ایران از کویت\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798845297.0
+    },
+    "iliaen_4775": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1824,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 ساعت ۰۲:۴۲ صبح شنبه؛ سایت موشکی کرمانشاه هدف چند موشک قرار گرفت.\n\n📝 <a href=\"https://t.me/iliaen/4775\">@iliaen</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1824,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 ساعت ۰۲:۴۲ صبح شنبه؛ سایت موشکی کرمانشاه هدف چند موشک قرار گرفت.\n\n📝 <a href=\"https://t.me/iliaen/4775\">@iliaen</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "iliaen",
+          "msg_id": 4775,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "ساعت ۰۲:۴۲ صبح شنبه؛ سایت موشکی کرمانشاه هدف چند موشک قرار گرفت.\n\n@iliaen",
+          "output_text": "ساعت ۰۲:۴۲ صبح شنبه؛ سایت موشکی کرمانشاه هدف چند موشک قرار گرفت.\n\n@iliaen",
+          "last_edit_timestamp": 1798845233.482727
+        }
+      ],
+      "active_text_source": "iliaen_4775",
+      "sent_timestamp": 1798845233.9382122,
+      "source_node": "iliaen",
+      "msg_id": 4775,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "ساعت ۰۲:۴۲ صبح شنبه؛ سایت موشکی کرمانشاه هدف چند موشک قرار گرفت.\n\n@iliaen",
+      "output_text": "ساعت ۰۲:۴۲ صبح شنبه؛ سایت موشکی کرمانشاه هدف چند موشک قرار گرفت.\n\n@iliaen",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798845222.0
+    },
+    "iliaen_4776": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1825,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 ساعت ۰۲:۴۴ صبح شنبه؛ انفجارهای دیگری در شیراز شنیده شد.\n\n📝 <a href=\"https://t.me/iliaen/4776\">@iliaen</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1825,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 ساعت ۰۲:۴۴ صبح شنبه؛ انفجارهای دیگری در شیراز شنیده شد.\n\n📝 <a href=\"https://t.me/iliaen/4776\">@iliaen</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "iliaen",
+          "msg_id": 4776,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "ساعت ۰۲:۴۴ صبح شنبه؛ انفجارهای دیگری در شیراز شنیده شد.\n\n@iliaen",
+          "output_text": "ساعت ۰۲:۴۴ صبح شنبه؛ انفجارهای دیگری در شیراز شنیده شد.\n\n@iliaen",
+          "last_edit_timestamp": 1798845326.735429
+        }
+      ],
+      "active_text_source": "iliaen_4776",
+      "sent_timestamp": 1798845327.2174003,
+      "source_node": "iliaen",
+      "msg_id": 4776,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "ساعت ۰۲:۴۴ صبح شنبه؛ انفجارهای دیگری در شیراز شنیده شد.\n\n@iliaen",
+      "output_text": "ساعت ۰۲:۴۴ صبح شنبه؛ انفجارهای دیگری در شیراز شنیده شد.\n\n@iliaen",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798845307.0
+    },
+    "Ali_bk_8_11329": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1826,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 انفجارهایی در چابهار\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11329\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1826,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 انفجارهایی در چابهار\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11329\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11329,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "انفجارهایی در چابهار\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nExplosions in Chabahar.",
+          "output_text": "انفجارهایی در چابهار\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798845423.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11329",
+      "sent_timestamp": 1798845421.0726457,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11329,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "انفجارهایی در چابهار\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nExplosions in Chabahar.",
+      "output_text": "انفجارهایی در چابهار\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798845423.0
+    },
+    "iliaen_4777": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1827,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 محل انفجارها در شیراز مرتبط با اطراف کوه دراک و همچنین صنایع الکترونیک است.\n\n📝 <a href=\"https://t.me/iliaen/4777\">@iliaen</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1827,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 محل انفجارها در شیراز مرتبط با اطراف کوه دراک و همچنین صنایع الکترونیک است.\n\n📝 <a href=\"https://t.me/iliaen/4777\">@iliaen</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "iliaen",
+          "msg_id": 4777,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "محل انفجارها در شیراز مرتبط با اطراف کوه دراک و همچنین صنایع الکترونیک است.\n\n@iliaen",
+          "output_text": "محل انفجارها در شیراز مرتبط با اطراف کوه دراک و همچنین صنایع الکترونیک است.\n\n@iliaen",
+          "last_edit_timestamp": 1798845452.435653
+        }
+      ],
+      "active_text_source": "iliaen_4777",
+      "sent_timestamp": 1798845452.9142103,
+      "source_node": "iliaen",
+      "msg_id": 4777,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "محل انفجارها در شیراز مرتبط با اطراف کوه دراک و همچنین صنایع الکترونیک است.\n\n@iliaen",
+      "output_text": "محل انفجارها در شیراز مرتبط با اطراف کوه دراک و همچنین صنایع الکترونیک است.\n\n@iliaen",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798845434.0
+    },
+    "iliaen_4778": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1828,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 ساعت ۰۲:۴۶ صبح شنبه؛ انفجارها مجدد در بندرعباس شنیده می‌شود.\n\n📝 <a href=\"https://t.me/iliaen/4778\">@iliaen</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1828,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 ساعت ۰۲:۴۶ صبح شنبه؛ انفجارها مجدد در بندرعباس شنیده می‌شود.\n\n📝 <a href=\"https://t.me/iliaen/4778\">@iliaen</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "iliaen",
+          "msg_id": 4778,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "ساعت ۰۲:۴۶ صبح شنبه؛ انفجارها مجدد در بندرعباس شنیده می‌شود.\n\n@iliaen",
+          "output_text": "ساعت ۰۲:۴۶ صبح شنبه؛ انفجارها مجدد در بندرعباس شنیده می‌شود.\n\n@iliaen",
+          "last_edit_timestamp": 1798845484.0
+        }
+      ],
+      "active_text_source": "iliaen_4778",
+      "sent_timestamp": 1798845484.1103582,
+      "source_node": "iliaen",
+      "msg_id": 4778,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "ساعت ۰۲:۴۶ صبح شنبه؛ انفجارها مجدد در بندرعباس شنیده می‌شود.\n\n@iliaen",
+      "output_text": "ساعت ۰۲:۴۶ صبح شنبه؛ انفجارها مجدد در بندرعباس شنیده می‌شود.\n\n@iliaen",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798845484.0
+    },
+    "Ali_bk_8_11330": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1829,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 صدای انفجارهایی در شیراز ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11330\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1829,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 صدای انفجارهایی در شیراز ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11330\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11330,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "صدای انفجارهایی در شیراز ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nExplosions heard in Shiraz, Iran.",
+          "output_text": "صدای انفجارهایی در شیراز ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798845519.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11330",
+      "sent_timestamp": 1798845515.675296,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11330,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "صدای انفجارهایی در شیراز ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nExplosions heard in Shiraz, Iran.",
+      "output_text": "صدای انفجارهایی در شیراز ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798845519.0
+    },
+    "iliaen_4779": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1830,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 پنت‌هاوس برج شقایق در شهرک محلاتی تهران هدف اصابت موشک قرار گرفت.\n\n📝 <a href=\"https://t.me/iliaen/4779\">@iliaen</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1830,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 پنت‌هاوس برج شقایق در شهرک محلاتی تهران هدف اصابت موشک قرار گرفت.\n\n📝 <a href=\"https://t.me/iliaen/4779\">@iliaen</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "iliaen",
+          "msg_id": 4779,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "پنت‌هاوس برج شقایق در شهرک محلاتی تهران هدف اصابت موشک قرار گرفت.\n\n@iliaen",
+          "output_text": "پنت‌هاوس برج شقایق در شهرک محلاتی تهران هدف اصابت موشک قرار گرفت.\n\n@iliaen",
+          "last_edit_timestamp": 1798845592.0
+        }
+      ],
+      "active_text_source": "iliaen_4779",
+      "sent_timestamp": 1798845590.5129917,
+      "source_node": "iliaen",
+      "msg_id": 4779,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "پنت‌هاوس برج شقایق در شهرک محلاتی تهران هدف اصابت موشک قرار گرفت.\n\n@iliaen",
+      "output_text": "پنت‌هاوس برج شقایق در شهرک محلاتی تهران هدف اصابت موشک قرار گرفت.\n\n@iliaen",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798845592.0
+    },
+    "withyashar_31538": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1831,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 ترور هدفمند یکی از ساختمان‌های شهرک زیتون تهران\n\n🎥 <a href=\"https://t.me/withyashar/31538\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1831,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 ترور هدفمند یکی از ساختمان‌های شهرک زیتون تهران\n\n🎥 <a href=\"https://t.me/withyashar/31538\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 31538,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "ترور هدفمند یکی از ساختمان‌های شهرک زیتون تهران\n@WarRoom",
+          "output_text": "ترور هدفمند یکی از ساختمان‌های شهرک زیتون تهران\n@WarRoom",
+          "last_edit_timestamp": 1798845779.0
+        }
+      ],
+      "active_text_source": "withyashar_31538",
+      "sent_timestamp": 1798845701.8127544,
+      "source_node": "withyashar",
+      "msg_id": 31538,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "ترور هدفمند یکی از ساختمان‌های شهرک زیتون تهران\n@WarRoom",
+      "output_text": "ترور هدفمند یکی از ساختمان‌های شهرک زیتون تهران\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798845779.0
+    },
+    "iliaen_4780": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1832,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 ساعت ۰۲:۵۰ صبح شنبه؛ صدای انفجارهای دیگری در دزفول و ارومیه شنیده می‌شود.\n\n📝 <a href=\"https://t.me/iliaen/4780\">@iliaen</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1832,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 ساعت ۰۲:۵۰ صبح شنبه؛ صدای انفجارهای دیگری در دزفول و ارومیه شنیده می‌شود.\n\n📝 <a href=\"https://t.me/iliaen/4780\">@iliaen</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "iliaen",
+          "msg_id": 4780,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "ساعت ۰۲:۵۰ صبح شنبه؛ صدای انفجارهای دیگری در دزفول و ارومیه شنیده می‌شود.\n\n@iliaen",
+          "output_text": "ساعت ۰۲:۵۰ صبح شنبه؛ صدای انفجارهای دیگری در دزفول و ارومیه شنیده می‌شود.\n\n@iliaen",
+          "last_edit_timestamp": 1798845763.5598183
+        }
+      ],
+      "active_text_source": "iliaen_4780",
+      "sent_timestamp": 1798845764.117493,
+      "source_node": "iliaen",
+      "msg_id": 4780,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "ساعت ۰۲:۵۰ صبح شنبه؛ صدای انفجارهای دیگری در دزفول و ارومیه شنیده می‌شود.\n\n@iliaen",
+      "output_text": "ساعت ۰۲:۵۰ صبح شنبه؛ صدای انفجارهای دیگری در دزفول و ارومیه شنیده می‌شود.\n\n@iliaen",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798845760.0
+    },
+    "VahidOnline_79669": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1833,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 تصاویر پخش شده با شرح تلاش برای ترور در تهران\n\n📷 <a href=\"https://t.me/VahidOnline/79669\">@VahidOnline</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1833,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 تصاویر پخش شده با شرح تلاش برای ترور در تهران\n\n📷 <a href=\"https://t.me/VahidOnline/79669\">@VahidOnline</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "VahidOnline",
+          "msg_id": 79669,
+          "media_icons": "📷",
+          "grouped_id": 14390766356260369,
+          "raw_text": "تصاویر پخش شده با شرح تلاش برای ترور در تهران\n\n\n📡 @VahidOnline",
+          "output_text": "تصاویر پخش شده با شرح تلاش برای ترور در تهران\n\n\n📡 @VahidOnline",
+          "last_edit_timestamp": 1798845827.0001209
+        }
+      ],
+      "active_text_source": "VahidOnline_79669",
+      "sent_timestamp": 1798845827.5344863,
+      "source_node": "VahidOnline",
+      "msg_id": 79669,
+      "media_icons": "📷",
+      "grouped_id": 14390766356260369,
+      "raw_text": "تصاویر پخش شده با شرح تلاش برای ترور در تهران\n\n\n📡 @VahidOnline",
+      "output_text": "تصاویر پخش شده با شرح تلاش برای ترور در تهران\n\n\n📡 @VahidOnline",
+      "is_seismic": false
+    },
+    "VahidOnline_79673": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1834,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 بیانیه ترامپ ترجمه ماشین:\n\nبیانیه دونالد جی. ترامپ، رئیس‌جمهور ایالات متحده آمریکا امشب، ایالات متحده در حمله‌ای موشکی، هوایی و پهپادی که در تاریخ نظامی معاصر کمتر نظیرش دیده شده است، جمهوری اسلامی ایران را هدف قرار داد. رؤسای‌جمهور پیشین باید مدت‌ها پیش این کار را انجام می‌دادند، اما هیچ‌کدام شجاعت یا اراده انجامش را نداشتند! حملات دیرینه و مستمر ایران به آمریکا و دیگر کشورها ۴۷ سال است که ادامه دارد. در این مدت، هزاران نظامی آمریکایی کشته شده‌اند، چه رسد به شمار عظیم نظامیان و افراد دیگری که با سلاح محبوب ایران، یعنی بمب کنار جاده‌ای (IED)، کشته یا به‌شدت مجروح شده‌اند. به‌خاطر ایران و رهبرانش، به‌ویژه ژنرال قاسم سلیمانی، هزاران نفر دست و پایشان را از دست داده‌اند و چنان جراحات هولناکی برداشته‌اند که اقدامات خشم‌آلود و سراسر خشونت‌بار ایران زندگی‌شان را نابود کرده است. از همه مهم‌تر، تا پیش از آنکه بمب‌افکن‌های فوق‌العاده بی‌۲ ما در عملیات «چکش نیمه‌شب» در ۲۱ و ۲۲ ژوئن ۲۰۲۵ به ایران حمله کنند، این کشور تنها چند هفته با دستیابی به سلاح هسته‌ای فاصله داشت. علاوه بر این، و این هم بسیار مهم است، ما به برجامِ باراک حسین اوباما یا آن‌طور که برخی آن را می‌نامند، «قانون تسلیم هسته‌ای ایالات متحده در برابر ایران» پایان دادیم. رفتار روزبه‌روز گستاخانه‌تر ایران در ماه‌های اخیر شامل این موارد بوده است — کارزاری گسترده از توطئه‌های مرگبار و اقدامات تروری با هدف قرار دادن رئیس‌جمهور، اعضای کابینه‌اش، قانون‌گذاران آمریکایی، خانواده‌هایشان و نظامیان ما، توسعه سریع سلاح‌های شیمیایی، از جمله طرح‌هایی برای پخش فنتانیل به‌صورت ذرات معلق در هوا بر فراز مراکز بزرگ جمعیتی، حملات فزاینده به کشتیرانی و تجارت جهانی، از جمله مین‌گذاری و بستن تنگه هرمز با هدف ایجاد کمبود جهانی نفت و انرژی، تلاش مجدد برای دستیابی به سلاح هسته‌ای، برنامه‌ریزی برای حملات تروریستی با استفاده از هسته‌های جهادی در سراسر غرب، تلاش برای دستیابی به موشک‌هایی با برد بیشتر که بتوانند پایتخت‌های غربی را هدف قرار دهند، توسعه پهپادهای تهاجمی که بتوان آن‌ها را از طریق قاچاق به دست تروریست‌ها در سراسر جهان رساند و در تازه‌ترین مورد، کشته شدن ۷۵ هزار معترض ایرانی و زندانی شدن شمار به‌مراتب بیشتری از آن‌ها به‌شکلی وحشیانه و ناعادلانه. از کنگره و جهانیان مصرانه می‌خواهم اطلاعات مشخصی را که به‌تازگی از طبقه‌بندی محرمانه خارج کرده‌ام، بررسی کنند. با این کار، برای همگان روشن خواهد شد که اقدام کردن وظیفه قطعی من بود. سپاه پاسداران انقلاب اسلامی سرچشمه تروریسم اسلامی در جهان است و آن‌ها به‌شدت خواهان کشتن همه ما هستند. این «سرطان» باید ریشه‌کن شود. مدت‌هاست که این بلای جان جهان بوده، از یورش به سفارت آمریکا و به گروگان گرفتن دیپلمات‌های ما در سال ۱۹۷۹ گرفته تا بمب‌گذاری علیه تفنگداران دریایی دلاور ما در سال ۱۹۸۳ (که ۲۴۱ کشته بر جا گذاشت) و بمب‌گذاری در ناوشکن «یواس‌اس کول» در سال ۲۰۰۰ که به کشته شدن ۱۷ آمریکایی انجامید. این متعصبان مذهبی از آن زمان تاکنون در سراسر خاورمیانه بذر هرج‌ومرج، مرگ و ویرانی پاشیده‌اند و مصمم‌اند از این هم خطرناک‌تر شوند. از همه مهم‌تر، بزرگ‌ترین دولت حامی تروریسم در جهان هرگز نباید سلاح هسته‌ای داشته باشد. بارها و بارها به دیپلماسی فرصت داده شد. «رهبر معظم» و سپاه پاسداران، علاوه بر زیر پا گذاشتن تعهدات متعدد در این مسیر، فرصت‌های فراوان برای مذاکره بر سر توافقی عادلانه و منصفانه را بر باد دادند. لطفاً این بیانیه را اعلام صریح این واقعیت بدانید که اگر ایران به هر نحو و به هر شکل و صورتی به تأسیسات انرژی منطقه حمله کند، تأسیسات انرژی خود ایران و دیگر بخش‌های زیرساخت‌ها و اقتصاد این کشور هم‌زمان به‌کلی نابود خواهند شد! پس از دهه‌ها قتل، ترور و اخاذی از سوی ایران، انتظار طولانی به پایان رسیده است. از همه مهم‌تر، ایران هرگز سلاح هسته‌ای نخواهد داشت! رئیس‌جمهور دونالد جی. ترامپ realDonaldTrump\n\n📝 <a href=\"https://t.me/VahidOnline/79673\">@VahidOnline</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1834,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 بیانیه ترامپ ترجمه ماشین:\n\nبیانیه دونالد جی. ترامپ، رئیس‌جمهور ایالات متحده آمریکا امشب، ایالات متحده در حمله‌ای موشکی، هوایی و پهپادی که در تاریخ نظامی معاصر کمتر نظیرش دیده شده است، جمهوری اسلامی ایران را هدف قرار داد. رؤسای‌جمهور پیشین باید مدت‌ها پیش این کار را انجام می‌دادند، اما هیچ‌کدام شجاعت یا اراده انجامش را نداشتند! حملات دیرینه و مستمر ایران به آمریکا و دیگر کشورها ۴۷ سال است که ادامه دارد. در این مدت، هزاران نظامی آمریکایی کشته شده‌اند، چه رسد به شمار عظیم نظامیان و افراد دیگری که با سلاح محبوب ایران، یعنی بمب کنار جاده‌ای (IED)، کشته یا به‌شدت مجروح شده‌اند. به‌خاطر ایران و رهبرانش، به‌ویژه ژنرال قاسم سلیمانی، هزاران نفر دست و پایشان را از دست داده‌اند و چنان جراحات هولناکی برداشته‌اند که اقدامات خشم‌آلود و سراسر خشونت‌بار ایران زندگی‌شان را نابود کرده است. از همه مهم‌تر، تا پیش از آنکه بمب‌افکن‌های فوق‌العاده بی‌۲ ما در عملیات «چکش نیمه‌شب» در ۲۱ و ۲۲ ژوئن ۲۰۲۵ به ایران حمله کنند، این کشور تنها چند هفته با دستیابی به سلاح هسته‌ای فاصله داشت. علاوه بر این، و این هم بسیار مهم است، ما به برجامِ باراک حسین اوباما یا آن‌طور که برخی آن را می‌نامند، «قانون تسلیم هسته‌ای ایالات متحده در برابر ایران» پایان دادیم. رفتار روزبه‌روز گستاخانه‌تر ایران در ماه‌های اخیر شامل این موارد بوده است — کارزاری گسترده از توطئه‌های مرگبار و اقدامات تروری با هدف قرار دادن رئیس‌جمهور، اعضای کابینه‌اش، قانون‌گذاران آمریکایی، خانواده‌هایشان و نظامیان ما، توسعه سریع سلاح‌های شیمیایی، از جمله طرح‌هایی برای پخش فنتانیل به‌صورت ذرات معلق در هوا بر فراز مراکز بزرگ جمعیتی، حملات فزاینده به کشتیرانی و تجارت جهانی، از جمله مین‌گذاری و بستن تنگه هرمز با هدف ایجاد کمبود جهانی نفت و انرژی، تلاش مجدد برای دستیابی به سلاح هسته‌ای، برنامه‌ریزی برای حملات تروریستی با استفاده از هسته‌های جهادی در سراسر غرب، تلاش برای دستیابی به موشک‌هایی با برد بیشتر که بتوانند پایتخت‌های غربی را هدف قرار دهند، توسعه پهپادهای تهاجمی که بتوان آن‌ها را از طریق قاچاق به دست تروریست‌ها در سراسر جهان رساند و در تازه‌ترین مورد، کشته شدن ۷۵ هزار معترض ایرانی و زندانی شدن شمار به‌مراتب بیشتری از آن‌ها به‌شکلی وحشیانه و ناعادلانه. از کنگره و جهانیان مصرانه می‌خواهم اطلاعات مشخصی را که به‌تازگی از طبقه‌بندی محرمانه خارج کرده‌ام، بررسی کنند. با این کار، برای همگان روشن خواهد شد که اقدام کردن وظیفه قطعی من بود. سپاه پاسداران انقلاب اسلامی سرچشمه تروریسم اسلامی در جهان است و آن‌ها به‌شدت خواهان کشتن همه ما هستند. این «سرطان» باید ریشه‌کن شود. مدت‌هاست که این بلای جان جهان بوده، از یورش به سفارت آمریکا و به گروگان گرفتن دیپلمات‌های ما در سال ۱۹۷۹ گرفته تا بمب‌گذاری علیه تفنگداران دریایی دلاور ما در سال ۱۹۸۳ (که ۲۴۱ کشته بر جا گذاشت) و بمب‌گذاری در ناوشکن «یواس‌اس کول» در سال ۲۰۰۰ که به کشته شدن ۱۷ آمریکایی انجامید. این متعصبان مذهبی از آن زمان تاکنون در سراسر خاورمیانه بذر هرج‌ومرج، مرگ و ویرانی پاشیده‌اند و مصمم‌اند از این هم خطرناک‌تر شوند. از همه مهم‌تر، بزرگ‌ترین دولت حامی تروریسم در جهان هرگز نباید سلاح هسته‌ای داشته باشد. بارها و بارها به دیپلماسی فرصت داده شد. «رهبر معظم» و سپاه پاسداران، علاوه بر زیر پا گذاشتن تعهدات متعدد در این مسیر، فرصت‌های فراوان برای مذاکره بر سر توافقی عادلانه و منصفانه را بر باد دادند. لطفاً این بیانیه را اعلام صریح این واقعیت بدانید که اگر ایران به هر نحو و به هر شکل و صورتی به تأسیسات انرژی منطقه حمله کند، تأسیسات انرژی خود ایران و دیگر بخش‌های زیرساخت‌ها و اقتصاد این کشور هم‌زمان به‌کلی نابود خواهند شد! پس از دهه‌ها قتل، ترور و اخاذی از سوی ایران، انتظار طولانی به پایان رسیده است. از همه مهم‌تر، ایران هرگز سلاح هسته‌ای نخواهد داشت! رئیس‌جمهور دونالد جی. ترامپ realDonaldTrump\n\n📝 <a href=\"https://t.me/VahidOnline/79673\">@VahidOnline</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "VahidOnline",
+          "msg_id": 79673,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "بیانیه ترامپ\nترجمه ماشین:\n\nبیانیه دونالد جی. ترامپ، رئیس‌جمهور ایالات متحده آمریکا\nامشب، ایالات متحده در حمله‌ای موشکی، هوایی و پهپادی که در تاریخ نظامی معاصر کمتر نظیرش دیده شده است، جمهوری اسلامی ایران را هدف قرار داد. رؤسای‌جمهور پیشین باید مدت‌ها پیش این کار را انجام می‌دادند، اما هیچ‌کدام شجاعت یا اراده انجامش را نداشتند! حملات دیرینه و مستمر ایران به آمریکا و دیگر کشورها ۴۷ سال است که ادامه دارد. در این مدت، هزاران نظامی آمریکایی کشته شده‌اند، چه رسد به شمار عظیم نظامیان و افراد دیگری که با سلاح محبوب ایران، یعنی بمب کنار جاده‌ای (IED)، کشته یا به‌شدت مجروح شده‌اند. به‌خاطر ایران و رهبرانش، به‌ویژه ژنرال قاسم سلیمانی، هزاران نفر دست و پایشان را از دست داده‌اند و چنان جراحات هولناکی برداشته‌اند که اقدامات خشم‌آلود و سراسر خشونت‌بار ایران زندگی‌شان را نابود کرده است. از همه مهم‌تر، تا پیش از آنکه بمب‌افکن‌های فوق‌العاده بی‌۲ ما در عملیات «چکش نیمه‌شب» در ۲۱ و ۲۲ ژوئن ۲۰۲۵ به ایران حمله کنند، این کشور تنها چند هفته با دستیابی به سلاح هسته‌ای فاصله داشت. علاوه بر این، و این هم بسیار مهم است، ما به برجامِ باراک حسین اوباما یا آن‌طور که برخی آن را می‌نامند، «قانون تسلیم هسته‌ای ایالات متحده در برابر ایران» پایان دادیم.\nرفتار روزبه‌روز گستاخانه‌تر ایران در ماه‌های اخیر شامل این موارد بوده است — کارزاری گسترده از توطئه‌های مرگبار و اقدامات تروری با هدف قرار دادن رئیس‌جمهور، اعضای کابینه‌اش، قانون‌گذاران آمریکایی، خانواده‌هایشان و نظامیان ما، توسعه سریع سلاح‌های شیمیایی، از جمله طرح‌هایی برای پخش فنتانیل به‌صورت ذرات معلق در هوا بر فراز مراکز بزرگ جمعیتی، حملات فزاینده به کشتیرانی و تجارت جهانی، از جمله مین‌گذاری و بستن تنگه هرمز با هدف ایجاد کمبود جهانی نفت و انرژی، تلاش مجدد برای دستیابی به سلاح هسته‌ای، برنامه‌ریزی برای حملات تروریستی با استفاده از هسته‌های جهادی در سراسر غرب، تلاش برای دستیابی به موشک‌هایی با برد بیشتر که بتوانند پایتخت‌های غربی را هدف قرار دهند، توسعه پهپادهای تهاجمی که بتوان آن‌ها را از طریق قاچاق به دست تروریست‌ها در سراسر جهان رساند و در تازه‌ترین مورد، کشته شدن ۷۵ هزار معترض ایرانی و زندانی شدن شمار به‌مراتب بیشتری از آن‌ها به‌شکلی وحشیانه و ناعادلانه.\nاز کنگره و جهانیان مصرانه می‌خواهم اطلاعات مشخصی را که به‌تازگی از طبقه‌بندی محرمانه خارج کرده‌ام، بررسی کنند. با این کار، برای همگان روشن خواهد شد که اقدام کردن وظیفه قطعی من بود. سپاه پاسداران انقلاب اسلامی سرچشمه تروریسم اسلامی در جهان است و آن‌ها به‌شدت خواهان کشتن همه ما هستند. این «سرطان» باید ریشه‌کن شود. مدت‌هاست که این بلای جان جهان بوده، از یورش به سفارت آمریکا و به گروگان گرفتن دیپلمات‌های ما در سال ۱۹۷۹ گرفته تا بمب‌گذاری علیه تفنگداران دریایی دلاور ما در سال ۱۹۸۳ (که ۲۴۱ کشته بر جا گذاشت) و بمب‌گذاری در ناوشکن «یواس‌اس کول» در سال ۲۰۰۰ که به کشته شدن ۱۷ آمریکایی انجامید.\nاین متعصبان مذهبی از آن زمان تاکنون در سراسر خاورمیانه بذر هرج‌ومرج، مرگ و ویرانی پاشیده‌اند و مصمم‌اند از این هم خطرناک‌تر شوند. از همه مهم‌تر، بزرگ‌ترین دولت حامی تروریسم در جهان هرگز نباید سلاح هسته‌ای داشته باشد. بارها و بارها به دیپلماسی فرصت داده شد. «رهبر معظم» و سپاه پاسداران، علاوه بر زیر پا گذاشتن تعهدات متعدد در این مسیر، فرصت‌های فراوان برای مذاکره بر سر توافقی عادلانه و منصفانه را بر باد دادند.\nلطفاً این بیانیه را اعلام صریح این واقعیت بدانید که اگر ایران به هر نحو و به هر شکل و صورتی به تأسیسات انرژی منطقه حمله کند، تأسیسات انرژی خود ایران و دیگر بخش‌های زیرساخت‌ها و اقتصاد این کشور هم‌زمان به‌کلی نابود خواهند شد! پس از دهه‌ها قتل، ترور و اخاذی از سوی ایران، انتظار طولانی به پایان رسیده است. از همه مهم‌تر، ایران هرگز سلاح هسته‌ای نخواهد داشت!\nرئیس‌جمهور دونالد جی. ترامپ\nrealDonaldTrump\n\n📡 @VahidOnline",
+          "output_text": "بیانیه ترامپ\nترجمه ماشین:\n\nبیانیه دونالد جی. ترامپ، رئیس‌جمهور ایالات متحده آمریکا\nامشب، ایالات متحده در حمله‌ای موشکی، هوایی و پهپادی که در تاریخ نظامی معاصر کمتر نظیرش دیده شده است، جمهوری اسلامی ایران را هدف قرار داد. رؤسای‌جمهور پیشین باید مدت‌ها پیش این کار را انجام می‌دادند، اما هیچ‌کدام شجاعت یا اراده انجامش را نداشتند! حملات دیرینه و مستمر ایران به آمریکا و دیگر کشورها ۴۷ سال است که ادامه دارد. در این مدت، هزاران نظامی آمریکایی کشته شده‌اند، چه رسد به شمار عظیم نظامیان و افراد دیگری که با سلاح محبوب ایران، یعنی بمب کنار جاده‌ای (IED)، کشته یا به‌شدت مجروح شده‌اند. به‌خاطر ایران و رهبرانش، به‌ویژه ژنرال قاسم سلیمانی، هزاران نفر دست و پایشان را از دست داده‌اند و چنان جراحات هولناکی برداشته‌اند که اقدامات خشم‌آلود و سراسر خشونت‌بار ایران زندگی‌شان را نابود کرده است. از همه مهم‌تر، تا پیش از آنکه بمب‌افکن‌های فوق‌العاده بی‌۲ ما در عملیات «چکش نیمه‌شب» در ۲۱ و ۲۲ ژوئن ۲۰۲۵ به ایران حمله کنند، این کشور تنها چند هفته با دستیابی به سلاح هسته‌ای فاصله داشت. علاوه بر این، و این هم بسیار مهم است، ما به برجامِ باراک حسین اوباما یا آن‌طور که برخی آن را می‌نامند، «قانون تسلیم هسته‌ای ایالات متحده در برابر ایران» پایان دادیم.\nرفتار روزبه‌روز گستاخانه‌تر ایران در ماه‌های اخیر شامل این موارد بوده است — کارزاری گسترده از توطئه‌های مرگبار و اقدامات تروری با هدف قرار دادن رئیس‌جمهور، اعضای کابینه‌اش، قانون‌گذاران آمریکایی، خانواده‌هایشان و نظامیان ما، توسعه سریع سلاح‌های شیمیایی، از جمله طرح‌هایی برای پخش فنتانیل به‌صورت ذرات معلق در هوا بر فراز مراکز بزرگ جمعیتی، حملات فزاینده به کشتیرانی و تجارت جهانی، از جمله مین‌گذاری و بستن تنگه هرمز با هدف ایجاد کمبود جهانی نفت و انرژی، تلاش مجدد برای دستیابی به سلاح هسته‌ای، برنامه‌ریزی برای حملات تروریستی با استفاده از هسته‌های جهادی در سراسر غرب، تلاش برای دستیابی به موشک‌هایی با برد بیشتر که بتوانند پایتخت‌های غربی را هدف قرار دهند، توسعه پهپادهای تهاجمی که بتوان آن‌ها را از طریق قاچاق به دست تروریست‌ها در سراسر جهان رساند و در تازه‌ترین مورد، کشته شدن ۷۵ هزار معترض ایرانی و زندانی شدن شمار به‌مراتب بیشتری از آن‌ها به‌شکلی وحشیانه و ناعادلانه.\nاز کنگره و جهانیان مصرانه می‌خواهم اطلاعات مشخصی را که به‌تازگی از طبقه‌بندی محرمانه خارج کرده‌ام، بررسی کنند. با این کار، برای همگان روشن خواهد شد که اقدام کردن وظیفه قطعی من بود. سپاه پاسداران انقلاب اسلامی سرچشمه تروریسم اسلامی در جهان است و آن‌ها به‌شدت خواهان کشتن همه ما هستند. این «سرطان» باید ریشه‌کن شود. مدت‌هاست که این بلای جان جهان بوده، از یورش به سفارت آمریکا و به گروگان گرفتن دیپلمات‌های ما در سال ۱۹۷۹ گرفته تا بمب‌گذاری علیه تفنگداران دریایی دلاور ما در سال ۱۹۸۳ (که ۲۴۱ کشته بر جا گذاشت) و بمب‌گذاری در ناوشکن «یواس‌اس کول» در سال ۲۰۰۰ که به کشته شدن ۱۷ آمریکایی انجامید.\nاین متعصبان مذهبی از آن زمان تاکنون در سراسر خاورمیانه بذر هرج‌ومرج، مرگ و ویرانی پاشیده‌اند و مصمم‌اند از این هم خطرناک‌تر شوند. از همه مهم‌تر، بزرگ‌ترین دولت حامی تروریسم در جهان هرگز نباید سلاح هسته‌ای داشته باشد. بارها و بارها به دیپلماسی فرصت داده شد. «رهبر معظم» و سپاه پاسداران، علاوه بر زیر پا گذاشتن تعهدات متعدد در این مسیر، فرصت‌های فراوان برای مذاکره بر سر توافقی عادلانه و منصفانه را بر باد دادند.\nلطفاً این بیانیه را اعلام صریح این واقعیت بدانید که اگر ایران به هر نحو و به هر شکل و صورتی به تأسیسات انرژی منطقه حمله کند، تأسیسات انرژی خود ایران و دیگر بخش‌های زیرساخت‌ها و اقتصاد این کشور هم‌زمان به‌کلی نابود خواهند شد! پس از دهه‌ها قتل، ترور و اخاذی از سوی ایران، انتظار طولانی به پایان رسیده است. از همه مهم‌تر، ایران هرگز سلاح هسته‌ای نخواهد داشت!\nرئیس‌جمهور دونالد جی. ترامپ\nrealDonaldTrump\n\n📡 @VahidOnline",
+          "last_edit_timestamp": 1798845887.7327752
+        }
+      ],
+      "active_text_source": "VahidOnline_79673",
+      "sent_timestamp": 1798845888.4342976,
+      "source_node": "VahidOnline",
+      "msg_id": 79673,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "بیانیه ترامپ\nترجمه ماشین:\n\nبیانیه دونالد جی. ترامپ، رئیس‌جمهور ایالات متحده آمریکا\nامشب، ایالات متحده در حمله‌ای موشکی، هوایی و پهپادی که در تاریخ نظامی معاصر کمتر نظیرش دیده شده است، جمهوری اسلامی ایران را هدف قرار داد. رؤسای‌جمهور پیشین باید مدت‌ها پیش این کار را انجام می‌دادند، اما هیچ‌کدام شجاعت یا اراده انجامش را نداشتند! حملات دیرینه و مستمر ایران به آمریکا و دیگر کشورها ۴۷ سال است که ادامه دارد. در این مدت، هزاران نظامی آمریکایی کشته شده‌اند، چه رسد به شمار عظیم نظامیان و افراد دیگری که با سلاح محبوب ایران، یعنی بمب کنار جاده‌ای (IED)، کشته یا به‌شدت مجروح شده‌اند. به‌خاطر ایران و رهبرانش، به‌ویژه ژنرال قاسم سلیمانی، هزاران نفر دست و پایشان را از دست داده‌اند و چنان جراحات هولناکی برداشته‌اند که اقدامات خشم‌آلود و سراسر خشونت‌بار ایران زندگی‌شان را نابود کرده است. از همه مهم‌تر، تا پیش از آنکه بمب‌افکن‌های فوق‌العاده بی‌۲ ما در عملیات «چکش نیمه‌شب» در ۲۱ و ۲۲ ژوئن ۲۰۲۵ به ایران حمله کنند، این کشور تنها چند هفته با دستیابی به سلاح هسته‌ای فاصله داشت. علاوه بر این، و این هم بسیار مهم است، ما به برجامِ باراک حسین اوباما یا آن‌طور که برخی آن را می‌نامند، «قانون تسلیم هسته‌ای ایالات متحده در برابر ایران» پایان دادیم.\nرفتار روزبه‌روز گستاخانه‌تر ایران در ماه‌های اخیر شامل این موارد بوده است — کارزاری گسترده از توطئه‌های مرگبار و اقدامات تروری با هدف قرار دادن رئیس‌جمهور، اعضای کابینه‌اش، قانون‌گذاران آمریکایی، خانواده‌هایشان و نظامیان ما، توسعه سریع سلاح‌های شیمیایی، از جمله طرح‌هایی برای پخش فنتانیل به‌صورت ذرات معلق در هوا بر فراز مراکز بزرگ جمعیتی، حملات فزاینده به کشتیرانی و تجارت جهانی، از جمله مین‌گذاری و بستن تنگه هرمز با هدف ایجاد کمبود جهانی نفت و انرژی، تلاش مجدد برای دستیابی به سلاح هسته‌ای، برنامه‌ریزی برای حملات تروریستی با استفاده از هسته‌های جهادی در سراسر غرب، تلاش برای دستیابی به موشک‌هایی با برد بیشتر که بتوانند پایتخت‌های غربی را هدف قرار دهند، توسعه پهپادهای تهاجمی که بتوان آن‌ها را از طریق قاچاق به دست تروریست‌ها در سراسر جهان رساند و در تازه‌ترین مورد، کشته شدن ۷۵ هزار معترض ایرانی و زندانی شدن شمار به‌مراتب بیشتری از آن‌ها به‌شکلی وحشیانه و ناعادلانه.\nاز کنگره و جهانیان مصرانه می‌خواهم اطلاعات مشخصی را که به‌تازگی از طبقه‌بندی محرمانه خارج کرده‌ام، بررسی کنند. با این کار، برای همگان روشن خواهد شد که اقدام کردن وظیفه قطعی من بود. سپاه پاسداران انقلاب اسلامی سرچشمه تروریسم اسلامی در جهان است و آن‌ها به‌شدت خواهان کشتن همه ما هستند. این «سرطان» باید ریشه‌کن شود. مدت‌هاست که این بلای جان جهان بوده، از یورش به سفارت آمریکا و به گروگان گرفتن دیپلمات‌های ما در سال ۱۹۷۹ گرفته تا بمب‌گذاری علیه تفنگداران دریایی دلاور ما در سال ۱۹۸۳ (که ۲۴۱ کشته بر جا گذاشت) و بمب‌گذاری در ناوشکن «یواس‌اس کول» در سال ۲۰۰۰ که به کشته شدن ۱۷ آمریکایی انجامید.\nاین متعصبان مذهبی از آن زمان تاکنون در سراسر خاورمیانه بذر هرج‌ومرج، مرگ و ویرانی پاشیده‌اند و مصمم‌اند از این هم خطرناک‌تر شوند. از همه مهم‌تر، بزرگ‌ترین دولت حامی تروریسم در جهان هرگز نباید سلاح هسته‌ای داشته باشد. بارها و بارها به دیپلماسی فرصت داده شد. «رهبر معظم» و سپاه پاسداران، علاوه بر زیر پا گذاشتن تعهدات متعدد در این مسیر، فرصت‌های فراوان برای مذاکره بر سر توافقی عادلانه و منصفانه را بر باد دادند.\nلطفاً این بیانیه را اعلام صریح این واقعیت بدانید که اگر ایران به هر نحو و به هر شکل و صورتی به تأسیسات انرژی منطقه حمله کند، تأسیسات انرژی خود ایران و دیگر بخش‌های زیرساخت‌ها و اقتصاد این کشور هم‌زمان به‌کلی نابود خواهند شد! پس از دهه‌ها قتل، ترور و اخاذی از سوی ایران، انتظار طولانی به پایان رسیده است. از همه مهم‌تر، ایران هرگز سلاح هسته‌ای نخواهد داشت!\nرئیس‌جمهور دونالد جی. ترامپ\nrealDonaldTrump\n\n📡 @VahidOnline",
+      "output_text": "بیانیه ترامپ\nترجمه ماشین:\n\nبیانیه دونالد جی. ترامپ، رئیس‌جمهور ایالات متحده آمریکا\nامشب، ایالات متحده در حمله‌ای موشکی، هوایی و پهپادی که در تاریخ نظامی معاصر کمتر نظیرش دیده شده است، جمهوری اسلامی ایران را هدف قرار داد. رؤسای‌جمهور پیشین باید مدت‌ها پیش این کار را انجام می‌دادند، اما هیچ‌کدام شجاعت یا اراده انجامش را نداشتند! حملات دیرینه و مستمر ایران به آمریکا و دیگر کشورها ۴۷ سال است که ادامه دارد. در این مدت، هزاران نظامی آمریکایی کشته شده‌اند، چه رسد به شمار عظیم نظامیان و افراد دیگری که با سلاح محبوب ایران، یعنی بمب کنار جاده‌ای (IED)، کشته یا به‌شدت مجروح شده‌اند. به‌خاطر ایران و رهبرانش، به‌ویژه ژنرال قاسم سلیمانی، هزاران نفر دست و پایشان را از دست داده‌اند و چنان جراحات هولناکی برداشته‌اند که اقدامات خشم‌آلود و سراسر خشونت‌بار ایران زندگی‌شان را نابود کرده است. از همه مهم‌تر، تا پیش از آنکه بمب‌افکن‌های فوق‌العاده بی‌۲ ما در عملیات «چکش نیمه‌شب» در ۲۱ و ۲۲ ژوئن ۲۰۲۵ به ایران حمله کنند، این کشور تنها چند هفته با دستیابی به سلاح هسته‌ای فاصله داشت. علاوه بر این، و این هم بسیار مهم است، ما به برجامِ باراک حسین اوباما یا آن‌طور که برخی آن را می‌نامند، «قانون تسلیم هسته‌ای ایالات متحده در برابر ایران» پایان دادیم.\nرفتار روزبه‌روز گستاخانه‌تر ایران در ماه‌های اخیر شامل این موارد بوده است — کارزاری گسترده از توطئه‌های مرگبار و اقدامات تروری با هدف قرار دادن رئیس‌جمهور، اعضای کابینه‌اش، قانون‌گذاران آمریکایی، خانواده‌هایشان و نظامیان ما، توسعه سریع سلاح‌های شیمیایی، از جمله طرح‌هایی برای پخش فنتانیل به‌صورت ذرات معلق در هوا بر فراز مراکز بزرگ جمعیتی، حملات فزاینده به کشتیرانی و تجارت جهانی، از جمله مین‌گذاری و بستن تنگه هرمز با هدف ایجاد کمبود جهانی نفت و انرژی، تلاش مجدد برای دستیابی به سلاح هسته‌ای، برنامه‌ریزی برای حملات تروریستی با استفاده از هسته‌های جهادی در سراسر غرب، تلاش برای دستیابی به موشک‌هایی با برد بیشتر که بتوانند پایتخت‌های غربی را هدف قرار دهند، توسعه پهپادهای تهاجمی که بتوان آن‌ها را از طریق قاچاق به دست تروریست‌ها در سراسر جهان رساند و در تازه‌ترین مورد، کشته شدن ۷۵ هزار معترض ایرانی و زندانی شدن شمار به‌مراتب بیشتری از آن‌ها به‌شکلی وحشیانه و ناعادلانه.\nاز کنگره و جهانیان مصرانه می‌خواهم اطلاعات مشخصی را که به‌تازگی از طبقه‌بندی محرمانه خارج کرده‌ام، بررسی کنند. با این کار، برای همگان روشن خواهد شد که اقدام کردن وظیفه قطعی من بود. سپاه پاسداران انقلاب اسلامی سرچشمه تروریسم اسلامی در جهان است و آن‌ها به‌شدت خواهان کشتن همه ما هستند. این «سرطان» باید ریشه‌کن شود. مدت‌هاست که این بلای جان جهان بوده، از یورش به سفارت آمریکا و به گروگان گرفتن دیپلمات‌های ما در سال ۱۹۷۹ گرفته تا بمب‌گذاری علیه تفنگداران دریایی دلاور ما در سال ۱۹۸۳ (که ۲۴۱ کشته بر جا گذاشت) و بمب‌گذاری در ناوشکن «یواس‌اس کول» در سال ۲۰۰۰ که به کشته شدن ۱۷ آمریکایی انجامید.\nاین متعصبان مذهبی از آن زمان تاکنون در سراسر خاورمیانه بذر هرج‌ومرج، مرگ و ویرانی پاشیده‌اند و مصمم‌اند از این هم خطرناک‌تر شوند. از همه مهم‌تر، بزرگ‌ترین دولت حامی تروریسم در جهان هرگز نباید سلاح هسته‌ای داشته باشد. بارها و بارها به دیپلماسی فرصت داده شد. «رهبر معظم» و سپاه پاسداران، علاوه بر زیر پا گذاشتن تعهدات متعدد در این مسیر، فرصت‌های فراوان برای مذاکره بر سر توافقی عادلانه و منصفانه را بر باد دادند.\nلطفاً این بیانیه را اعلام صریح این واقعیت بدانید که اگر ایران به هر نحو و به هر شکل و صورتی به تأسیسات انرژی منطقه حمله کند، تأسیسات انرژی خود ایران و دیگر بخش‌های زیرساخت‌ها و اقتصاد این کشور هم‌زمان به‌کلی نابود خواهند شد! پس از دهه‌ها قتل، ترور و اخاذی از سوی ایران، انتظار طولانی به پایان رسیده است. از همه مهم‌تر، ایران هرگز سلاح هسته‌ای نخواهد داشت!\nرئیس‌جمهور دونالد جی. ترامپ\nrealDonaldTrump\n\n📡 @VahidOnline",
+      "is_seismic": false
     }
   },
-  "pending_translations": {},
-  "updated_at": "2027-01-01T22:58:23.951935+00:00"
+  "pending_translations": {
+    "Ali_bk_8_11312": {
+      "source_node": "Ali_bk_8",
+      "msg_id": 11312,
+      "timestamp": 1798844630.4782443,
+      "grouped_id": null
+    }
+  },
+  "updated_at": "2027-01-01T23:24:48.950120+00:00"
 }
