@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31699,
-      "last_read_time": "2027-01-02 09:06:06 UTC"
+      "last_read_id": 31706,
+      "last_read_time": "2027-01-02 09:41:16 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11846,
-      "last_read_time": "2027-01-02 09:14:20 UTC"
+      "last_read_id": 11880,
+      "last_read_time": "2027-01-02 09:41:26 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79733,
@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1798865619.4245985
   },
   "sent_alerts_map": {
-    "withyashar_31694": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1914,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 پرتاب موشک از امیدیه\n\n📷 <a href=\"https://t.me/withyashar/31694\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1914,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 پرتاب موشک از امیدیه\n\n📷 <a href=\"https://t.me/withyashar/31694\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 31694,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "پرتاب موشک از امیدیه\n@WarRoom",
-          "output_text": "پرتاب موشک از امیدیه\n@WarRoom",
-          "last_edit_timestamp": 1798879014.4522262
-        }
-      ],
-      "active_text_source": "withyashar_31694",
-      "sent_timestamp": 1798879014.7559776,
-      "source_node": "withyashar",
-      "msg_id": 31694,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "پرتاب موشک از امیدیه\n@WarRoom",
-      "output_text": "پرتاب موشک از امیدیه\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798879013.0
-    },
     "Ali_bk_8_11833": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1915,
@@ -101,6 +66,13 @@
       "is_seismic": false
     }
   },
-  "pending_translations": {},
-  "updated_at": "2027-01-02T09:15:15.093193+00:00"
+  "pending_translations": {
+    "Ali_bk_8_11859": {
+      "source_node": "Ali_bk_8",
+      "msg_id": 11859,
+      "timestamp": 1798882040.5166855,
+      "grouped_id": null
+    }
+  },
+  "updated_at": "2027-01-02T09:41:40.256572+00:00"
 }
