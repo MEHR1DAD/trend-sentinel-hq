@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31666,
-      "last_read_time": "2027-01-02 07:01:35 UTC"
+      "last_read_id": 31677,
+      "last_read_time": "2027-01-02 07:29:13 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11736,
-      "last_read_time": "2027-01-02 07:01:48 UTC"
+      "last_read_id": 11752,
+      "last_read_time": "2027-01-02 07:26:38 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79729,
@@ -26,46 +26,11 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1798868899.538177,
+    "@DidebanJang": 1798873442.7348452,
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798865619.4245985
   },
   "sent_alerts_map": {
-    "Ali_bk_8_11709": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1907,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 پهپادهایی به‌سوی سفارت آمریکا در بغداد، پایتخت عراق، در حرکت هستند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/11709\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1907,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 پهپادهایی به‌سوی سفارت آمریکا در بغداد، پایتخت عراق، در حرکت هستند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/11709\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11709,
-          "media_icons": "📷",
-          "grouped_id": 14390969031003690,
-          "raw_text": "پهپادهایی به‌سوی سفارت آمریکا در بغداد، پایتخت عراق، در حرکت هستند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nDrones heading toward the US Embassy in the Iraqi capital, Baghdad.",
-          "output_text": "پهپادهایی به‌سوی سفارت آمریکا در بغداد، پایتخت عراق، در حرکت هستند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-          "last_edit_timestamp": 1798871147.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11709",
-      "sent_timestamp": 1798871142.6255574,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11709,
-      "media_icons": "📷",
-      "grouped_id": 14390969031003690,
-      "raw_text": "پهپادهایی به‌سوی سفارت آمریکا در بغداد، پایتخت عراق، در حرکت هستند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nDrones heading toward the US Embassy in the Iraqi capital, Baghdad.",
-      "output_text": "پهپادهایی به‌سوی سفارت آمریکا در بغداد، پایتخت عراق، در حرکت هستند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798871147.0
-    },
     "Ali_bk_8_11721": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1908,
@@ -135,8 +100,78 @@
       "output_text": "یک پهپاد به سمت هدف خود در شمال ریاض، پایتخت عربستان سعودی، حرکت می‌کند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
       "is_seismic": false,
       "last_edit_timestamp": 1798873038.0
+    },
+    "withyashar_31667": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1910,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 پرتاب موشک از زنجان\n\n📷 <a href=\"https://t.me/withyashar/31667\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1910,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 پرتاب موشک از زنجان\n\n📷 <a href=\"https://t.me/withyashar/31667\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 31667,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "پرتاب موشک از زنجان\n@WarRoom",
+          "output_text": "پرتاب موشک از زنجان\n@WarRoom",
+          "last_edit_timestamp": 1798873447.0
+        }
+      ],
+      "active_text_source": "withyashar_31667",
+      "sent_timestamp": 1798873443.3618152,
+      "source_node": "withyashar",
+      "msg_id": 31667,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "پرتاب موشک از زنجان\n@WarRoom",
+      "output_text": "پرتاب موشک از زنجان\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798873447.0
+    },
+    "Ali_bk_8_11742": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1911,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 یک موشک ایرانی از زنجان به سمت رژیم صهیونیستی شلیک می‌شود\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/11742\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1911,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 یک موشک ایرانی از زنجان به سمت رژیم صهیونیستی شلیک می‌شود\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/11742\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11742,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "یک موشک ایرانی از زنجان به سمت رژیم صهیونیستی شلیک می‌شود\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAn Iranian missile launches from Zanjan towards the Zionist entity",
+          "output_text": "یک موشک ایرانی از زنجان به سمت رژیم صهیونیستی شلیک می‌شود\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798873869.704449
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11742",
+      "sent_timestamp": 1798873870.260103,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11742,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "یک موشک ایرانی از زنجان به سمت رژیم صهیونیستی شلیک می‌شود\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAn Iranian missile launches from Zanjan towards the Zionist entity",
+      "output_text": "یک موشک ایرانی از زنجان به سمت رژیم صهیونیستی شلیک می‌شود\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798873865.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2027-01-02T07:03:04.103988+00:00"
+  "updated_at": "2027-01-02T07:29:29.945317+00:00"
 }
