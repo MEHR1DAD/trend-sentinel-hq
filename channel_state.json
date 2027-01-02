@@ -5,20 +5,20 @@
       "last_read_time": "2027-01-02 04:22:02 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11671,
-      "last_read_time": "2027-01-02 04:40:20 UTC"
+      "last_read_id": 11677,
+      "last_read_time": "2027-01-02 05:05:45 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79723,
-      "last_read_time": "2027-01-02 04:42:15 UTC"
+      "last_read_id": 79724,
+      "last_read_time": "2027-01-02 05:05:17 UTC"
     },
     "iliaen": {
       "last_read_id": 4817,
       "last_read_time": "2027-01-02 03:25:12 UTC"
     },
     "netblocks": {
-      "last_read_id": 1596,
-      "last_read_time": "2027-01-01 23:53:25 UTC"
+      "last_read_id": 1597,
+      "last_read_time": "2027-01-02 04:53:23 UTC"
     },
     "kianmeli1": {
       "last_read_id": 93820,
@@ -26,45 +26,11 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1798864645.6386635,
+    "@DidebanJang": 1798865619.8059456,
     "@DidehbanEghtesad": 1798363399.5770526,
-    "@DidebanEterazat": 1798847629.380195
+    "@DidebanEterazat": 1798865619.4245985
   },
   "sent_alerts_map": {
-    "withyashar_31656": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1898,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 ترور هدفمند در منطقه 22 تهران\n\n📷 <a href=\"https://t.me/withyashar/31656\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1898,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 ترور هدفمند در منطقه 22 تهران\n\n📷 <a href=\"https://t.me/withyashar/31656\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 31656,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "ترور هدفمند در منطقه 22 تهران\n@WarRoom",
-          "output_text": "ترور هدفمند در منطقه 22 تهران\n@WarRoom",
-          "last_edit_timestamp": 1798861873.3049276
-        }
-      ],
-      "active_text_source": "withyashar_31656",
-      "sent_timestamp": 1798861873.8322227,
-      "source_node": "withyashar",
-      "msg_id": 31656,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "ترور هدفمند در منطقه 22 تهران\n@WarRoom",
-      "output_text": "ترور هدفمند در منطقه 22 تهران\n@WarRoom",
-      "is_seismic": false
-    },
     "Ali_bk_8_11654": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1899,
@@ -168,8 +134,91 @@
       "output_text": "صدای انفجار در خرمشهر ایران شنیده شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
       "is_seismic": false,
       "last_edit_timestamp": 1798864716.0
+    },
+    "netblocks_1597": {
+      "target_channel": "@DidebanEterazat",
+      "bot_msg_id": 176,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 ⚠️ Update: Metrics show a further decline in internet connectivity in #Iran as some of the last remaining networks are taken down by authorities, further limiting residents&#x27; ability to communicate and stay informed during the U.S. and Israel military campaign.\n\n📷 <a href=\"https://t.me/netblocks/1597\">@netblocks</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanEterazat",
+          "bot_msg_id": 176,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 ⚠️ Update: Metrics show a further decline in internet connectivity in #Iran as some of the last remaining networks are taken down by authorities, further limiting residents&#x27; ability to communicate and stay informed during the U.S. and Israel military campaign.\n\n📷 <a href=\"https://t.me/netblocks/1597\">@netblocks</a>"
+        },
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1902,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 ⚠️ Update: Metrics show a further decline in internet connectivity in #Iran as some of the last remaining networks are taken down by authorities, further limiting residents&#x27; ability to communicate and stay informed during the U.S. and Israel military campaign.\n\n📷 <a href=\"https://t.me/netblocks/1597\">@netblocks</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "netblocks",
+          "msg_id": 1597,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "⚠️ Update: Metrics show a further decline in internet connectivity in #Iran as some of the last remaining networks are taken down by authorities, further limiting residents' ability to communicate and stay informed during the U.S. and Israel military campaign.",
+          "output_text": "⚠️ Update: Metrics show a further decline in internet connectivity in #Iran as some of the last remaining networks are taken down by authorities, further limiting residents' ability to communicate and stay informed during the U.S. and Israel military campaign.",
+          "last_edit_timestamp": 1798865619.4245954
+        }
+      ],
+      "active_text_source": "netblocks_1597",
+      "sent_timestamp": 1798865620.1358428,
+      "source_node": "netblocks",
+      "msg_id": 1597,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "⚠️ Update: Metrics show a further decline in internet connectivity in #Iran as some of the last remaining networks are taken down by authorities, further limiting residents' ability to communicate and stay informed during the U.S. and Israel military campaign.",
+      "output_text": "⚠️ Update: Metrics show a further decline in internet connectivity in #Iran as some of the last remaining networks are taken down by authorities, further limiting residents' ability to communicate and stay informed during the U.S. and Israel military campaign.",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798865610.0
+    },
+    "Ali_bk_8_11674": {
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 سپاه پاسداران:\n\nپهلوگیری نفتکش‌ها در اسکله‌های نفتی خلیج فارس و دریای عمان ممنوع است.\n\nبه نام خداوند درهم‌شکننده ستمگران «پس هر کس به شما تجاوز کرد، همان‌گونه که به شما تجاوز کرده است، به او پاسخ دهید.»\n\nدشمن که شجاعت و توانایی رویارویی نظامی را ندارد، در حملات شب گذشته خود شماری از شخصیت‌های علمی و سیاسی غیرنظامی و همچنین زیرساخت‌های غیرنظامی، از جمله پل‌ها و نیروگاه‌ها را هدف قرار داد.\n\nبر اساس دستورات قرآنی، حق مشروع ماست که در مقابل، زیرساخت‌ها را هدف قرار دهیم.\n\nدر این مرحله اعلام می‌کنیم که از ساعت 17:00 روز 12 دسامبر 1405 (به وقت محلی تهران)، پهلوگیری کشتی‌های نفتی در اسکله‌های نفتی خلیج فارس و دریای عمان ممنوع است. هر اسکله نفتی که این تصمیم را نقض کند، هدفی مشروع برای ما خواهد بود. اگر حملات به زیرساخت‌های غیرنظامی و شخصیت‌ها ادامه یابد، پاسخ بعدی ما زیرساخت‌ها را هدف قرار خواهد داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/11674\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1903,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 سپاه پاسداران:\n\nپهلوگیری نفتکش‌ها در اسکله‌های نفتی خلیج فارس و دریای عمان ممنوع است.\n\nبه نام خداوند درهم‌شکننده ستمگران «پس هر کس به شما تجاوز کرد، همان‌گونه که به شما تجاوز کرده است، به او پاسخ دهید.»\n\nدشمن که شجاعت و توانایی رویارویی نظامی را ندارد، در حملات شب گذشته خود شماری از شخصیت‌های علمی و سیاسی غیرنظامی و همچنین زیرساخت‌های غیرنظامی، از جمله پل‌ها و نیروگاه‌ها را هدف قرار داد.\n\nبر اساس دستورات قرآنی، حق مشروع ماست که در مقابل، زیرساخت‌ها را هدف قرار دهیم.\n\nدر این مرحله اعلام می‌کنیم که از ساعت 17:00 روز 12 دسامبر 1405 (به وقت محلی تهران)، پهلوگیری کشتی‌های نفتی در اسکله‌های نفتی خلیج فارس و دریای عمان ممنوع است. هر اسکله نفتی که این تصمیم را نقض کند، هدفی مشروع برای ما خواهد بود. اگر حملات به زیرساخت‌های غیرنظامی و شخصیت‌ها ادامه یابد، پاسخ بعدی ما زیرساخت‌ها را هدف قرار خواهد داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/11674\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11674,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "سپاه پاسداران:\n\nپهلوگیری نفتکش‌ها در اسکله‌های نفتی خلیج فارس و دریای عمان ممنوع است.\n\nبه نام خداوند درهم‌شکننده ستمگران\n«پس هر کس به شما تجاوز کرد، همان‌گونه که به شما تجاوز کرده است، به او پاسخ دهید.»\n\nدشمن که شجاعت و توانایی رویارویی نظامی را ندارد، در حملات شب گذشته خود شماری از شخصیت‌های علمی و سیاسی غیرنظامی و همچنین زیرساخت‌های غیرنظامی، از جمله پل‌ها و نیروگاه‌ها را هدف قرار داد.\n\nبر اساس دستورات قرآنی، حق مشروع ماست که در مقابل، زیرساخت‌ها را هدف قرار دهیم.\n\nدر این مرحله اعلام می‌کنیم که از ساعت 17:00 روز 12 دسامبر 1405 (به وقت محلی تهران)، پهلوگیری کشتی‌های نفتی در اسکله‌های نفتی خلیج فارس و دریای عمان ممنوع است. هر اسکله نفتی که این تصمیم را نقض کند، هدفی مشروع برای ما خواهد بود. اگر حملات به زیرساخت‌های غیرنظامی و شخصیت‌ها ادامه یابد، پاسخ بعدی ما زیرساخت‌ها را هدف قرار خواهد داد.\n\n﻿\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333",
+          "output_text": "سپاه پاسداران:\n\nپهلوگیری نفتکش‌ها در اسکله‌های نفتی خلیج فارس و دریای عمان ممنوع است.\n\nبه نام خداوند درهم‌شکننده ستمگران\n«پس هر کس به شما تجاوز کرد، همان‌گونه که به شما تجاوز کرده است، به او پاسخ دهید.»\n\nدشمن که شجاعت و توانایی رویارویی نظامی را ندارد، در حملات شب گذشته خود شماری از شخصیت‌های علمی و سیاسی غیرنظامی و همچنین زیرساخت‌های غیرنظامی، از جمله پل‌ها و نیروگاه‌ها را هدف قرار داد.\n\nبر اساس دستورات قرآنی، حق مشروع ماست که در مقابل، زیرساخت‌ها را هدف قرار دهیم.\n\nدر این مرحله اعلام می‌کنیم که از ساعت 17:00 روز 12 دسامبر 1405 (به وقت محلی تهران)، پهلوگیری کشتی‌های نفتی در اسکله‌های نفتی خلیج فارس و دریای عمان ممنوع است. هر اسکله نفتی که این تصمیم را نقض کند، هدفی مشروع برای ما خواهد بود. اگر حملات به زیرساخت‌های غیرنظامی و شخصیت‌ها ادامه یابد، پاسخ بعدی ما زیرساخت‌ها را هدف قرار خواهد داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798866184.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11674",
+      "sent_timestamp": 1798866001.5865219,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11674,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "سپاه پاسداران:\n\nپهلوگیری نفتکش‌ها در اسکله‌های نفتی خلیج فارس و دریای عمان ممنوع است.\n\nبه نام خداوند درهم‌شکننده ستمگران\n«پس هر کس به شما تجاوز کرد، همان‌گونه که به شما تجاوز کرده است، به او پاسخ دهید.»\n\nدشمن که شجاعت و توانایی رویارویی نظامی را ندارد، در حملات شب گذشته خود شماری از شخصیت‌های علمی و سیاسی غیرنظامی و همچنین زیرساخت‌های غیرنظامی، از جمله پل‌ها و نیروگاه‌ها را هدف قرار داد.\n\nبر اساس دستورات قرآنی، حق مشروع ماست که در مقابل، زیرساخت‌ها را هدف قرار دهیم.\n\nدر این مرحله اعلام می‌کنیم که از ساعت 17:00 روز 12 دسامبر 1405 (به وقت محلی تهران)، پهلوگیری کشتی‌های نفتی در اسکله‌های نفتی خلیج فارس و دریای عمان ممنوع است. هر اسکله نفتی که این تصمیم را نقض کند، هدفی مشروع برای ما خواهد بود. اگر حملات به زیرساخت‌های غیرنظامی و شخصیت‌ها ادامه یابد، پاسخ بعدی ما زیرساخت‌ها را هدف قرار خواهد داد.\n\n﻿\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333",
+      "output_text": "سپاه پاسداران:\n\nپهلوگیری نفتکش‌ها در اسکله‌های نفتی خلیج فارس و دریای عمان ممنوع است.\n\nبه نام خداوند درهم‌شکننده ستمگران\n«پس هر کس به شما تجاوز کرد، همان‌گونه که به شما تجاوز کرده است، به او پاسخ دهید.»\n\nدشمن که شجاعت و توانایی رویارویی نظامی را ندارد، در حملات شب گذشته خود شماری از شخصیت‌های علمی و سیاسی غیرنظامی و همچنین زیرساخت‌های غیرنظامی، از جمله پل‌ها و نیروگاه‌ها را هدف قرار داد.\n\nبر اساس دستورات قرآنی، حق مشروع ماست که در مقابل، زیرساخت‌ها را هدف قرار دهیم.\n\nدر این مرحله اعلام می‌کنیم که از ساعت 17:00 روز 12 دسامبر 1405 (به وقت محلی تهران)، پهلوگیری کشتی‌های نفتی در اسکله‌های نفتی خلیج فارس و دریای عمان ممنوع است. هر اسکله نفتی که این تصمیم را نقض کند، هدفی مشروع برای ما خواهد بود. اگر حملات به زیرساخت‌های غیرنظامی و شخصیت‌ها ادامه یابد، پاسخ بعدی ما زیرساخت‌ها را هدف قرار خواهد داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798866184.0,
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1903
     }
   },
-  "pending_translations": {},
-  "updated_at": "2027-01-02T04:43:37.501329+00:00"
+  "pending_translations": {
+    "Ali_bk_8_11675": {
+      "source_node": "Ali_bk_8",
+      "msg_id": 11675,
+      "timestamp": 1798866181.1928773,
+      "grouped_id": null
+    }
+  },
+  "updated_at": "2027-01-02T05:10:00.661409+00:00"
 }
