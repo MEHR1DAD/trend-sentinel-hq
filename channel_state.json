@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31756,
-      "last_read_time": "2027-01-02 13:11:37 UTC"
+      "last_read_id": 31757,
+      "last_read_time": "2027-01-02 13:14:39 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 12061,
-      "last_read_time": "2027-01-02 13:13:13 UTC"
+      "last_read_id": 12068,
+      "last_read_time": "2027-01-02 13:23:20 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79742,
@@ -26,7 +26,7 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1798894556.689538,
+    "@DidebanJang": 1798895779.314085,
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798865619.4245985
   },
@@ -310,8 +310,78 @@
       "output_text": "دیدبان اتاق جنگ : یاشار داداش تونل امیدیه رو همین الان زدن ازاونجا موشک میپروندن\n@WarRoom",
       "is_seismic": false,
       "last_edit_timestamp": 1798895527.0
+    },
+    "Ali_bk_8_12062": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1939,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 مجید ابن‌الرضا، سرپرست پیشین وزارت دفاع ایران، و همسرش در حمله آمریکا و اسرائیل به شهادت رسیدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/12062\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1939,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 مجید ابن‌الرضا، سرپرست پیشین وزارت دفاع ایران، و همسرش در حمله آمریکا و اسرائیل به شهادت رسیدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/12062\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 12062,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "مجید ابن‌الرضا، سرپرست پیشین وزارت دفاع ایران، و همسرش در حمله آمریکا و اسرائیل به شهادت رسیدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nFormer Iranian Acting Defense Minister Majid Ibn al-Reza and his wife were martyred in a US-Israeli attack.",
+          "output_text": "مجید ابن‌الرضا، سرپرست پیشین وزارت دفاع ایران، و همسرش در حمله آمریکا و اسرائیل به شهادت رسیدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798895779.3140826
+        }
+      ],
+      "active_text_source": "Ali_bk_8_12062",
+      "sent_timestamp": 1798895779.6895828,
+      "source_node": "Ali_bk_8",
+      "msg_id": 12062,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "مجید ابن‌الرضا، سرپرست پیشین وزارت دفاع ایران، و همسرش در حمله آمریکا و اسرائیل به شهادت رسیدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nFormer Iranian Acting Defense Minister Majid Ibn al-Reza and his wife were martyred in a US-Israeli attack.",
+      "output_text": "مجید ابن‌الرضا، سرپرست پیشین وزارت دفاع ایران، و همسرش در حمله آمریکا و اسرائیل به شهادت رسیدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798895779.0
+    },
+    "Ali_bk_8_12064": {
+      "target_channel": "@DidehbanEghtesad",
+      "bot_msg_id": 210,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 وال‌استریت ژورنال:\n\nعراق انتقال نفت را ممنوع کرده و بنادر عمان و امارات از نفتکش‌ها خواسته‌اند منطقه تنگه هرمز را ترک کنند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/12064\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidehbanEghtesad",
+          "bot_msg_id": 210,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 وال‌استریت ژورنال:\n\nعراق انتقال نفت را ممنوع کرده و بنادر عمان و امارات از نفتکش‌ها خواسته‌اند منطقه تنگه هرمز را ترک کنند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/12064\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 12064,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "وال‌استریت ژورنال:\n\nعراق انتقال نفت را ممنوع کرده و بنادر عمان و امارات از نفتکش‌ها خواسته‌اند منطقه تنگه هرمز را ترک کنند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nThe Wall Street Journal:\n\nIraq bans oil transfers, while Omani and Emirati ports are asking tankers to leave the Strait of Hormuz area.",
+          "output_text": "وال‌استریت ژورنال:\n\nعراق انتقال نفت را ممنوع کرده و بنادر عمان و امارات از نفتکش‌ها خواسته‌اند منطقه تنگه هرمز را ترک کنند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798896025.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_12064",
+      "sent_timestamp": 1798895901.1460814,
+      "source_node": "Ali_bk_8",
+      "msg_id": 12064,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "وال‌استریت ژورنال:\n\nعراق انتقال نفت را ممنوع کرده و بنادر عمان و امارات از نفتکش‌ها خواسته‌اند منطقه تنگه هرمز را ترک کنند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nThe Wall Street Journal:\n\nIraq bans oil transfers, while Omani and Emirati ports are asking tankers to leave the Strait of Hormuz area.",
+      "output_text": "وال‌استریت ژورنال:\n\nعراق انتقال نفت را ممنوع کرده و بنادر عمان و امارات از نفتکش‌ها خواسته‌اند منطقه تنگه هرمز را ترک کنند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798896025.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2027-01-02T13:13:23.695504+00:00"
+  "updated_at": "2027-01-02T13:23:23.884026+00:00"
 }
