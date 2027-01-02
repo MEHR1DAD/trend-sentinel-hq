@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31689,
-      "last_read_time": "2027-01-02 08:21:04 UTC"
+      "last_read_id": 31695,
+      "last_read_time": "2027-01-02 08:40:43 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11794,
-      "last_read_time": "2027-01-02 08:20:26 UTC"
+      "last_read_id": 11816,
+      "last_read_time": "2027-01-02 08:48:22 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79733,
@@ -26,7 +26,7 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1798876998.7445133,
+    "@DidebanJang": 1798879014.4522293,
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798865619.4245985
   },
@@ -99,8 +99,43 @@
       "output_text": "شلیک موشک‌های آمریکایی از کویت به سمت ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
       "is_seismic": false,
       "last_edit_timestamp": 1798877015.0
+    },
+    "withyashar_31694": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1914,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 پرتاب موشک از امیدیه\n\n📷 <a href=\"https://t.me/withyashar/31694\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1914,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 پرتاب موشک از امیدیه\n\n📷 <a href=\"https://t.me/withyashar/31694\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 31694,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "پرتاب موشک از امیدیه\n@WarRoom",
+          "output_text": "پرتاب موشک از امیدیه\n@WarRoom",
+          "last_edit_timestamp": 1798879014.4522262
+        }
+      ],
+      "active_text_source": "withyashar_31694",
+      "sent_timestamp": 1798879014.7559776,
+      "source_node": "withyashar",
+      "msg_id": 31694,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "پرتاب موشک از امیدیه\n@WarRoom",
+      "output_text": "پرتاب موشک از امیدیه\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798879013.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2027-01-02T08:22:18.110421+00:00"
+  "updated_at": "2027-01-02T08:48:54.686587+00:00"
 }
