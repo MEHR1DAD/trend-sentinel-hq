@@ -1,12 +1,12 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31695,
-      "last_read_time": "2027-01-02 08:40:43 UTC"
+      "last_read_id": 31699,
+      "last_read_time": "2027-01-02 09:06:06 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11816,
-      "last_read_time": "2027-01-02 08:48:22 UTC"
+      "last_read_id": 11846,
+      "last_read_time": "2027-01-02 09:14:20 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79733,
@@ -31,75 +31,6 @@
     "@DidebanEterazat": 1798865619.4245985
   },
   "sent_alerts_map": {
-    "Ali_bk_8_11774": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1912,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 یک پهپاد بر فراز میناب\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11774\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1912,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 یک پهپاد بر فراز میناب\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11774\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11774,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "یک پهپاد بر فراز میناب\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nA drone over Minab",
-          "output_text": "یک پهپاد بر فراز میناب\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-          "last_edit_timestamp": 1798876698.7952363
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11774",
-      "sent_timestamp": 1798876699.3777108,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11774,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "یک پهپاد بر فراز میناب\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nA drone over Minab",
-      "output_text": "یک پهپاد بر فراز میناب\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-      "is_seismic": false
-    },
-    "Ali_bk_8_11776": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1913,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 شلیک موشک‌های آمریکایی از کویت به سمت ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11776\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1913,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 شلیک موشک‌های آمریکایی از کویت به سمت ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11776\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11776,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "شلیک موشک‌های آمریکایی از کویت به سمت ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nUS missiles launched from Kuwait toward Iran",
-          "output_text": "شلیک موشک‌های آمریکایی از کویت به سمت ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-          "last_edit_timestamp": 1798877015.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11776",
-      "sent_timestamp": 1798876999.3783157,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11776,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "شلیک موشک‌های آمریکایی از کویت به سمت ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nUS missiles launched from Kuwait toward Iran",
-      "output_text": "شلیک موشک‌های آمریکایی از کویت به سمت ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798877015.0
-    },
     "withyashar_31694": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1914,
@@ -134,8 +65,42 @@
       "output_text": "پرتاب موشک از امیدیه\n@WarRoom",
       "is_seismic": false,
       "last_edit_timestamp": 1798879013.0
+    },
+    "Ali_bk_8_11833": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1915,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 به نام خداوند درهم‌شکننده ستمگران\n\n🔹 رئیس‌جمهور دروغگوی آمریکا که مانند همیشه و بدون هیچ توجیه موجهی جنگ با ایران را آغاز کرد، این بار برای توجیه جنگ غیرقانونی خود به دروغ‌های جدیدی متوسل شده است. هدف او رهایی از موج نفرت و نارضایتی افکار عمومی آمریکا و مردم سراسر جهان است که بارها و به شیوه‌های مختلف، از جمله در انتخابات اخیر، مخالفت خود را با جنگ‌ها ابراز کرده‌اند.\n\n🔹 اکنون که ادعاهای مربوط به تلاش ایران برای تولید بمب هسته‌ای افشا شده و تأثیر خود را از دست داده است، رئیس‌جمهور آمریکا این بار به دروغ‌های جدیدی مانند ادعای تولید سلاح‌های شیمیایی و برنامه‌ریزی برای ترور تمامی شخصیت‌های آمریکایی متوسل شده است.\n\n🔹 او آگاه نیست که این دروغ‌ها نیز مانند ادعاهای قبلی افشا خواهند شد؛ زیرا مردم بیدار شده‌اند و حاکمان کاخ سفید و مقام‌های دولت آمریکا را از دروغگوترین حاکمان تاریخ می‌دانند. مردم از ابراز نارضایتی خود نسبت به ارتش آمریکا که کودکان را می‌کشد، مطالبه تعطیلی پایگاه‌های آن در کشورهای مختلف و گسترش نفوذ خود در میدان دست نخواهند کشید.\n\n🔹 موضوع روشن است: تجاوز غیرموجه و کشتارهای وحشیانه علیه غیرنظامیان با هدف تحقق خواسته‌های جاه‌طلبانه و سلطه بر یک ملت، خواسته‌هایی هستند که هرگز محقق نخواهند شد؛ بلکه این تجاوز با پاسخی تاریخی و دردناک روبه‌رو خواهد شد و رنج رئیس‌جمهور آمریکا را افزایش داده و او را مأیوس‌تر خواهد کرد.\n\n﴿و پیروزی جز از جانب خداوند شکست‌ناپذیر و حکیم نیست﴾ سپاه پاسداران انقلاب اسلامی\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11833\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1915,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 به نام خداوند درهم‌شکننده ستمگران\n\n🔹 رئیس‌جمهور دروغگوی آمریکا که مانند همیشه و بدون هیچ توجیه موجهی جنگ با ایران را آغاز کرد، این بار برای توجیه جنگ غیرقانونی خود به دروغ‌های جدیدی متوسل شده است. هدف او رهایی از موج نفرت و نارضایتی افکار عمومی آمریکا و مردم سراسر جهان است که بارها و به شیوه‌های مختلف، از جمله در انتخابات اخیر، مخالفت خود را با جنگ‌ها ابراز کرده‌اند.\n\n🔹 اکنون که ادعاهای مربوط به تلاش ایران برای تولید بمب هسته‌ای افشا شده و تأثیر خود را از دست داده است، رئیس‌جمهور آمریکا این بار به دروغ‌های جدیدی مانند ادعای تولید سلاح‌های شیمیایی و برنامه‌ریزی برای ترور تمامی شخصیت‌های آمریکایی متوسل شده است.\n\n🔹 او آگاه نیست که این دروغ‌ها نیز مانند ادعاهای قبلی افشا خواهند شد؛ زیرا مردم بیدار شده‌اند و حاکمان کاخ سفید و مقام‌های دولت آمریکا را از دروغگوترین حاکمان تاریخ می‌دانند. مردم از ابراز نارضایتی خود نسبت به ارتش آمریکا که کودکان را می‌کشد، مطالبه تعطیلی پایگاه‌های آن در کشورهای مختلف و گسترش نفوذ خود در میدان دست نخواهند کشید.\n\n🔹 موضوع روشن است: تجاوز غیرموجه و کشتارهای وحشیانه علیه غیرنظامیان با هدف تحقق خواسته‌های جاه‌طلبانه و سلطه بر یک ملت، خواسته‌هایی هستند که هرگز محقق نخواهند شد؛ بلکه این تجاوز با پاسخی تاریخی و دردناک روبه‌رو خواهد شد و رنج رئیس‌جمهور آمریکا را افزایش داده و او را مأیوس‌تر خواهد کرد.\n\n﴿و پیروزی جز از جانب خداوند شکست‌ناپذیر و حکیم نیست﴾ سپاه پاسداران انقلاب اسلامی\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11833\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11833,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "به نام خداوند درهم‌شکننده ستمگران\n\n🔹 رئیس‌جمهور دروغگوی آمریکا که مانند همیشه و بدون هیچ توجیه موجهی جنگ با ایران را آغاز کرد، این بار برای توجیه جنگ غیرقانونی خود به دروغ‌های جدیدی متوسل شده است. هدف او رهایی از موج نفرت و نارضایتی افکار عمومی آمریکا و مردم سراسر جهان است که بارها و به شیوه‌های مختلف، از جمله در انتخابات اخیر، مخالفت خود را با جنگ‌ها ابراز کرده‌اند.\n\n🔹 اکنون که ادعاهای مربوط به تلاش ایران برای تولید بمب هسته‌ای افشا شده و تأثیر خود را از دست داده است، رئیس‌جمهور آمریکا این بار به دروغ‌های جدیدی مانند ادعای تولید سلاح‌های شیمیایی و برنامه‌ریزی برای ترور تمامی شخصیت‌های آمریکایی متوسل شده است.\n\n🔹 او آگاه نیست که این دروغ‌ها نیز مانند ادعاهای قبلی افشا خواهند شد؛ زیرا مردم بیدار شده‌اند و حاکمان کاخ سفید و مقام‌های دولت آمریکا را از دروغگوترین حاکمان تاریخ می‌دانند. مردم از ابراز نارضایتی خود نسبت به ارتش آمریکا که کودکان را می‌کشد، مطالبه تعطیلی پایگاه‌های آن در کشورهای مختلف و گسترش نفوذ خود در میدان دست نخواهند کشید.\n\n🔹 موضوع روشن است: تجاوز غیرموجه و کشتارهای وحشیانه علیه غیرنظامیان با هدف تحقق خواسته‌های جاه‌طلبانه و سلطه بر یک ملت، خواسته‌هایی هستند که هرگز محقق نخواهند شد؛ بلکه این تجاوز با پاسخی تاریخی و دردناک روبه‌رو خواهد شد و رنج رئیس‌جمهور آمریکا را افزایش داده و او را مأیوس‌تر خواهد کرد.\n\n﴿و پیروزی جز از جانب خداوند شکست‌ناپذیر و حکیم نیست﴾\nسپاه پاسداران انقلاب اسلامی\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nIn the name of Allah, the Subduer of the Tyrants\n\n🔹 The lying US president, who started the war with Iran as he always does, without any valid justification, is once again resorting to new lies to try to justify his illegal war. His aim is to escape the wave of hatred and resentment he faces from American public opinion and people around the world, who have repeatedly expressed their rejection of wars in various ways, including through the recent elections.\n\n🔹 Now that the allegations that Iran is seeking to produce a nuclear bomb have been exposed and lost their impact, the US president has resorted to new lies this time, such as claims that Iran is producing chemical weapons and planning to assassinate all American figures.\n\n🔹 Unaware that these lies, like the previous allegations, will also be exposed, as people have awakened and regard the White House rulers and US government officials as among the most dishonest rulers in history. They will not stop expressing their resentment toward the US military, which kills children, demanding the closure of its bases in various countries, or expanding their influence on the ground.\n\n🔹 The matter is clear: the unjustified aggression and brutal massacres committed against civilians, aimed at achieving ambitious demands and dominating a nation, are demands that will never be fulfilled. Rather, this aggression will face a historic and painful response, increasing the US president's suffering and making him even more desperate.\n\n﴿And victory comes only from Allah, the Almighty, the All-Wise﴾\nIslamic Revolutionary Guard Corps",
+          "output_text": "به نام خداوند درهم‌شکننده ستمگران\n\n🔹 رئیس‌جمهور دروغگوی آمریکا که مانند همیشه و بدون هیچ توجیه موجهی جنگ با ایران را آغاز کرد، این بار برای توجیه جنگ غیرقانونی خود به دروغ‌های جدیدی متوسل شده است. هدف او رهایی از موج نفرت و نارضایتی افکار عمومی آمریکا و مردم سراسر جهان است که بارها و به شیوه‌های مختلف، از جمله در انتخابات اخیر، مخالفت خود را با جنگ‌ها ابراز کرده‌اند.\n\n🔹 اکنون که ادعاهای مربوط به تلاش ایران برای تولید بمب هسته‌ای افشا شده و تأثیر خود را از دست داده است، رئیس‌جمهور آمریکا این بار به دروغ‌های جدیدی مانند ادعای تولید سلاح‌های شیمیایی و برنامه‌ریزی برای ترور تمامی شخصیت‌های آمریکایی متوسل شده است.\n\n🔹 او آگاه نیست که این دروغ‌ها نیز مانند ادعاهای قبلی افشا خواهند شد؛ زیرا مردم بیدار شده‌اند و حاکمان کاخ سفید و مقام‌های دولت آمریکا را از دروغگوترین حاکمان تاریخ می‌دانند. مردم از ابراز نارضایتی خود نسبت به ارتش آمریکا که کودکان را می‌کشد، مطالبه تعطیلی پایگاه‌های آن در کشورهای مختلف و گسترش نفوذ خود در میدان دست نخواهند کشید.\n\n🔹 موضوع روشن است: تجاوز غیرموجه و کشتارهای وحشیانه علیه غیرنظامیان با هدف تحقق خواسته‌های جاه‌طلبانه و سلطه بر یک ملت، خواسته‌هایی هستند که هرگز محقق نخواهند شد؛ بلکه این تجاوز با پاسخی تاریخی و دردناک روبه‌رو خواهد شد و رنج رئیس‌جمهور آمریکا را افزایش داده و او را مأیوس‌تر خواهد کرد.\n\n﴿و پیروزی جز از جانب خداوند شکست‌ناپذیر و حکیم نیست﴾\nسپاه پاسداران انقلاب اسلامی\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798880416.0388782
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11833",
+      "sent_timestamp": 1798880416.507563,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11833,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "به نام خداوند درهم‌شکننده ستمگران\n\n🔹 رئیس‌جمهور دروغگوی آمریکا که مانند همیشه و بدون هیچ توجیه موجهی جنگ با ایران را آغاز کرد، این بار برای توجیه جنگ غیرقانونی خود به دروغ‌های جدیدی متوسل شده است. هدف او رهایی از موج نفرت و نارضایتی افکار عمومی آمریکا و مردم سراسر جهان است که بارها و به شیوه‌های مختلف، از جمله در انتخابات اخیر، مخالفت خود را با جنگ‌ها ابراز کرده‌اند.\n\n🔹 اکنون که ادعاهای مربوط به تلاش ایران برای تولید بمب هسته‌ای افشا شده و تأثیر خود را از دست داده است، رئیس‌جمهور آمریکا این بار به دروغ‌های جدیدی مانند ادعای تولید سلاح‌های شیمیایی و برنامه‌ریزی برای ترور تمامی شخصیت‌های آمریکایی متوسل شده است.\n\n🔹 او آگاه نیست که این دروغ‌ها نیز مانند ادعاهای قبلی افشا خواهند شد؛ زیرا مردم بیدار شده‌اند و حاکمان کاخ سفید و مقام‌های دولت آمریکا را از دروغگوترین حاکمان تاریخ می‌دانند. مردم از ابراز نارضایتی خود نسبت به ارتش آمریکا که کودکان را می‌کشد، مطالبه تعطیلی پایگاه‌های آن در کشورهای مختلف و گسترش نفوذ خود در میدان دست نخواهند کشید.\n\n🔹 موضوع روشن است: تجاوز غیرموجه و کشتارهای وحشیانه علیه غیرنظامیان با هدف تحقق خواسته‌های جاه‌طلبانه و سلطه بر یک ملت، خواسته‌هایی هستند که هرگز محقق نخواهند شد؛ بلکه این تجاوز با پاسخی تاریخی و دردناک روبه‌رو خواهد شد و رنج رئیس‌جمهور آمریکا را افزایش داده و او را مأیوس‌تر خواهد کرد.\n\n﴿و پیروزی جز از جانب خداوند شکست‌ناپذیر و حکیم نیست﴾\nسپاه پاسداران انقلاب اسلامی\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nIn the name of Allah, the Subduer of the Tyrants\n\n🔹 The lying US president, who started the war with Iran as he always does, without any valid justification, is once again resorting to new lies to try to justify his illegal war. His aim is to escape the wave of hatred and resentment he faces from American public opinion and people around the world, who have repeatedly expressed their rejection of wars in various ways, including through the recent elections.\n\n🔹 Now that the allegations that Iran is seeking to produce a nuclear bomb have been exposed and lost their impact, the US president has resorted to new lies this time, such as claims that Iran is producing chemical weapons and planning to assassinate all American figures.\n\n🔹 Unaware that these lies, like the previous allegations, will also be exposed, as people have awakened and regard the White House rulers and US government officials as among the most dishonest rulers in history. They will not stop expressing their resentment toward the US military, which kills children, demanding the closure of its bases in various countries, or expanding their influence on the ground.\n\n🔹 The matter is clear: the unjustified aggression and brutal massacres committed against civilians, aimed at achieving ambitious demands and dominating a nation, are demands that will never be fulfilled. Rather, this aggression will face a historic and painful response, increasing the US president's suffering and making him even more desperate.\n\n﴿And victory comes only from Allah, the Almighty, the All-Wise﴾\nIslamic Revolutionary Guard Corps",
+      "output_text": "به نام خداوند درهم‌شکننده ستمگران\n\n🔹 رئیس‌جمهور دروغگوی آمریکا که مانند همیشه و بدون هیچ توجیه موجهی جنگ با ایران را آغاز کرد، این بار برای توجیه جنگ غیرقانونی خود به دروغ‌های جدیدی متوسل شده است. هدف او رهایی از موج نفرت و نارضایتی افکار عمومی آمریکا و مردم سراسر جهان است که بارها و به شیوه‌های مختلف، از جمله در انتخابات اخیر، مخالفت خود را با جنگ‌ها ابراز کرده‌اند.\n\n🔹 اکنون که ادعاهای مربوط به تلاش ایران برای تولید بمب هسته‌ای افشا شده و تأثیر خود را از دست داده است، رئیس‌جمهور آمریکا این بار به دروغ‌های جدیدی مانند ادعای تولید سلاح‌های شیمیایی و برنامه‌ریزی برای ترور تمامی شخصیت‌های آمریکایی متوسل شده است.\n\n🔹 او آگاه نیست که این دروغ‌ها نیز مانند ادعاهای قبلی افشا خواهند شد؛ زیرا مردم بیدار شده‌اند و حاکمان کاخ سفید و مقام‌های دولت آمریکا را از دروغگوترین حاکمان تاریخ می‌دانند. مردم از ابراز نارضایتی خود نسبت به ارتش آمریکا که کودکان را می‌کشد، مطالبه تعطیلی پایگاه‌های آن در کشورهای مختلف و گسترش نفوذ خود در میدان دست نخواهند کشید.\n\n🔹 موضوع روشن است: تجاوز غیرموجه و کشتارهای وحشیانه علیه غیرنظامیان با هدف تحقق خواسته‌های جاه‌طلبانه و سلطه بر یک ملت، خواسته‌هایی هستند که هرگز محقق نخواهند شد؛ بلکه این تجاوز با پاسخی تاریخی و دردناک روبه‌رو خواهد شد و رنج رئیس‌جمهور آمریکا را افزایش داده و او را مأیوس‌تر خواهد کرد.\n\n﴿و پیروزی جز از جانب خداوند شکست‌ناپذیر و حکیم نیست﴾\nسپاه پاسداران انقلاب اسلامی\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false
     }
   },
   "pending_translations": {},
-  "updated_at": "2027-01-02T08:48:54.686587+00:00"
+  "updated_at": "2027-01-02T09:15:15.093193+00:00"
 }
