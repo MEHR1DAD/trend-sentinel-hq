@@ -1,16 +1,16 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31677,
-      "last_read_time": "2027-01-02 07:29:13 UTC"
+      "last_read_id": 31683,
+      "last_read_time": "2027-01-02 07:54:50 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11752,
-      "last_read_time": "2027-01-02 07:26:38 UTC"
+      "last_read_id": 11770,
+      "last_read_time": "2027-01-02 07:52:58 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79729,
-      "last_read_time": "2027-01-02 06:36:50 UTC"
+      "last_read_id": 79732,
+      "last_read_time": "2027-01-02 07:51:46 UTC"
     },
     "iliaen": {
       "last_read_id": 4817,
@@ -31,41 +31,6 @@
     "@DidebanEterazat": 1798865619.4245985
   },
   "sent_alerts_map": {
-    "Ali_bk_8_11721": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1908,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 سپاه پاسداران:\n\nدر ادامه عملیات «فتح‌المبین» و در چارچوب موج جدید این عملیات، حملاتی به شماری از تأسیسات نظامی آمریکا در منطقه انجام شد که از جمله آن‌ها زیرساخت‌های ارتباطی و پشتیبانی ناوگان پنجم نیروی دریایی آمریکا در بحرین بود که منهدم شدند.\n\nعلاوه بر این، تأسیسات راداری و ارتباطات ماهواره‌ای در عمان، «جبل المرج»، و رادارهای دوربرد «مارتلو» در جزیره غنم هدف حمله قرار گرفتند که همگی منهدم شدند.\n\nرزمندگان نیروی دریایی سپاه پاسداران این عملیات را در چارچوب تکمیل عملیات‌های پیشین این نیرو علیه پایگاه‌های آمریکا در العدید و الظفره در امارات و زیرساخت‌های آمریکا در پایگاه هوایی علی السالم به پایان رساندند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11721\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1908,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 سپاه پاسداران:\n\nدر ادامه عملیات «فتح‌المبین» و در چارچوب موج جدید این عملیات، حملاتی به شماری از تأسیسات نظامی آمریکا در منطقه انجام شد که از جمله آن‌ها زیرساخت‌های ارتباطی و پشتیبانی ناوگان پنجم نیروی دریایی آمریکا در بحرین بود که منهدم شدند.\n\nعلاوه بر این، تأسیسات راداری و ارتباطات ماهواره‌ای در عمان، «جبل المرج»، و رادارهای دوربرد «مارتلو» در جزیره غنم هدف حمله قرار گرفتند که همگی منهدم شدند.\n\nرزمندگان نیروی دریایی سپاه پاسداران این عملیات را در چارچوب تکمیل عملیات‌های پیشین این نیرو علیه پایگاه‌های آمریکا در العدید و الظفره در امارات و زیرساخت‌های آمریکا در پایگاه هوایی علی السالم به پایان رساندند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11721\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11721,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "سپاه پاسداران:\n\nدر ادامه عملیات «فتح‌المبین» و در چارچوب موج جدید این عملیات، حملاتی به شماری از تأسیسات نظامی آمریکا در منطقه انجام شد که از جمله آن‌ها زیرساخت‌های ارتباطی و پشتیبانی ناوگان پنجم نیروی دریایی آمریکا در بحرین بود که منهدم شدند.\n\nعلاوه بر این، تأسیسات راداری و ارتباطات ماهواره‌ای در عمان، «جبل المرج»، و رادارهای دوربرد «مارتلو» در جزیره غنم هدف حمله قرار گرفتند که همگی منهدم شدند.\n\nرزمندگان نیروی دریایی سپاه پاسداران این عملیات را در چارچوب تکمیل عملیات‌های پیشین این نیرو علیه پایگاه‌های آمریکا در العدید و الظفره در امارات و زیرساخت‌های آمریکا در پایگاه هوایی علی السالم به پایان رساندند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nThe IRGC:\n\nAs part of the ongoing \"Operation True Promise\" and the new wave of these operations, attacks were carried out on several US military facilities in the region, including the communications and support infrastructure belonging to the US Navy's Fifth Fleet in Bahrain, which was destroyed.\n\nIn addition, radar and satellite communications facilities at \"Jabal al-Marj\" in Oman, as well as \"Martello\" long-range radars on Ghannam Island, were attacked and all were destroyed.\n\nThe IRGC Navy fighters completed this operation as part of the continuation of previous operations carried out by the force against US bases at Al Udeid and Al Dhafra in the UAE, and US infrastructure at Ali Al Salem Air Base.",
-          "output_text": "سپاه پاسداران:\n\nدر ادامه عملیات «فتح‌المبین» و در چارچوب موج جدید این عملیات، حملاتی به شماری از تأسیسات نظامی آمریکا در منطقه انجام شد که از جمله آن‌ها زیرساخت‌های ارتباطی و پشتیبانی ناوگان پنجم نیروی دریایی آمریکا در بحرین بود که منهدم شدند.\n\nعلاوه بر این، تأسیسات راداری و ارتباطات ماهواره‌ای در عمان، «جبل المرج»، و رادارهای دوربرد «مارتلو» در جزیره غنم هدف حمله قرار گرفتند که همگی منهدم شدند.\n\nرزمندگان نیروی دریایی سپاه پاسداران این عملیات را در چارچوب تکمیل عملیات‌های پیشین این نیرو علیه پایگاه‌های آمریکا در العدید و الظفره در امارات و زیرساخت‌های آمریکا در پایگاه هوایی علی السالم به پایان رساندند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-          "last_edit_timestamp": 1798872139.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11721",
-      "sent_timestamp": 1798872124.043272,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11721,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "سپاه پاسداران:\n\nدر ادامه عملیات «فتح‌المبین» و در چارچوب موج جدید این عملیات، حملاتی به شماری از تأسیسات نظامی آمریکا در منطقه انجام شد که از جمله آن‌ها زیرساخت‌های ارتباطی و پشتیبانی ناوگان پنجم نیروی دریایی آمریکا در بحرین بود که منهدم شدند.\n\nعلاوه بر این، تأسیسات راداری و ارتباطات ماهواره‌ای در عمان، «جبل المرج»، و رادارهای دوربرد «مارتلو» در جزیره غنم هدف حمله قرار گرفتند که همگی منهدم شدند.\n\nرزمندگان نیروی دریایی سپاه پاسداران این عملیات را در چارچوب تکمیل عملیات‌های پیشین این نیرو علیه پایگاه‌های آمریکا در العدید و الظفره در امارات و زیرساخت‌های آمریکا در پایگاه هوایی علی السالم به پایان رساندند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nThe IRGC:\n\nAs part of the ongoing \"Operation True Promise\" and the new wave of these operations, attacks were carried out on several US military facilities in the region, including the communications and support infrastructure belonging to the US Navy's Fifth Fleet in Bahrain, which was destroyed.\n\nIn addition, radar and satellite communications facilities at \"Jabal al-Marj\" in Oman, as well as \"Martello\" long-range radars on Ghannam Island, were attacked and all were destroyed.\n\nThe IRGC Navy fighters completed this operation as part of the continuation of previous operations carried out by the force against US bases at Al Udeid and Al Dhafra in the UAE, and US infrastructure at Ali Al Salem Air Base.",
-      "output_text": "سپاه پاسداران:\n\nدر ادامه عملیات «فتح‌المبین» و در چارچوب موج جدید این عملیات، حملاتی به شماری از تأسیسات نظامی آمریکا در منطقه انجام شد که از جمله آن‌ها زیرساخت‌های ارتباطی و پشتیبانی ناوگان پنجم نیروی دریایی آمریکا در بحرین بود که منهدم شدند.\n\nعلاوه بر این، تأسیسات راداری و ارتباطات ماهواره‌ای در عمان، «جبل المرج»، و رادارهای دوربرد «مارتلو» در جزیره غنم هدف حمله قرار گرفتند که همگی منهدم شدند.\n\nرزمندگان نیروی دریایی سپاه پاسداران این عملیات را در چارچوب تکمیل عملیات‌های پیشین این نیرو علیه پایگاه‌های آمریکا در العدید و الظفره در امارات و زیرساخت‌های آمریکا در پایگاه هوایی علی السالم به پایان رساندند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798872139.0
-    },
     "Ali_bk_8_11733": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1909,
@@ -173,5 +138,5 @@
     }
   },
   "pending_translations": {},
-  "updated_at": "2027-01-02T07:29:29.945317+00:00"
+  "updated_at": "2027-01-02T07:55:55.737931+00:00"
 }
