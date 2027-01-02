@@ -1,16 +1,16 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31683,
-      "last_read_time": "2027-01-02 07:54:50 UTC"
+      "last_read_id": 31689,
+      "last_read_time": "2027-01-02 08:21:04 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11770,
-      "last_read_time": "2027-01-02 07:52:58 UTC"
+      "last_read_id": 11794,
+      "last_read_time": "2027-01-02 08:20:26 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79732,
-      "last_read_time": "2027-01-02 07:51:46 UTC"
+      "last_read_id": 79733,
+      "last_read_time": "2027-01-02 07:58:41 UTC"
     },
     "iliaen": {
       "last_read_id": 4817,
@@ -26,117 +26,81 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1798873442.7348452,
+    "@DidebanJang": 1798876998.7445133,
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798865619.4245985
   },
   "sent_alerts_map": {
-    "Ali_bk_8_11733": {
+    "Ali_bk_8_11774": {
       "target_channel": "@DidebanJang",
-      "bot_msg_id": 1909,
+      "bot_msg_id": 1912,
       "status_icon": "🔕",
-      "last_formatted_text": "🔕 یک پهپاد به سمت هدف خود در شمال ریاض، پایتخت عربستان سعودی، حرکت می‌کند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11733\">@Ali_bk_8</a>",
+      "last_formatted_text": "🔕 یک پهپاد بر فراز میناب\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11774\">@Ali_bk_8</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
-          "bot_msg_id": 1909,
+          "bot_msg_id": 1912,
           "status_icon": "🔕",
-          "last_formatted_text": "🔕 یک پهپاد به سمت هدف خود در شمال ریاض، پایتخت عربستان سعودی، حرکت می‌کند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11733\">@Ali_bk_8</a>"
+          "last_formatted_text": "🔕 یک پهپاد بر فراز میناب\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11774\">@Ali_bk_8</a>"
         }
       ],
       "sources": [
         {
           "source_node": "Ali_bk_8",
-          "msg_id": 11733,
+          "msg_id": 11774,
           "media_icons": "🎥",
           "grouped_id": null,
-          "raw_text": "یک پهپاد به سمت هدف خود در شمال ریاض، پایتخت عربستان سعودی، حرکت می‌کند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nA drone heads towards its target north of the Saudi capital, Riyadh.",
-          "output_text": "یک پهپاد به سمت هدف خود در شمال ریاض، پایتخت عربستان سعودی، حرکت می‌کند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-          "last_edit_timestamp": 1798873044.883517
+          "raw_text": "یک پهپاد بر فراز میناب\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nA drone over Minab",
+          "output_text": "یک پهپاد بر فراز میناب\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798876698.7952363
         }
       ],
-      "active_text_source": "Ali_bk_8_11733",
-      "sent_timestamp": 1798873045.466358,
+      "active_text_source": "Ali_bk_8_11774",
+      "sent_timestamp": 1798876699.3777108,
       "source_node": "Ali_bk_8",
-      "msg_id": 11733,
+      "msg_id": 11774,
       "media_icons": "🎥",
       "grouped_id": null,
-      "raw_text": "یک پهپاد به سمت هدف خود در شمال ریاض، پایتخت عربستان سعودی، حرکت می‌کند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nA drone heads towards its target north of the Saudi capital, Riyadh.",
-      "output_text": "یک پهپاد به سمت هدف خود در شمال ریاض، پایتخت عربستان سعودی، حرکت می‌کند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798873038.0
+      "raw_text": "یک پهپاد بر فراز میناب\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nA drone over Minab",
+      "output_text": "یک پهپاد بر فراز میناب\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false
     },
-    "withyashar_31667": {
+    "Ali_bk_8_11776": {
       "target_channel": "@DidebanJang",
-      "bot_msg_id": 1910,
+      "bot_msg_id": 1913,
       "status_icon": "🚨",
-      "last_formatted_text": "🚨 پرتاب موشک از زنجان\n\n📷 <a href=\"https://t.me/withyashar/31667\">@withyashar</a>",
+      "last_formatted_text": "🚨 شلیک موشک‌های آمریکایی از کویت به سمت ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11776\">@Ali_bk_8</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
-          "bot_msg_id": 1910,
+          "bot_msg_id": 1913,
           "status_icon": "🚨",
-          "last_formatted_text": "🚨 پرتاب موشک از زنجان\n\n📷 <a href=\"https://t.me/withyashar/31667\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 31667,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "پرتاب موشک از زنجان\n@WarRoom",
-          "output_text": "پرتاب موشک از زنجان\n@WarRoom",
-          "last_edit_timestamp": 1798873447.0
-        }
-      ],
-      "active_text_source": "withyashar_31667",
-      "sent_timestamp": 1798873443.3618152,
-      "source_node": "withyashar",
-      "msg_id": 31667,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "پرتاب موشک از زنجان\n@WarRoom",
-      "output_text": "پرتاب موشک از زنجان\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798873447.0
-    },
-    "Ali_bk_8_11742": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1911,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 یک موشک ایرانی از زنجان به سمت رژیم صهیونیستی شلیک می‌شود\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/11742\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1911,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 یک موشک ایرانی از زنجان به سمت رژیم صهیونیستی شلیک می‌شود\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/11742\">@Ali_bk_8</a>"
+          "last_formatted_text": "🚨 شلیک موشک‌های آمریکایی از کویت به سمت ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11776\">@Ali_bk_8</a>"
         }
       ],
       "sources": [
         {
           "source_node": "Ali_bk_8",
-          "msg_id": 11742,
-          "media_icons": "📷",
+          "msg_id": 11776,
+          "media_icons": "🎥",
           "grouped_id": null,
-          "raw_text": "یک موشک ایرانی از زنجان به سمت رژیم صهیونیستی شلیک می‌شود\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAn Iranian missile launches from Zanjan towards the Zionist entity",
-          "output_text": "یک موشک ایرانی از زنجان به سمت رژیم صهیونیستی شلیک می‌شود\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-          "last_edit_timestamp": 1798873869.704449
+          "raw_text": "شلیک موشک‌های آمریکایی از کویت به سمت ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nUS missiles launched from Kuwait toward Iran",
+          "output_text": "شلیک موشک‌های آمریکایی از کویت به سمت ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798877015.0
         }
       ],
-      "active_text_source": "Ali_bk_8_11742",
-      "sent_timestamp": 1798873870.260103,
+      "active_text_source": "Ali_bk_8_11776",
+      "sent_timestamp": 1798876999.3783157,
       "source_node": "Ali_bk_8",
-      "msg_id": 11742,
-      "media_icons": "📷",
+      "msg_id": 11776,
+      "media_icons": "🎥",
       "grouped_id": null,
-      "raw_text": "یک موشک ایرانی از زنجان به سمت رژیم صهیونیستی شلیک می‌شود\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAn Iranian missile launches from Zanjan towards the Zionist entity",
-      "output_text": "یک موشک ایرانی از زنجان به سمت رژیم صهیونیستی شلیک می‌شود\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "raw_text": "شلیک موشک‌های آمریکایی از کویت به سمت ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nUS missiles launched from Kuwait toward Iran",
+      "output_text": "شلیک موشک‌های آمریکایی از کویت به سمت ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
       "is_seismic": false,
-      "last_edit_timestamp": 1798873865.0
+      "last_edit_timestamp": 1798877015.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2027-01-02T07:55:55.737931+00:00"
+  "updated_at": "2027-01-02T08:22:18.110421+00:00"
 }
