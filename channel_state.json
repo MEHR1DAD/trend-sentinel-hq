@@ -1,20 +1,20 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31589,
-      "last_read_time": "2027-01-02 00:42:23 UTC"
+      "last_read_id": 31606,
+      "last_read_time": "2027-01-02 01:09:13 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11486,
-      "last_read_time": "2027-01-02 00:44:48 UTC"
+      "last_read_id": 11508,
+      "last_read_time": "2027-01-02 01:10:38 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79687,
-      "last_read_time": "2027-01-02 00:40:25 UTC"
+      "last_read_id": 79694,
+      "last_read_time": "2027-01-02 01:08:22 UTC"
     },
     "iliaen": {
-      "last_read_id": 4800,
-      "last_read_time": "2027-01-02 00:45:33 UTC"
+      "last_read_id": 4803,
+      "last_read_time": "2027-01-02 01:11:08 UTC"
     },
     "netblocks": {
       "last_read_id": 1596,
@@ -26,367 +26,11 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1798850493.6513855,
+    "@DidebanJang": 1798851894.2670581,
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798847629.380195
   },
   "sent_alerts_map": {
-    "withyashar_31560": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1845,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 پرتاب موشک از خمین\n\n📝 <a href=\"https://t.me/withyashar/31560\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1845,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 پرتاب موشک از خمین\n\n📝 <a href=\"https://t.me/withyashar/31560\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 31560,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "پرتاب موشک از خمین\n@WarRoom",
-          "output_text": "پرتاب موشک از خمین\n@WarRoom",
-          "last_edit_timestamp": 1798847152.0
-        }
-      ],
-      "active_text_source": "withyashar_31560",
-      "sent_timestamp": 1798847151.4938655,
-      "source_node": "withyashar",
-      "msg_id": 31560,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "پرتاب موشک از خمین\n@WarRoom",
-      "output_text": "پرتاب موشک از خمین\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798847152.0
-    },
-    "withyashar_31562": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1846,
-      "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 پرتاب موشک گباری از اصفهان\n\n📷 <a href=\"https://t.me/withyashar/31562\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1846,
-          "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 پرتاب موشک گباری از اصفهان\n\n📷 <a href=\"https://t.me/withyashar/31562\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 31562,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "پرتاب موشک گباری از اصفهان\n@WarRoom",
-          "output_text": "پرتاب موشک گباری از اصفهان\n@WarRoom",
-          "last_edit_timestamp": 1798847309.9324408
-        }
-      ],
-      "active_text_source": "withyashar_31562",
-      "sent_timestamp": 1798847310.4536984,
-      "source_node": "withyashar",
-      "msg_id": 31562,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "پرتاب موشک گباری از اصفهان\n@WarRoom",
-      "output_text": "پرتاب موشک گباری از اصفهان\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798847297.0
-    },
-    "iliaen_4786": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1847,
-      "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 ساعت ۰۳:۲۰ صبح شنبه؛ پس از گذشت دو ساعت از شروع جنگ سوم، انفجارها همچنان در اصفهان، تبریز، ارومیه، بندرعباس، لنگرود، شهریار و کرج ادامه دارد.\n\n📝 <a href=\"https://t.me/iliaen/4786\">@iliaen</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1847,
-          "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 ساعت ۰۳:۲۰ صبح شنبه؛ پس از گذشت دو ساعت از شروع جنگ سوم، انفجارها همچنان در اصفهان، تبریز، ارومیه، بندرعباس، لنگرود، شهریار و کرج ادامه دارد.\n\n📝 <a href=\"https://t.me/iliaen/4786\">@iliaen</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "iliaen",
-          "msg_id": 4786,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "ساعت ۰۳:۲۰ صبح شنبه؛ پس از گذشت دو ساعت از شروع جنگ سوم، انفجارها همچنان در اصفهان، تبریز، ارومیه، بندرعباس، لنگرود، شهریار و کرج ادامه دارد.\n\n@iliaen",
-          "output_text": "ساعت ۰۳:۲۰ صبح شنبه؛ پس از گذشت دو ساعت از شروع جنگ سوم، انفجارها همچنان در اصفهان، تبریز، ارومیه، بندرعباس، لنگرود، شهریار و کرج ادامه دارد.\n\n@iliaen",
-          "last_edit_timestamp": 1798847433.3585162
-        }
-      ],
-      "active_text_source": "iliaen_4786",
-      "sent_timestamp": 1798847433.7662256,
-      "source_node": "iliaen",
-      "msg_id": 4786,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "ساعت ۰۳:۲۰ صبح شنبه؛ پس از گذشت دو ساعت از شروع جنگ سوم، انفجارها همچنان در اصفهان، تبریز، ارومیه، بندرعباس، لنگرود، شهریار و کرج ادامه دارد.\n\n@iliaen",
-      "output_text": "ساعت ۰۳:۲۰ صبح شنبه؛ پس از گذشت دو ساعت از شروع جنگ سوم، انفجارها همچنان در اصفهان، تبریز، ارومیه، بندرعباس، لنگرود، شهریار و کرج ادامه دارد.\n\n@iliaen",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798847423.0
-    },
-    "iliaen_4787": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1848,
-      "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 ساعت ۰۳:۲۰ صبح شنبه؛ چندین انفجار مهیب در شیراز شنیده شد.\n\n📝 <a href=\"https://t.me/iliaen/4787\">@iliaen</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1848,
-          "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 ساعت ۰۳:۲۰ صبح شنبه؛ چندین انفجار مهیب در شیراز شنیده شد.\n\n📝 <a href=\"https://t.me/iliaen/4787\">@iliaen</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "iliaen",
-          "msg_id": 4787,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "ساعت ۰۳:۲۰ صبح شنبه؛ چندین انفجار مهیب در شیراز شنیده شد.\n\n@iliaen",
-          "output_text": "ساعت ۰۳:۲۰ صبح شنبه؛ چندین انفجار مهیب در شیراز شنیده شد.\n\n@iliaen",
-          "last_edit_timestamp": 1798847498.0
-        }
-      ],
-      "active_text_source": "iliaen_4787",
-      "sent_timestamp": 1798847496.2167683,
-      "source_node": "iliaen",
-      "msg_id": 4787,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "ساعت ۰۳:۲۰ صبح شنبه؛ چندین انفجار مهیب در شیراز شنیده شد.\n\n@iliaen",
-      "output_text": "ساعت ۰۳:۲۰ صبح شنبه؛ چندین انفجار مهیب در شیراز شنیده شد.\n\n@iliaen",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798847498.0
-    },
-    "netblocks_1596": {
-      "target_channel": "@DidebanEterazat",
-      "bot_msg_id": 173,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 ⚠️ Confirmed: Live metrics show #Iran is in the midst of a near-total internet blackout as the U.S. and Israel target Iran in a new joint military campaign; the measure is likely to leave the population largely cut off from the outside world\n\n📷 <a href=\"https://t.me/netblocks/1596\">@netblocks</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanEterazat",
-          "bot_msg_id": 173,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 ⚠️ Confirmed: Live metrics show #Iran is in the midst of a near-total internet blackout as the U.S. and Israel target Iran in a new joint military campaign; the measure is likely to leave the population largely cut off from the outside world\n\n📷 <a href=\"https://t.me/netblocks/1596\">@netblocks</a>"
-        },
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1849,
-          "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 ⚠️ Confirmed: Live metrics show #Iran is in the midst of a near-total internet blackout as the U.S. and Israel target Iran in a new joint military campaign; the measure is likely to leave the population largely cut off from the outside world\n\n📷 <a href=\"https://t.me/netblocks/1596\">@netblocks</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "netblocks",
-          "msg_id": 1596,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "⚠️ Confirmed: Live metrics show #Iran is in the midst of a near-total internet blackout as the U.S. and Israel target Iran in a new joint military campaign; the measure is likely to leave the population largely cut off from the outside world",
-          "output_text": "⚠️ Confirmed: Live metrics show #Iran is in the midst of a near-total internet blackout as the U.S. and Israel target Iran in a new joint military campaign; the measure is likely to leave the population largely cut off from the outside world",
-          "last_edit_timestamp": 1798847629.3801894
-        }
-      ],
-      "active_text_source": "netblocks_1596",
-      "sent_timestamp": 1798847630.1306844,
-      "source_node": "netblocks",
-      "msg_id": 1596,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "⚠️ Confirmed: Live metrics show #Iran is in the midst of a near-total internet blackout as the U.S. and Israel target Iran in a new joint military campaign; the measure is likely to leave the population largely cut off from the outside world",
-      "output_text": "⚠️ Confirmed: Live metrics show #Iran is in the midst of a near-total internet blackout as the U.S. and Israel target Iran in a new joint military campaign; the measure is likely to leave the population largely cut off from the outside world",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798847611.0
-    },
-    "iliaen_4788": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1850,
-      "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 ساعت ۰۳:۲۲ صبح شنبه؛ گزارش‌ها از شنیده شدن صدای جنگنده و انفجار در خرمدره (زنجان) و‌کازرون (فارس) حکایت دارد.\n\n📝 <a href=\"https://t.me/iliaen/4788\">@iliaen</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1850,
-          "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 ساعت ۰۳:۲۲ صبح شنبه؛ گزارش‌ها از شنیده شدن صدای جنگنده و انفجار در خرمدره (زنجان) و‌کازرون (فارس) حکایت دارد.\n\n📝 <a href=\"https://t.me/iliaen/4788\">@iliaen</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "iliaen",
-          "msg_id": 4788,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "ساعت ۰۳:۲۲ صبح شنبه؛ گزارش‌ها از شنیده شدن صدای جنگنده و انفجار در خرمدره (زنجان) و‌کازرون (فارس) حکایت دارد.\n\n@iliaen",
-          "output_text": "ساعت ۰۳:۲۲ صبح شنبه؛ گزارش‌ها از شنیده شدن صدای جنگنده و انفجار در خرمدره (زنجان) و‌کازرون (فارس) حکایت دارد.\n\n@iliaen",
-          "last_edit_timestamp": 1798847777.0323894
-        }
-      ],
-      "active_text_source": "iliaen_4788",
-      "sent_timestamp": 1798847777.5500863,
-      "source_node": "iliaen",
-      "msg_id": 4788,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "ساعت ۰۳:۲۲ صبح شنبه؛ گزارش‌ها از شنیده شدن صدای جنگنده و انفجار در خرمدره (زنجان) و‌کازرون (فارس) حکایت دارد.\n\n@iliaen",
-      "output_text": "ساعت ۰۳:۲۲ صبح شنبه؛ گزارش‌ها از شنیده شدن صدای جنگنده و انفجار در خرمدره (زنجان) و‌کازرون (فارس) حکایت دارد.\n\n@iliaen",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798847777.0
-    },
-    "iliaen_4791": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1851,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 ساعت ۰۳:۳۷ صبح شنبه؛ صدای انفجار در اطراف چیتگر تهران شنیده شد.\n\n📝 <a href=\"https://t.me/iliaen/4791\">@iliaen</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1851,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 ساعت ۰۳:۳۷ صبح شنبه؛ صدای انفجار در اطراف چیتگر تهران شنیده شد.\n\n📝 <a href=\"https://t.me/iliaen/4791\">@iliaen</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "iliaen",
-          "msg_id": 4791,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "ساعت ۰۳:۳۷ صبح شنبه؛ صدای انفجار در اطراف چیتگر تهران شنیده شد.\n\n@iliaen",
-          "output_text": "ساعت ۰۳:۳۷ صبح شنبه؛ صدای انفجار در اطراف چیتگر تهران شنیده شد.\n\n@iliaen",
-          "last_edit_timestamp": 1798848522.3179944
-        }
-      ],
-      "active_text_source": "iliaen_4791",
-      "sent_timestamp": 1798848522.7315934,
-      "source_node": "iliaen",
-      "msg_id": 4791,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "ساعت ۰۳:۳۷ صبح شنبه؛ صدای انفجار در اطراف چیتگر تهران شنیده شد.\n\n@iliaen",
-      "output_text": "ساعت ۰۳:۳۷ صبح شنبه؛ صدای انفجار در اطراف چیتگر تهران شنیده شد.\n\n@iliaen",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798848504.0
-    },
-    "Ali_bk_8_11425": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1852,
-      "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 شلیک موشک‌ها از ایران به‌سوی اهداف دشمن ادامه دارد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11425\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1852,
-          "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 شلیک موشک‌ها از ایران به‌سوی اهداف دشمن ادامه دارد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11425\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11425,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "شلیک موشک‌ها از ایران به‌سوی اهداف دشمن ادامه دارد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nMissiles continue to be launched from Iran towards enemy targets.",
-          "output_text": "شلیک موشک‌ها از ایران به‌سوی اهداف دشمن ادامه دارد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-          "last_edit_timestamp": 1798848644.3906875
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11425",
-      "sent_timestamp": 1798848644.7787528,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11425,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "شلیک موشک‌ها از ایران به‌سوی اهداف دشمن ادامه دارد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nMissiles continue to be launched from Iran towards enemy targets.",
-      "output_text": "شلیک موشک‌ها از ایران به‌سوی اهداف دشمن ادامه دارد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798848641.0
-    },
-    "iliaen_4792": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1853,
-      "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 ساعت ۰۳:۴۰ صبح شنبه؛ انفجارهایی دیگر در شیراز، بیدگنه، ملارد، آبیک قزوین و کرج شنیده شد.\n\n📝 <a href=\"https://t.me/iliaen/4792\">@iliaen</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1853,
-          "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 ساعت ۰۳:۴۰ صبح شنبه؛ انفجارهایی دیگر در شیراز، بیدگنه، ملارد، آبیک قزوین و کرج شنیده شد.\n\n📝 <a href=\"https://t.me/iliaen/4792\">@iliaen</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "iliaen",
-          "msg_id": 4792,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "ساعت ۰۳:۴۰ صبح شنبه؛ انفجارهایی دیگر در شیراز، بیدگنه، ملارد، آبیک قزوین و کرج شنیده شد.\n\n@iliaen",
-          "output_text": "ساعت ۰۳:۴۰ صبح شنبه؛ انفجارهایی دیگر در شیراز، بیدگنه، ملارد، آبیک قزوین و کرج شنیده شد.\n\n@iliaen",
-          "last_edit_timestamp": 1798848676.1274571
-        }
-      ],
-      "active_text_source": "iliaen_4792",
-      "sent_timestamp": 1798848676.5417209,
-      "source_node": "iliaen",
-      "msg_id": 4792,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "ساعت ۰۳:۴۰ صبح شنبه؛ انفجارهایی دیگر در شیراز، بیدگنه، ملارد، آبیک قزوین و کرج شنیده شد.\n\n@iliaen",
-      "output_text": "ساعت ۰۳:۴۰ صبح شنبه؛ انفجارهایی دیگر در شیراز، بیدگنه، ملارد، آبیک قزوین و کرج شنیده شد.\n\n@iliaen",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798848676.0
-    },
-    "withyashar_31575": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1854,
-      "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 ۳ انفجار بندر کنگ\n\n📝 <a href=\"https://t.me/withyashar/31575\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1854,
-          "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 ۳ انفجار بندر کنگ\n\n📝 <a href=\"https://t.me/withyashar/31575\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 31575,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "۳ انفجار بندر کنگ\n@WarRoom",
-          "output_text": "۳ انفجار بندر کنگ\n@WarRoom",
-          "last_edit_timestamp": 1798848886.0
-        }
-      ],
-      "active_text_source": "withyashar_31575",
-      "sent_timestamp": 1798848707.8025582,
-      "source_node": "withyashar",
-      "msg_id": 31575,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "۳ انفجار بندر کنگ\n@WarRoom",
-      "output_text": "۳ انفجار بندر کنگ\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798848886.0
-    },
     "Ali_bk_8_11433": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1855,
@@ -775,13 +419,13 @@
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1865,
       "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 در جریان حملات هماهنگ بامداد امروز شنبه، محل اقامت مجتبی خامنه‌ای، محسنی اژه‌ای، محمدباقر قالیباف و احمد وحیدی در تهران و مشهد، هدف اصابت موشک قرار گرفت اما تا کنون کشته شدن آن‌ها مشخص نیست.\n\n📝 <a href=\"https://t.me/iliaen/4800\">@iliaen</a>",
+      "last_formatted_text": "🚨🔕 به گزارش نیویورک‌تایمز، به گفته دو مقام ارشد جمهوری اسلامی و یک عضو سپاه پاسداران، حملات هوایی به تهران، خانه‌های شماری از مقام‌های ارشد جمهوری اسلامی را هدف قرار داده است. خانه‌های هدف قرارگرفته متعلق به محمدرضا عارف، معاون اول رئیس‌جمهوری؛ محمدباقر قالیباف، رئیس مجلس؛ غلامحسین محسنی‌اژه‌ای، رئیس قوه قضاییه؛ و اسکندر مومنی، وزیر کشور، بوده‌اند. این سه منبع همچنین گفتند پناهگاه رهبر جمهوری اسلامی در مشهد نیز هدف حمله قرار گرفته و احمد وحیدی، فرمانده کل سپاه پاسداران، هنگام حمله در کنار رهبر جمهوری اسلامی بوده است.\n\n📝 <a href=\"https://t.me/iliaen/4800\">@iliaen</a>\n📷 <a href=\"https://t.me/VahidOnline/79693\">@VahidOnline</a>",
       "dispatches": [
         {
           "target_channel": "@DidebanJang",
           "bot_msg_id": 1865,
           "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 در جریان حملات هماهنگ بامداد امروز شنبه، محل اقامت مجتبی خامنه‌ای، محسنی اژه‌ای، محمدباقر قالیباف و احمد وحیدی در تهران و مشهد، هدف اصابت موشک قرار گرفت اما تا کنون کشته شدن آن‌ها مشخص نیست.\n\n📝 <a href=\"https://t.me/iliaen/4800\">@iliaen</a>"
+          "last_formatted_text": "🚨🔕 به گزارش نیویورک‌تایمز، به گفته دو مقام ارشد جمهوری اسلامی و یک عضو سپاه پاسداران، حملات هوایی به تهران، خانه‌های شماری از مقام‌های ارشد جمهوری اسلامی را هدف قرار داده است. خانه‌های هدف قرارگرفته متعلق به محمدرضا عارف، معاون اول رئیس‌جمهوری؛ محمدباقر قالیباف، رئیس مجلس؛ غلامحسین محسنی‌اژه‌ای، رئیس قوه قضاییه؛ و اسکندر مومنی، وزیر کشور، بوده‌اند. این سه منبع همچنین گفتند پناهگاه رهبر جمهوری اسلامی در مشهد نیز هدف حمله قرار گرفته و احمد وحیدی، فرمانده کل سپاه پاسداران، هنگام حمله در کنار رهبر جمهوری اسلامی بوده است.\n\n📝 <a href=\"https://t.me/iliaen/4800\">@iliaen</a>\n📷 <a href=\"https://t.me/VahidOnline/79693\">@VahidOnline</a>"
         }
       ],
       "sources": [
@@ -793,27 +437,204 @@
           "raw_text": "در جریان حملات هماهنگ بامداد امروز شنبه، محل اقامت مجتبی خامنه‌ای، محسنی اژه‌ای، محمدباقر قالیباف و احمد وحیدی در تهران و مشهد، هدف اصابت موشک قرار گرفت اما تا کنون کشته شدن آن‌ها مشخص نیست.\n\n@iliaen",
           "output_text": "در جریان حملات هماهنگ بامداد امروز شنبه، محل اقامت مجتبی خامنه‌ای، محسنی اژه‌ای، محمدباقر قالیباف و احمد وحیدی در تهران و مشهد، هدف اصابت موشک قرار گرفت اما تا کنون کشته شدن آن‌ها مشخص نیست.\n\n@iliaen",
           "last_edit_timestamp": 1798850743.482681
+        },
+        {
+          "source_node": "VahidOnline",
+          "msg_id": 79693,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "به گزارش نیویورک‌تایمز، به گفته دو مقام ارشد جمهوری اسلامی و یک عضو سپاه پاسداران، حملات هوایی به تهران، خانه‌های شماری از مقام‌های ارشد جمهوری اسلامی را هدف قرار داده است.\nخانه‌های هدف قرارگرفته متعلق به محمدرضا عارف، معاون اول رئیس‌جمهوری؛ محمدباقر قالیباف، رئیس مجلس؛ غلامحسین محسنی‌اژه‌ای، رئیس قوه قضاییه؛ و اسکندر مومنی، وزیر کشور، بوده‌اند.\nاین سه منبع همچنین گفتند پناهگاه رهبر جمهوری اسلامی در مشهد نیز هدف حمله قرار گرفته و احمد وحیدی، فرمانده کل سپاه پاسداران، هنگام حمله در کنار رهبر جمهوری اسلامی بوده است.\n@VahidOOnLine\n\n📡 @VahidOnline",
+          "output_text": "به گزارش نیویورک‌تایمز، به گفته دو مقام ارشد جمهوری اسلامی و یک عضو سپاه پاسداران، حملات هوایی به تهران، خانه‌های شماری از مقام‌های ارشد جمهوری اسلامی را هدف قرار داده است.\nخانه‌های هدف قرارگرفته متعلق به محمدرضا عارف، معاون اول رئیس‌جمهوری؛ محمدباقر قالیباف، رئیس مجلس؛ غلامحسین محسنی‌اژه‌ای، رئیس قوه قضاییه؛ و اسکندر مومنی، وزیر کشور، بوده‌اند.\nاین سه منبع همچنین گفتند پناهگاه رهبر جمهوری اسلامی در مشهد نیز هدف حمله قرار گرفته و احمد وحیدی، فرمانده کل سپاه پاسداران، هنگام حمله در کنار رهبر جمهوری اسلامی بوده است.\n@VahidOOnLine\n\n📡 @VahidOnline",
+          "last_edit_timestamp": 1798851612.8047407
         }
       ],
-      "active_text_source": "iliaen_4800",
+      "active_text_source": "VahidOnline_79693",
       "sent_timestamp": 1798850744.0220063,
       "source_node": "iliaen",
       "msg_id": 4800,
       "media_icons": "📝",
       "grouped_id": null,
-      "raw_text": "در جریان حملات هماهنگ بامداد امروز شنبه، محل اقامت مجتبی خامنه‌ای، محسنی اژه‌ای، محمدباقر قالیباف و احمد وحیدی در تهران و مشهد، هدف اصابت موشک قرار گرفت اما تا کنون کشته شدن آن‌ها مشخص نیست.\n\n@iliaen",
-      "output_text": "در جریان حملات هماهنگ بامداد امروز شنبه، محل اقامت مجتبی خامنه‌ای، محسنی اژه‌ای، محمدباقر قالیباف و احمد وحیدی در تهران و مشهد، هدف اصابت موشک قرار گرفت اما تا کنون کشته شدن آن‌ها مشخص نیست.\n\n@iliaen",
+      "raw_text": "به گزارش نیویورک‌تایمز، به گفته دو مقام ارشد جمهوری اسلامی و یک عضو سپاه پاسداران، حملات هوایی به تهران، خانه‌های شماری از مقام‌های ارشد جمهوری اسلامی را هدف قرار داده است.\nخانه‌های هدف قرارگرفته متعلق به محمدرضا عارف، معاون اول رئیس‌جمهوری؛ محمدباقر قالیباف، رئیس مجلس؛ غلامحسین محسنی‌اژه‌ای، رئیس قوه قضاییه؛ و اسکندر مومنی، وزیر کشور، بوده‌اند.\nاین سه منبع همچنین گفتند پناهگاه رهبر جمهوری اسلامی در مشهد نیز هدف حمله قرار گرفته و احمد وحیدی، فرمانده کل سپاه پاسداران، هنگام حمله در کنار رهبر جمهوری اسلامی بوده است.\n@VahidOOnLine\n\n📡 @VahidOnline",
+      "output_text": "به گزارش نیویورک‌تایمز، به گفته دو مقام ارشد جمهوری اسلامی و یک عضو سپاه پاسداران، حملات هوایی به تهران، خانه‌های شماری از مقام‌های ارشد جمهوری اسلامی را هدف قرار داده است.\nخانه‌های هدف قرارگرفته متعلق به محمدرضا عارف، معاون اول رئیس‌جمهوری؛ محمدباقر قالیباف، رئیس مجلس؛ غلامحسین محسنی‌اژه‌ای، رئیس قوه قضاییه؛ و اسکندر مومنی، وزیر کشور، بوده‌اند.\nاین سه منبع همچنین گفتند پناهگاه رهبر جمهوری اسلامی در مشهد نیز هدف حمله قرار گرفته و احمد وحیدی، فرمانده کل سپاه پاسداران، هنگام حمله در کنار رهبر جمهوری اسلامی بوده است.\n@VahidOOnLine\n\n📡 @VahidOnline",
       "is_seismic": false,
       "last_edit_timestamp": 1798850737.0
-    }
-  },
-  "pending_translations": {
-    "Ali_bk_8_11393": {
+    },
+    "Ali_bk_8_11491": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1866,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 سپاه پاسداران:\n\nملت قهرمان و انقلابی ایران!\n\nپایداری قهرمانانه و حضور حماسی شما در میدان، دشمنان این سرزمین را به ستوه آورده و به ورطه‌ای کشانده است که به لطف و عنایت خداوند، قادر به رهایی از آن نخواهند بود.\n\nنیمه‌شب گذشته، دشمن آمریکایی و صهیونیستی بار دیگر اشتباه بزرگ و محاسبات راهبردی نادرست خود را تکرار کرد و دوباره تجاوز نظامی به جمهوری اسلامی ایران را آغاز کرد. در عملیاتی گسترده، نقاط مختلفی از میهن عزیزمان را هدف قرار داد، اما به لطف خداوند نتوانست به اهداف شوم خود دست یابد.\n\nاکنون با اتکا به قدرت مطلق خداوند و با پشتیبانی اراده ملت بزرگ ایران، فرماندهان نیروها و یگان‌های سپاه پاسداران انقلاب اسلامی، با هدایت یگان‌های رزمی، حمله موشکی و پهپادی گسترده و قدرتمندی را علیه اهداف آمریکایی و صهیونیستی در مرحله نخست عملیات «فتح‌المبین» اجرا می‌کنند.\n\nرزمندگان اسلام و افسران جوان و کارشناسان سپاه پاسداران، درس‌های سخت و دردناکی به متجاوزان خواهند داد، به‌گونه‌ای که خاطره آن درد تلخ تا سال‌های طولانی از حافظه دشمنان این ملت پاک نخواهد شد.\n\nملت عزیز و پرافتخار ما!\n\nدشمن متجاوز آغازگر این جنگ بود، اما به لطف خداوند، زمان و چگونگی پایان آن در دست فرزندان شجاع و قهرمان شما خواهد بود.\n\nبه شما اطمینان می‌دهیم که به عهدی که با خداوند متعال، دو امام انقلابی، شهدای قهرمان و ملت بزرگ ایران بسته‌ایم، وفادار خواهیم ماند و اجازه نخواهیم داد دشمن متجاوز از نابودی‌ای که خود رقم زده است، جان سالم به در ببرد.\n\nجزئیات عملیات گسترده‌ای که رزمندگان اسلام در حال اجرای آن هستند، متعاقباً به اطلاع ملت شریف، مقاوم و دشمن‌شکن ایران خواهد رسید.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11491\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1866,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 سپاه پاسداران:\n\nملت قهرمان و انقلابی ایران!\n\nپایداری قهرمانانه و حضور حماسی شما در میدان، دشمنان این سرزمین را به ستوه آورده و به ورطه‌ای کشانده است که به لطف و عنایت خداوند، قادر به رهایی از آن نخواهند بود.\n\nنیمه‌شب گذشته، دشمن آمریکایی و صهیونیستی بار دیگر اشتباه بزرگ و محاسبات راهبردی نادرست خود را تکرار کرد و دوباره تجاوز نظامی به جمهوری اسلامی ایران را آغاز کرد. در عملیاتی گسترده، نقاط مختلفی از میهن عزیزمان را هدف قرار داد، اما به لطف خداوند نتوانست به اهداف شوم خود دست یابد.\n\nاکنون با اتکا به قدرت مطلق خداوند و با پشتیبانی اراده ملت بزرگ ایران، فرماندهان نیروها و یگان‌های سپاه پاسداران انقلاب اسلامی، با هدایت یگان‌های رزمی، حمله موشکی و پهپادی گسترده و قدرتمندی را علیه اهداف آمریکایی و صهیونیستی در مرحله نخست عملیات «فتح‌المبین» اجرا می‌کنند.\n\nرزمندگان اسلام و افسران جوان و کارشناسان سپاه پاسداران، درس‌های سخت و دردناکی به متجاوزان خواهند داد، به‌گونه‌ای که خاطره آن درد تلخ تا سال‌های طولانی از حافظه دشمنان این ملت پاک نخواهد شد.\n\nملت عزیز و پرافتخار ما!\n\nدشمن متجاوز آغازگر این جنگ بود، اما به لطف خداوند، زمان و چگونگی پایان آن در دست فرزندان شجاع و قهرمان شما خواهد بود.\n\nبه شما اطمینان می‌دهیم که به عهدی که با خداوند متعال، دو امام انقلابی، شهدای قهرمان و ملت بزرگ ایران بسته‌ایم، وفادار خواهیم ماند و اجازه نخواهیم داد دشمن متجاوز از نابودی‌ای که خود رقم زده است، جان سالم به در ببرد.\n\nجزئیات عملیات گسترده‌ای که رزمندگان اسلام در حال اجرای آن هستند، متعاقباً به اطلاع ملت شریف، مقاوم و دشمن‌شکن ایران خواهد رسید.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11491\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11491,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "سپاه پاسداران:\n\nملت قهرمان و انقلابی ایران!\n\nپایداری قهرمانانه و حضور حماسی شما در میدان، دشمنان این سرزمین را به ستوه آورده و به ورطه‌ای کشانده است که به لطف و عنایت خداوند، قادر به رهایی از آن نخواهند بود.\n\nنیمه‌شب گذشته، دشمن آمریکایی و صهیونیستی بار دیگر اشتباه بزرگ و محاسبات راهبردی نادرست خود را تکرار کرد و دوباره تجاوز نظامی به جمهوری اسلامی ایران را آغاز کرد. در عملیاتی گسترده، نقاط مختلفی از میهن عزیزمان را هدف قرار داد، اما به لطف خداوند نتوانست به اهداف شوم خود دست یابد.\n\nاکنون با اتکا به قدرت مطلق خداوند و با پشتیبانی اراده ملت بزرگ ایران، فرماندهان نیروها و یگان‌های سپاه پاسداران انقلاب اسلامی، با هدایت یگان‌های رزمی، حمله موشکی و پهپادی گسترده و قدرتمندی را علیه اهداف آمریکایی و صهیونیستی در مرحله نخست عملیات «فتح‌المبین» اجرا می‌کنند.\n\nرزمندگان اسلام و افسران جوان و کارشناسان سپاه پاسداران، درس‌های سخت و دردناکی به متجاوزان خواهند داد، به‌گونه‌ای که خاطره آن درد تلخ تا سال‌های طولانی از حافظه دشمنان این ملت پاک نخواهد شد.\n\nملت عزیز و پرافتخار ما!\n\nدشمن متجاوز آغازگر این جنگ بود، اما به لطف خداوند، زمان و چگونگی پایان آن در دست فرزندان شجاع و قهرمان شما خواهد بود.\n\nبه شما اطمینان می‌دهیم که به عهدی که با خداوند متعال، دو امام انقلابی، شهدای قهرمان و ملت بزرگ ایران بسته‌ایم، وفادار خواهیم ماند و اجازه نخواهیم داد دشمن متجاوز از نابودی‌ای که خود رقم زده است، جان سالم به در ببرد.\n\nجزئیات عملیات گسترده‌ای که رزمندگان اسلام در حال اجرای آن هستند، متعاقباً به اطلاع ملت شریف، مقاوم و دشمن‌شکن ایران خواهد رسید.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nThe IRGC:\n\nHeroic and revolutionary Muslim people of Iran!\n\nYour heroic steadfastness and epic presence on the field have exhausted the enemies of this homeland and driven them to an abyss from which they will be unable to escape, thanks to God's grace and protection.\n\nAt midnight last night, the American and Zionist enemy repeated its major mistake and flawed strategic calculations, once again launching a military incursion into the Islamic Republic of Iran. In a large-scale operation, it targeted various locations across our beloved homeland, but thanks to God, it failed to achieve its evil objectives.\n\nNow, relying on the absolute power of God and supported by the will of the great Iranian people, the commanders of the forces and units of the Islamic Revolutionary Guard Corps, directing the combat units, are carrying out an intensive and powerful missile and drone attack against American and Zionist targets in the first phase of Operation \"Fath al-Mubin\".\n\nThe fighters of Islam, and the young officers and experts in the IRGC, will teach the aggressors harsh and painful lessons, to the extent that memories of that bitter pain will remain in the memory of the enemies of this people for many years.\n\nOur dear and glorious people!\n\nThe aggressor enemy was the one that started this war, but thanks to God, the timing and manner of its end will be in the hands of your brave and heroic sons.\n\nWe assure you that we will remain faithful to the covenant we made with Almighty God, with the two revolutionary Imams, with the heroic martyrs, and with the great Iranian people, and we will not allow the aggressor enemy to escape the destruction it has brought upon itself.\n\nThe details of the intensive operation being carried out by the fighters of Islam will be announced later to the noble, resistant and enemy-defeating Iranian people.",
+          "output_text": "سپاه پاسداران:\n\nملت قهرمان و انقلابی ایران!\n\nپایداری قهرمانانه و حضور حماسی شما در میدان، دشمنان این سرزمین را به ستوه آورده و به ورطه‌ای کشانده است که به لطف و عنایت خداوند، قادر به رهایی از آن نخواهند بود.\n\nنیمه‌شب گذشته، دشمن آمریکایی و صهیونیستی بار دیگر اشتباه بزرگ و محاسبات راهبردی نادرست خود را تکرار کرد و دوباره تجاوز نظامی به جمهوری اسلامی ایران را آغاز کرد. در عملیاتی گسترده، نقاط مختلفی از میهن عزیزمان را هدف قرار داد، اما به لطف خداوند نتوانست به اهداف شوم خود دست یابد.\n\nاکنون با اتکا به قدرت مطلق خداوند و با پشتیبانی اراده ملت بزرگ ایران، فرماندهان نیروها و یگان‌های سپاه پاسداران انقلاب اسلامی، با هدایت یگان‌های رزمی، حمله موشکی و پهپادی گسترده و قدرتمندی را علیه اهداف آمریکایی و صهیونیستی در مرحله نخست عملیات «فتح‌المبین» اجرا می‌کنند.\n\nرزمندگان اسلام و افسران جوان و کارشناسان سپاه پاسداران، درس‌های سخت و دردناکی به متجاوزان خواهند داد، به‌گونه‌ای که خاطره آن درد تلخ تا سال‌های طولانی از حافظه دشمنان این ملت پاک نخواهد شد.\n\nملت عزیز و پرافتخار ما!\n\nدشمن متجاوز آغازگر این جنگ بود، اما به لطف خداوند، زمان و چگونگی پایان آن در دست فرزندان شجاع و قهرمان شما خواهد بود.\n\nبه شما اطمینان می‌دهیم که به عهدی که با خداوند متعال، دو امام انقلابی، شهدای قهرمان و ملت بزرگ ایران بسته‌ایم، وفادار خواهیم ماند و اجازه نخواهیم داد دشمن متجاوز از نابودی‌ای که خود رقم زده است، جان سالم به در ببرد.\n\nجزئیات عملیات گسترده‌ای که رزمندگان اسلام در حال اجرای آن هستند، متعاقباً به اطلاع ملت شریف، مقاوم و دشمن‌شکن ایران خواهد رسید.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798851051.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11491",
+      "sent_timestamp": 1798850993.8447104,
       "source_node": "Ali_bk_8",
-      "msg_id": 11393,
-      "timestamp": 1798847629.0915983,
-      "grouped_id": null
+      "msg_id": 11491,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "سپاه پاسداران:\n\nملت قهرمان و انقلابی ایران!\n\nپایداری قهرمانانه و حضور حماسی شما در میدان، دشمنان این سرزمین را به ستوه آورده و به ورطه‌ای کشانده است که به لطف و عنایت خداوند، قادر به رهایی از آن نخواهند بود.\n\nنیمه‌شب گذشته، دشمن آمریکایی و صهیونیستی بار دیگر اشتباه بزرگ و محاسبات راهبردی نادرست خود را تکرار کرد و دوباره تجاوز نظامی به جمهوری اسلامی ایران را آغاز کرد. در عملیاتی گسترده، نقاط مختلفی از میهن عزیزمان را هدف قرار داد، اما به لطف خداوند نتوانست به اهداف شوم خود دست یابد.\n\nاکنون با اتکا به قدرت مطلق خداوند و با پشتیبانی اراده ملت بزرگ ایران، فرماندهان نیروها و یگان‌های سپاه پاسداران انقلاب اسلامی، با هدایت یگان‌های رزمی، حمله موشکی و پهپادی گسترده و قدرتمندی را علیه اهداف آمریکایی و صهیونیستی در مرحله نخست عملیات «فتح‌المبین» اجرا می‌کنند.\n\nرزمندگان اسلام و افسران جوان و کارشناسان سپاه پاسداران، درس‌های سخت و دردناکی به متجاوزان خواهند داد، به‌گونه‌ای که خاطره آن درد تلخ تا سال‌های طولانی از حافظه دشمنان این ملت پاک نخواهد شد.\n\nملت عزیز و پرافتخار ما!\n\nدشمن متجاوز آغازگر این جنگ بود، اما به لطف خداوند، زمان و چگونگی پایان آن در دست فرزندان شجاع و قهرمان شما خواهد بود.\n\nبه شما اطمینان می‌دهیم که به عهدی که با خداوند متعال، دو امام انقلابی، شهدای قهرمان و ملت بزرگ ایران بسته‌ایم، وفادار خواهیم ماند و اجازه نخواهیم داد دشمن متجاوز از نابودی‌ای که خود رقم زده است، جان سالم به در ببرد.\n\nجزئیات عملیات گسترده‌ای که رزمندگان اسلام در حال اجرای آن هستند، متعاقباً به اطلاع ملت شریف، مقاوم و دشمن‌شکن ایران خواهد رسید.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nThe IRGC:\n\nHeroic and revolutionary Muslim people of Iran!\n\nYour heroic steadfastness and epic presence on the field have exhausted the enemies of this homeland and driven them to an abyss from which they will be unable to escape, thanks to God's grace and protection.\n\nAt midnight last night, the American and Zionist enemy repeated its major mistake and flawed strategic calculations, once again launching a military incursion into the Islamic Republic of Iran. In a large-scale operation, it targeted various locations across our beloved homeland, but thanks to God, it failed to achieve its evil objectives.\n\nNow, relying on the absolute power of God and supported by the will of the great Iranian people, the commanders of the forces and units of the Islamic Revolutionary Guard Corps, directing the combat units, are carrying out an intensive and powerful missile and drone attack against American and Zionist targets in the first phase of Operation \"Fath al-Mubin\".\n\nThe fighters of Islam, and the young officers and experts in the IRGC, will teach the aggressors harsh and painful lessons, to the extent that memories of that bitter pain will remain in the memory of the enemies of this people for many years.\n\nOur dear and glorious people!\n\nThe aggressor enemy was the one that started this war, but thanks to God, the timing and manner of its end will be in the hands of your brave and heroic sons.\n\nWe assure you that we will remain faithful to the covenant we made with Almighty God, with the two revolutionary Imams, with the heroic martyrs, and with the great Iranian people, and we will not allow the aggressor enemy to escape the destruction it has brought upon itself.\n\nThe details of the intensive operation being carried out by the fighters of Islam will be announced later to the noble, resistant and enemy-defeating Iranian people.",
+      "output_text": "سپاه پاسداران:\n\nملت قهرمان و انقلابی ایران!\n\nپایداری قهرمانانه و حضور حماسی شما در میدان، دشمنان این سرزمین را به ستوه آورده و به ورطه‌ای کشانده است که به لطف و عنایت خداوند، قادر به رهایی از آن نخواهند بود.\n\nنیمه‌شب گذشته، دشمن آمریکایی و صهیونیستی بار دیگر اشتباه بزرگ و محاسبات راهبردی نادرست خود را تکرار کرد و دوباره تجاوز نظامی به جمهوری اسلامی ایران را آغاز کرد. در عملیاتی گسترده، نقاط مختلفی از میهن عزیزمان را هدف قرار داد، اما به لطف خداوند نتوانست به اهداف شوم خود دست یابد.\n\nاکنون با اتکا به قدرت مطلق خداوند و با پشتیبانی اراده ملت بزرگ ایران، فرماندهان نیروها و یگان‌های سپاه پاسداران انقلاب اسلامی، با هدایت یگان‌های رزمی، حمله موشکی و پهپادی گسترده و قدرتمندی را علیه اهداف آمریکایی و صهیونیستی در مرحله نخست عملیات «فتح‌المبین» اجرا می‌کنند.\n\nرزمندگان اسلام و افسران جوان و کارشناسان سپاه پاسداران، درس‌های سخت و دردناکی به متجاوزان خواهند داد، به‌گونه‌ای که خاطره آن درد تلخ تا سال‌های طولانی از حافظه دشمنان این ملت پاک نخواهد شد.\n\nملت عزیز و پرافتخار ما!\n\nدشمن متجاوز آغازگر این جنگ بود، اما به لطف خداوند، زمان و چگونگی پایان آن در دست فرزندان شجاع و قهرمان شما خواهد بود.\n\nبه شما اطمینان می‌دهیم که به عهدی که با خداوند متعال، دو امام انقلابی، شهدای قهرمان و ملت بزرگ ایران بسته‌ایم، وفادار خواهیم ماند و اجازه نخواهیم داد دشمن متجاوز از نابودی‌ای که خود رقم زده است، جان سالم به در ببرد.\n\nجزئیات عملیات گسترده‌ای که رزمندگان اسلام در حال اجرای آن هستند، متعاقباً به اطلاع ملت شریف، مقاوم و دشمن‌شکن ایران خواهد رسید.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798851051.0
+    },
+    "Ali_bk_8_11493": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1867,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 سازمان حشد شعبی:\n\nمقر ریاست ستاد سازمان حشد شعبی در منطقه سبز، به همراه سه موضع دیگر، هدف حملات جنایتکارانه قرار گرفت. این حملات همچنین مقر تیپ نوزدهم در منطقه عکاشات، در جنوب شهرستان القائم؛ یک حسینیه در منطقه بوبیات در استان کربلای مقدس؛ و مقر پشتیبانی لجستیکی حشد شعبی در شهرستان طوزخورماتو در استان صلاح‌الدین را هدف قرار دادند.\n\nاین حملات خائنانه به شهادت و زخمی شدن شماری انجامید و خسارات مادی نیز برجای گذاشت که به دلیل شرایط امنیتی کنونی، هنوز میزان کامل آن‌ها مشخص نشده است.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11493\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1867,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 سازمان حشد شعبی:\n\nمقر ریاست ستاد سازمان حشد شعبی در منطقه سبز، به همراه سه موضع دیگر، هدف حملات جنایتکارانه قرار گرفت. این حملات همچنین مقر تیپ نوزدهم در منطقه عکاشات، در جنوب شهرستان القائم؛ یک حسینیه در منطقه بوبیات در استان کربلای مقدس؛ و مقر پشتیبانی لجستیکی حشد شعبی در شهرستان طوزخورماتو در استان صلاح‌الدین را هدف قرار دادند.\n\nاین حملات خائنانه به شهادت و زخمی شدن شماری انجامید و خسارات مادی نیز برجای گذاشت که به دلیل شرایط امنیتی کنونی، هنوز میزان کامل آن‌ها مشخص نشده است.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11493\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11493,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "سازمان حشد شعبی:\n\nمقر ریاست ستاد سازمان حشد شعبی در منطقه سبز، به همراه سه موضع دیگر، هدف حملات جنایتکارانه قرار گرفت. این حملات همچنین مقر تیپ نوزدهم در منطقه عکاشات، در جنوب شهرستان القائم؛ یک حسینیه در منطقه بوبیات در استان کربلای مقدس؛ و مقر پشتیبانی لجستیکی حشد شعبی در شهرستان طوزخورماتو در استان صلاح‌الدین را هدف قرار دادند.\n\nاین حملات خائنانه به شهادت و زخمی شدن شماری انجامید و خسارات مادی نیز برجای گذاشت که به دلیل شرایط امنیتی کنونی، هنوز میزان کامل آن‌ها مشخص نشده است.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nPopular Mobilization Forces:\n\nThe headquarters of the Popular Mobilization Forces (PMF) Chief of Staff in the Green Zone, along with three other sites, came under criminal attacks. The strikes also targeted the headquarters of the 19th Brigade in the Akashat area, south of Al-Qaim district; a Husseiniya in the Al-Bubiyat area of Karbala province; and the PMF's logistical support headquarters in Tuz Khurmatu district, Salah al-Din province.\n\nThe treacherous attacks resulted in several martyrs and wounded, in addition to material damage whose full extent has yet to be determined due to the prevailing security conditions.",
+          "output_text": "سازمان حشد شعبی:\n\nمقر ریاست ستاد سازمان حشد شعبی در منطقه سبز، به همراه سه موضع دیگر، هدف حملات جنایتکارانه قرار گرفت. این حملات همچنین مقر تیپ نوزدهم در منطقه عکاشات، در جنوب شهرستان القائم؛ یک حسینیه در منطقه بوبیات در استان کربلای مقدس؛ و مقر پشتیبانی لجستیکی حشد شعبی در شهرستان طوزخورماتو در استان صلاح‌الدین را هدف قرار دادند.\n\nاین حملات خائنانه به شهادت و زخمی شدن شماری انجامید و خسارات مادی نیز برجای گذاشت که به دلیل شرایط امنیتی کنونی، هنوز میزان کامل آن‌ها مشخص نشده است.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798851170.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11493",
+      "sent_timestamp": 1798851150.9775672,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11493,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "سازمان حشد شعبی:\n\nمقر ریاست ستاد سازمان حشد شعبی در منطقه سبز، به همراه سه موضع دیگر، هدف حملات جنایتکارانه قرار گرفت. این حملات همچنین مقر تیپ نوزدهم در منطقه عکاشات، در جنوب شهرستان القائم؛ یک حسینیه در منطقه بوبیات در استان کربلای مقدس؛ و مقر پشتیبانی لجستیکی حشد شعبی در شهرستان طوزخورماتو در استان صلاح‌الدین را هدف قرار دادند.\n\nاین حملات خائنانه به شهادت و زخمی شدن شماری انجامید و خسارات مادی نیز برجای گذاشت که به دلیل شرایط امنیتی کنونی، هنوز میزان کامل آن‌ها مشخص نشده است.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nPopular Mobilization Forces:\n\nThe headquarters of the Popular Mobilization Forces (PMF) Chief of Staff in the Green Zone, along with three other sites, came under criminal attacks. The strikes also targeted the headquarters of the 19th Brigade in the Akashat area, south of Al-Qaim district; a Husseiniya in the Al-Bubiyat area of Karbala province; and the PMF's logistical support headquarters in Tuz Khurmatu district, Salah al-Din province.\n\nThe treacherous attacks resulted in several martyrs and wounded, in addition to material damage whose full extent has yet to be determined due to the prevailing security conditions.",
+      "output_text": "سازمان حشد شعبی:\n\nمقر ریاست ستاد سازمان حشد شعبی در منطقه سبز، به همراه سه موضع دیگر، هدف حملات جنایتکارانه قرار گرفت. این حملات همچنین مقر تیپ نوزدهم در منطقه عکاشات، در جنوب شهرستان القائم؛ یک حسینیه در منطقه بوبیات در استان کربلای مقدس؛ و مقر پشتیبانی لجستیکی حشد شعبی در شهرستان طوزخورماتو در استان صلاح‌الدین را هدف قرار دادند.\n\nاین حملات خائنانه به شهادت و زخمی شدن شماری انجامید و خسارات مادی نیز برجای گذاشت که به دلیل شرایط امنیتی کنونی، هنوز میزان کامل آن‌ها مشخص نشده است.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798851170.0
+    },
+    "withyashar_31597": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1868,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 ‏سپاه تروریستی پاسداران در پی حملات آمریکا و اسرائیل به ایران در بیانیه‌ای اعلام کرد در موج نخست عملیات «فتح‌المبین» با موشک و پهپاد به اهداف آمریکا و اسرائیل حمله می‌کند. سپاه افزود «زمان و چگونگی پایان» جنگ در اختیار نیروهای جمهوری اسهالی خواهد بود\n\n📝 <a href=\"https://t.me/withyashar/31597\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1868,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 ‏سپاه تروریستی پاسداران در پی حملات آمریکا و اسرائیل به ایران در بیانیه‌ای اعلام کرد در موج نخست عملیات «فتح‌المبین» با موشک و پهپاد به اهداف آمریکا و اسرائیل حمله می‌کند. سپاه افزود «زمان و چگونگی پایان» جنگ در اختیار نیروهای جمهوری اسهالی خواهد بود\n\n📝 <a href=\"https://t.me/withyashar/31597\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 31597,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "‏سپاه تروریستی پاسداران در پی حملات آمریکا و اسرائیل به ایران در بیانیه‌ای اعلام کرد در موج نخست عملیات «فتح‌المبین» با موشک و پهپاد به اهداف آمریکا و اسرائیل حمله می‌کند. سپاه افزود «زمان و چگونگی پایان» جنگ در اختیار نیروهای جمهوری اسهالی خواهد بود\n@WarRoom",
+          "output_text": "‏سپاه تروریستی پاسداران در پی حملات آمریکا و اسرائیل به ایران در بیانیه‌ای اعلام کرد در موج نخست عملیات «فتح‌المبین» با موشک و پهپاد به اهداف آمریکا و اسرائیل حمله می‌کند. سپاه افزود «زمان و چگونگی پایان» جنگ در اختیار نیروهای جمهوری اسهالی خواهد بود\n@WarRoom",
+          "last_edit_timestamp": 1798851244.897233
+        }
+      ],
+      "active_text_source": "withyashar_31597",
+      "sent_timestamp": 1798851245.4171906,
+      "source_node": "withyashar",
+      "msg_id": 31597,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "‏سپاه تروریستی پاسداران در پی حملات آمریکا و اسرائیل به ایران در بیانیه‌ای اعلام کرد در موج نخست عملیات «فتح‌المبین» با موشک و پهپاد به اهداف آمریکا و اسرائیل حمله می‌کند. سپاه افزود «زمان و چگونگی پایان» جنگ در اختیار نیروهای جمهوری اسهالی خواهد بود\n@WarRoom",
+      "output_text": "‏سپاه تروریستی پاسداران در پی حملات آمریکا و اسرائیل به ایران در بیانیه‌ای اعلام کرد در موج نخست عملیات «فتح‌المبین» با موشک و پهپاد به اهداف آمریکا و اسرائیل حمله می‌کند. سپاه افزود «زمان و چگونگی پایان» جنگ در اختیار نیروهای جمهوری اسهالی خواهد بود\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798851225.0
+    },
+    "Ali_bk_8_11498": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1869,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 به نظر می‌رسد رژیم‌های خلیج فارس در دور قبلی ادب نشدند و این دور برای آن‌ها دردناک خواهد بود.\n\nتصاویری از بحرین از لحظه شلیک موشک‌ها به سمت ایران.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11498\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1869,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 به نظر می‌رسد رژیم‌های خلیج فارس در دور قبلی ادب نشدند و این دور برای آن‌ها دردناک خواهد بود.\n\nتصاویری از بحرین از لحظه شلیک موشک‌ها به سمت ایران.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11498\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11498,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "به نظر می‌رسد رژیم‌های خلیج فارس در دور قبلی ادب نشدند و این دور برای آن‌ها دردناک خواهد بود.\n\nتصاویری از بحرین از لحظه شلیک موشک‌ها به سمت ایران.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nIt seems the Gulf regimes did not learn their lesson in the previous round, and this round will be painful for them.\n\nFootage from Bahrain showing the moment missiles were launched toward Iran.",
+          "output_text": "به نظر می‌رسد رژیم‌های خلیج فارس در دور قبلی ادب نشدند و این دور برای آن‌ها دردناک خواهد بود.\n\nتصاویری از بحرین از لحظه شلیک موشک‌ها به سمت ایران.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798851562.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11498",
+      "sent_timestamp": 1798851524.1583953,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11498,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "به نظر می‌رسد رژیم‌های خلیج فارس در دور قبلی ادب نشدند و این دور برای آن‌ها دردناک خواهد بود.\n\nتصاویری از بحرین از لحظه شلیک موشک‌ها به سمت ایران.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nIt seems the Gulf regimes did not learn their lesson in the previous round, and this round will be painful for them.\n\nFootage from Bahrain showing the moment missiles were launched toward Iran.",
+      "output_text": "به نظر می‌رسد رژیم‌های خلیج فارس در دور قبلی ادب نشدند و این دور برای آن‌ها دردناک خواهد بود.\n\nتصاویری از بحرین از لحظه شلیک موشک‌ها به سمت ایران.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798851562.0
+    },
+    "iliaen_4802": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1870,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 ساعت ۰۴:۳۳ صبح شنبه؛ تعداد ۲ انفجار در شیراز شنیده شد.\n\n📝 <a href=\"https://t.me/iliaen/4802\">@iliaen</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1870,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 ساعت ۰۴:۳۳ صبح شنبه؛ تعداد ۲ انفجار در شیراز شنیده شد.\n\n📝 <a href=\"https://t.me/iliaen/4802\">@iliaen</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "iliaen",
+          "msg_id": 4802,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "ساعت ۰۴:۳۳ صبح شنبه؛ تعداد ۲ انفجار در شیراز شنیده شد.\n\n@iliaen",
+          "output_text": "ساعت ۰۴:۳۳ صبح شنبه؛ تعداد ۲ انفجار در شیراز شنیده شد.\n\n@iliaen",
+          "last_edit_timestamp": 1798851894.2670534
+        }
+      ],
+      "active_text_source": "iliaen_4802",
+      "sent_timestamp": 1798851894.7732553,
+      "source_node": "iliaen",
+      "msg_id": 4802,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "ساعت ۰۴:۳۳ صبح شنبه؛ تعداد ۲ انفجار در شیراز شنیده شد.\n\n@iliaen",
+      "output_text": "ساعت ۰۴:۳۳ صبح شنبه؛ تعداد ۲ انفجار در شیراز شنیده شد.\n\n@iliaen",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798851875.0
     }
   },
-  "updated_at": "2027-01-02T00:45:44.850739+00:00"
+  "pending_translations": {},
+  "updated_at": "2027-01-02T01:12:12.310895+00:00"
 }
