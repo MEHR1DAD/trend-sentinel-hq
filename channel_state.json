@@ -1,20 +1,20 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31621,
-      "last_read_time": "2027-01-02 01:58:27 UTC"
+      "last_read_id": 31633,
+      "last_read_time": "2027-01-02 02:29:00 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11558,
-      "last_read_time": "2027-01-02 02:00:50 UTC"
+      "last_read_id": 11578,
+      "last_read_time": "2027-01-02 02:30:35 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79698,
-      "last_read_time": "2027-01-02 01:39:11 UTC"
+      "last_read_id": 79703,
+      "last_read_time": "2027-01-02 02:18:52 UTC"
     },
     "iliaen": {
-      "last_read_id": 4814,
-      "last_read_time": "2027-01-02 02:04:28 UTC"
+      "last_read_id": 4815,
+      "last_read_time": "2027-01-02 02:28:25 UTC"
     },
     "netblocks": {
       "last_read_id": 1596,
@@ -26,115 +26,11 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1798855471.1968334,
+    "@DidebanJang": 1798856906.6927092,
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798847629.380195
   },
   "sent_alerts_map": {
-    "iliaen_4804": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1871,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 پل شهید کلانتری (محل اتصال ارومیه به تبریز) در اثر اصابت موشک تخریب شد.\n\n📝 <a href=\"https://t.me/iliaen/4804\">@iliaen</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1871,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 پل شهید کلانتری (محل اتصال ارومیه به تبریز) در اثر اصابت موشک تخریب شد.\n\n📝 <a href=\"https://t.me/iliaen/4804\">@iliaen</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "iliaen",
-          "msg_id": 4804,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "پل شهید کلانتری (محل اتصال ارومیه به تبریز) در اثر اصابت موشک تخریب شد.\n\n@iliaen",
-          "output_text": "پل شهید کلانتری (محل اتصال ارومیه به تبریز) در اثر اصابت موشک تخریب شد.\n\n@iliaen",
-          "last_edit_timestamp": 1798853006.5238533
-        }
-      ],
-      "active_text_source": "iliaen_4804",
-      "sent_timestamp": 1798853007.080713,
-      "source_node": "iliaen",
-      "msg_id": 4804,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "پل شهید کلانتری (محل اتصال ارومیه به تبریز) در اثر اصابت موشک تخریب شد.\n\n@iliaen",
-      "output_text": "پل شهید کلانتری (محل اتصال ارومیه به تبریز) در اثر اصابت موشک تخریب شد.\n\n@iliaen",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798852987.0
-    },
-    "Ali_bk_8_11516": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1872,
-      "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 شبکه ۱۲ عبری:\n\nایالات متحده کوه پیک‌اکس (Pickaxe Mountain) در ایران را بمباران کرد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11516\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1872,
-          "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 شبکه ۱۲ عبری:\n\nایالات متحده کوه پیک‌اکس (Pickaxe Mountain) در ایران را بمباران کرد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11516\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11516,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "شبکه ۱۲ عبری:\n\nایالات متحده کوه پیک‌اکس (Pickaxe Mountain) در ایران را بمباران کرد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nHebrew Channel 12:\n\nThe United States bombed Pickaxe Mountain in Iran.",
-          "output_text": "شبکه ۱۲ عبری:\n\nایالات متحده کوه پیک‌اکس (Pickaxe Mountain) در ایران را بمباران کرد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-          "last_edit_timestamp": 1798853037.9727592
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11516",
-      "sent_timestamp": 1798853038.4017956,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11516,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "شبکه ۱۲ عبری:\n\nایالات متحده کوه پیک‌اکس (Pickaxe Mountain) در ایران را بمباران کرد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nHebrew Channel 12:\n\nThe United States bombed Pickaxe Mountain in Iran.",
-      "output_text": "شبکه ۱۲ عبری:\n\nایالات متحده کوه پیک‌اکس (Pickaxe Mountain) در ایران را بمباران کرد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798853029.0
-    },
-    "Ali_bk_8_11522": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1873,
-      "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 ترامپ:\n\nفردا رأس ساعت ۹:۰۰ صبح، از مارالاگو، با حضور پیت هگست، وزیر دفاع، ژنرال دن کین، رئیس ستاد مشترک نیروهای مسلح، جان رتکلیف، رئیس سازمان اطلاعات مرکزی (سیا)، و جِی کلیتون، سرپرست موقت اداره اطلاعات ملی، کنفرانس خبری برگزار می‌شود. موضوع: «حمله به ایران که تاکنون موفقیت بزرگی به دست آورده است.»\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/11522\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1873,
-          "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 ترامپ:\n\nفردا رأس ساعت ۹:۰۰ صبح، از مارالاگو، با حضور پیت هگست، وزیر دفاع، ژنرال دن کین، رئیس ستاد مشترک نیروهای مسلح، جان رتکلیف، رئیس سازمان اطلاعات مرکزی (سیا)، و جِی کلیتون، سرپرست موقت اداره اطلاعات ملی، کنفرانس خبری برگزار می‌شود. موضوع: «حمله به ایران که تاکنون موفقیت بزرگی به دست آورده است.»\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/11522\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11522,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "ترامپ:\n\nفردا رأس ساعت ۹:۰۰ صبح، از مارالاگو، با حضور پیت هگست، وزیر دفاع، ژنرال دن کین، رئیس ستاد مشترک نیروهای مسلح، جان رتکلیف، رئیس سازمان اطلاعات مرکزی (سیا)، و جِی کلیتون، سرپرست موقت اداره اطلاعات ملی، کنفرانس خبری برگزار می‌شود. موضوع: «حمله به ایران که تاکنون موفقیت بزرگی به دست آورده است.»\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nTrump:\n\nA press conference tomorrow at exactly 9:00 a.m. from Mar-a-Lago, with Defense Secretary Pete Hegseth, Chairman of the Joint Chiefs of Staff General Dan Caine, CIA Director John Ratcliffe, and Acting Director of National Intelligence Jay Clayton. Topic: \"The attack on Iran, which has so far been a major success.\"",
-          "output_text": "ترامپ:\n\nفردا رأس ساعت ۹:۰۰ صبح، از مارالاگو، با حضور پیت هگست، وزیر دفاع، ژنرال دن کین، رئیس ستاد مشترک نیروهای مسلح، جان رتکلیف، رئیس سازمان اطلاعات مرکزی (سیا)، و جِی کلیتون، سرپرست موقت اداره اطلاعات ملی، کنفرانس خبری برگزار می‌شود. موضوع: «حمله به ایران که تاکنون موفقیت بزرگی به دست آورده است.»\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-          "last_edit_timestamp": 1798853352.4556022
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11522",
-      "sent_timestamp": 1798853352.9113252,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11522,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "ترامپ:\n\nفردا رأس ساعت ۹:۰۰ صبح، از مارالاگو، با حضور پیت هگست، وزیر دفاع، ژنرال دن کین، رئیس ستاد مشترک نیروهای مسلح، جان رتکلیف، رئیس سازمان اطلاعات مرکزی (سیا)، و جِی کلیتون، سرپرست موقت اداره اطلاعات ملی، کنفرانس خبری برگزار می‌شود. موضوع: «حمله به ایران که تاکنون موفقیت بزرگی به دست آورده است.»\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nTrump:\n\nA press conference tomorrow at exactly 9:00 a.m. from Mar-a-Lago, with Defense Secretary Pete Hegseth, Chairman of the Joint Chiefs of Staff General Dan Caine, CIA Director John Ratcliffe, and Acting Director of National Intelligence Jay Clayton. Topic: \"The attack on Iran, which has so far been a major success.\"",
-      "output_text": "ترامپ:\n\nفردا رأس ساعت ۹:۰۰ صبح، از مارالاگو، با حضور پیت هگست، وزیر دفاع، ژنرال دن کین، رئیس ستاد مشترک نیروهای مسلح، جان رتکلیف، رئیس سازمان اطلاعات مرکزی (سیا)، و جِی کلیتون، سرپرست موقت اداره اطلاعات ملی، کنفرانس خبری برگزار می‌شود. موضوع: «حمله به ایران که تاکنون موفقیت بزرگی به دست آورده است.»\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-      "is_seismic": false
-    },
     "iliaen_4807": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1874,
@@ -309,6 +205,180 @@
       "output_text": "ساعت ۰۵:۳۱ صبح شنبه؛ تعداد ۳ انفجار در شیراز شنیده شد.\n\n@iliaen",
       "is_seismic": false,
       "last_edit_timestamp": 1798855471.0
+    },
+    "VahidOnline_79699": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1879,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 لحظهٔ وقوع انفجار در مشهد\n\nویدیویی که بامداد شنبه ۱۲ دی‌ماه در شبکه‌های اجتماعی منتشر شد، لحظهٔ وقوع انفجار در مشهد را در نخستین دقایق آغاز حملات گستردهٔ آمریکا و اسرائیل به اهداف نظامی در ایران نشان می‌دهد.\n\n🎥 <a href=\"https://t.me/VahidOnline/79699\">@VahidOnline</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1879,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 لحظهٔ وقوع انفجار در مشهد\n\nویدیویی که بامداد شنبه ۱۲ دی‌ماه در شبکه‌های اجتماعی منتشر شد، لحظهٔ وقوع انفجار در مشهد را در نخستین دقایق آغاز حملات گستردهٔ آمریکا و اسرائیل به اهداف نظامی در ایران نشان می‌دهد.\n\n🎥 <a href=\"https://t.me/VahidOnline/79699\">@VahidOnline</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "VahidOnline",
+          "msg_id": 79699,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "لحظهٔ وقوع انفجار در مشهد\n\nویدیویی که بامداد شنبه ۱۲ دی‌ماه در شبکه‌های اجتماعی منتشر شد، لحظهٔ وقوع انفجار در مشهد را در نخستین دقایق آغاز حملات گستردهٔ آمریکا و اسرائیل به اهداف نظامی در ایران نشان می‌دهد.\n@VahidOOnLine\n\n📡 @VahidOnline",
+          "output_text": "لحظهٔ وقوع انفجار در مشهد\n\nویدیویی که بامداد شنبه ۱۲ دی‌ماه در شبکه‌های اجتماعی منتشر شد، لحظهٔ وقوع انفجار در مشهد را در نخستین دقایق آغاز حملات گستردهٔ آمریکا و اسرائیل به اهداف نظامی در ایران نشان می‌دهد.\n@VahidOOnLine\n\n📡 @VahidOnline",
+          "last_edit_timestamp": 1798855528.1957433
+        }
+      ],
+      "active_text_source": "VahidOnline_79699",
+      "sent_timestamp": 1798855528.6315205,
+      "source_node": "VahidOnline",
+      "msg_id": 79699,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "لحظهٔ وقوع انفجار در مشهد\n\nویدیویی که بامداد شنبه ۱۲ دی‌ماه در شبکه‌های اجتماعی منتشر شد، لحظهٔ وقوع انفجار در مشهد را در نخستین دقایق آغاز حملات گستردهٔ آمریکا و اسرائیل به اهداف نظامی در ایران نشان می‌دهد.\n@VahidOOnLine\n\n📡 @VahidOnline",
+      "output_text": "لحظهٔ وقوع انفجار در مشهد\n\nویدیویی که بامداد شنبه ۱۲ دی‌ماه در شبکه‌های اجتماعی منتشر شد، لحظهٔ وقوع انفجار در مشهد را در نخستین دقایق آغاز حملات گستردهٔ آمریکا و اسرائیل به اهداف نظامی در ایران نشان می‌دهد.\n@VahidOOnLine\n\n📡 @VahidOnline",
+      "is_seismic": false
+    },
+    "Ali_bk_8_11568": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1880,
+      "status_icon": "🚨🔕",
+      "last_formatted_text": "🚨🔕 فعال شدن پدافند هوایی در تبریز\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11568\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1880,
+          "status_icon": "🚨🔕",
+          "last_formatted_text": "🚨🔕 فعال شدن پدافند هوایی در تبریز\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11568\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11568,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "فعال شدن پدافند هوایی در تبریز\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAir defenses activated in Tabriz",
+          "output_text": "فعال شدن پدافند هوایی در تبریز\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798856024.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11568",
+      "sent_timestamp": 1798856017.8312752,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11568,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "فعال شدن پدافند هوایی در تبریز\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nAir defenses activated in Tabriz",
+      "output_text": "فعال شدن پدافند هوایی در تبریز\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798856024.0
+    },
+    "withyashar_31631": {
+      "target_channel": "@DidebanEterazat",
+      "bot_msg_id": 175,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 ‏شاهزاده رضا پهلوی: در یک سال گذشته، جهان از «جنگ با ایران» سخن گفته است. اما واقعیت این است که جمهوری اسلامی ۴۷ سال است که با ملت ما و جهان در جنگ است. تنها راه پایان دادن به این جنگ چند دهه‌ای، پایان دادن به این رژیم است. این امر با تضعیف رهبری جمهوری اسلامی و دستگاه سرکوب داخلی آن، و توانمند ساختن مردم برای بازگشت به خیابان‌ها در زمان مناسب، امکان‌پذیر است.\n\n📝 <a href=\"https://t.me/withyashar/31631\">@withyashar</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanEterazat",
+          "bot_msg_id": 175,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 ‏شاهزاده رضا پهلوی: در یک سال گذشته، جهان از «جنگ با ایران» سخن گفته است. اما واقعیت این است که جمهوری اسلامی ۴۷ سال است که با ملت ما و جهان در جنگ است. تنها راه پایان دادن به این جنگ چند دهه‌ای، پایان دادن به این رژیم است. این امر با تضعیف رهبری جمهوری اسلامی و دستگاه سرکوب داخلی آن، و توانمند ساختن مردم برای بازگشت به خیابان‌ها در زمان مناسب، امکان‌پذیر است.\n\n📝 <a href=\"https://t.me/withyashar/31631\">@withyashar</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "withyashar",
+          "msg_id": 31631,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "‏شاهزاده رضا پهلوی: در یک سال گذشته، جهان از «جنگ با ایران» سخن گفته است. اما واقعیت این است که جمهوری اسلامی ۴۷ سال است که با ملت ما و جهان در جنگ است. تنها راه پایان دادن به این جنگ چند دهه‌ای، پایان دادن به این رژیم است. این امر با تضعیف رهبری جمهوری اسلامی و دستگاه سرکوب داخلی آن، و توانمند ساختن مردم برای بازگشت به خیابان‌ها در زمان مناسب، امکان‌پذیر است.\n@WarRoom",
+          "output_text": "‏شاهزاده رضا پهلوی: در یک سال گذشته، جهان از «جنگ با ایران» سخن گفته است. اما واقعیت این است که جمهوری اسلامی ۴۷ سال است که با ملت ما و جهان در جنگ است. تنها راه پایان دادن به این جنگ چند دهه‌ای، پایان دادن به این رژیم است. این امر با تضعیف رهبری جمهوری اسلامی و دستگاه سرکوب داخلی آن، و توانمند ساختن مردم برای بازگشت به خیابان‌ها در زمان مناسب، امکان‌پذیر است.\n@WarRoom",
+          "last_edit_timestamp": 1798856521.4382932
+        }
+      ],
+      "active_text_source": "withyashar_31631",
+      "sent_timestamp": 1798856521.997129,
+      "source_node": "withyashar",
+      "msg_id": 31631,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "‏شاهزاده رضا پهلوی: در یک سال گذشته، جهان از «جنگ با ایران» سخن گفته است. اما واقعیت این است که جمهوری اسلامی ۴۷ سال است که با ملت ما و جهان در جنگ است. تنها راه پایان دادن به این جنگ چند دهه‌ای، پایان دادن به این رژیم است. این امر با تضعیف رهبری جمهوری اسلامی و دستگاه سرکوب داخلی آن، و توانمند ساختن مردم برای بازگشت به خیابان‌ها در زمان مناسب، امکان‌پذیر است.\n@WarRoom",
+      "output_text": "‏شاهزاده رضا پهلوی: در یک سال گذشته، جهان از «جنگ با ایران» سخن گفته است. اما واقعیت این است که جمهوری اسلامی ۴۷ سال است که با ملت ما و جهان در جنگ است. تنها راه پایان دادن به این جنگ چند دهه‌ای، پایان دادن به این رژیم است. این امر با تضعیف رهبری جمهوری اسلامی و دستگاه سرکوب داخلی آن، و توانمند ساختن مردم برای بازگشت به خیابان‌ها در زمان مناسب، امکان‌پذیر است.\n@WarRoom",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798856504.0
+    },
+    "Ali_bk_8_11574": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1881,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 شهادت چهار غیرنظامی در حمله صهیونیستی-آمریکایی به منطقه‌ای مسکونی در بندرعباس.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11574\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1881,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 شهادت چهار غیرنظامی در حمله صهیونیستی-آمریکایی به منطقه‌ای مسکونی در بندرعباس.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/11574\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11574,
+          "media_icons": "📝",
+          "grouped_id": null,
+          "raw_text": "شهادت چهار غیرنظامی در حمله صهیونیستی-آمریکایی به منطقه‌ای مسکونی در بندرعباس.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nFour civilians martyred in a Zionist-American attack on a residential area in Bandar Abbas.",
+          "output_text": "شهادت چهار غیرنظامی در حمله صهیونیستی-آمریکایی به منطقه‌ای مسکونی در بندرعباس.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798856597.51096
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11574",
+      "sent_timestamp": 1798856597.9899251,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11574,
+      "media_icons": "📝",
+      "grouped_id": null,
+      "raw_text": "شهادت چهار غیرنظامی در حمله صهیونیستی-آمریکایی به منطقه‌ای مسکونی در بندرعباس.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nFour civilians martyred in a Zionist-American attack on a residential area in Bandar Abbas.",
+      "output_text": "شهادت چهار غیرنظامی در حمله صهیونیستی-آمریکایی به منطقه‌ای مسکونی در بندرعباس.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798856581.0
+    },
+    "iliaen_4815": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1882,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 یک سوله در مجاورت رصدخانه دانشگاه شیراز هدف اصابت موشک قرار گرفت.\n\n📷 <a href=\"https://t.me/iliaen/4815\">@iliaen</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1882,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 یک سوله در مجاورت رصدخانه دانشگاه شیراز هدف اصابت موشک قرار گرفت.\n\n📷 <a href=\"https://t.me/iliaen/4815\">@iliaen</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "iliaen",
+          "msg_id": 4815,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "یک سوله در مجاورت رصدخانه دانشگاه شیراز هدف اصابت موشک قرار گرفت.\n\n@iliaen",
+          "output_text": "یک سوله در مجاورت رصدخانه دانشگاه شیراز هدف اصابت موشک قرار گرفت.\n\n@iliaen",
+          "last_edit_timestamp": 1798856910.0
+        }
+      ],
+      "active_text_source": "iliaen_4815",
+      "sent_timestamp": 1798856907.1769533,
+      "source_node": "iliaen",
+      "msg_id": 4815,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "یک سوله در مجاورت رصدخانه دانشگاه شیراز هدف اصابت موشک قرار گرفت.\n\n@iliaen",
+      "output_text": "یک سوله در مجاورت رصدخانه دانشگاه شیراز هدف اصابت موشک قرار گرفت.\n\n@iliaen",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798856910.0
     }
   },
   "pending_translations": {
@@ -319,5 +389,5 @@
       "grouped_id": null
     }
   },
-  "updated_at": "2027-01-02T02:05:04.227166+00:00"
+  "updated_at": "2027-01-02T02:31:28.035235+00:00"
 }
