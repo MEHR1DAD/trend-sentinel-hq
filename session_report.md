@@ -1,29 +1,28 @@
 # Sentinel Session Report (v7.3.0 Zero-Race Engine)
 
 - **Uptime:** 26 minutes
-- **Messages Processed:** 17
+- **Messages Processed:** 23
 - **Alerts Dispatched:** 2
-- **Alerts Edited:** 1
-- **Alerts Deleted:** 1
+- **Alerts Edited:** 2
+- **Alerts Deleted:** 0
 - **Active VIP Nodes:** 6 channels
-- **Last Message Text:** 
-- **Last Message Time:** 2027-01-02 15:36:19 UTC
+- **Last Message Text:** پهپادهای ایرانی در آسمان عراق به سمت اهداف دشمن در حرکت هستند.  برای دنبال کردن کانال ما در اپلیکیشن بله: https://ble.ir
+- **Last Message Time:** 2027-01-02 16:01:37 UTC
 
 ### 📌 حافظه وضعیت کانال‌ها (Channel Last Read Memory):
-- `@withyashar`: #31774 (2027-01-02 15:24:38 UTC)
-- `@Ali_bk_8`: #12158 (2027-01-02 15:36:19 UTC)
-- `@VahidOnline`: #79757 (2027-01-02 15:19:33 UTC)
+- `@withyashar`: #31777 (2027-01-02 15:54:06 UTC)
+- `@Ali_bk_8`: #12177 (2027-01-02 16:01:37 UTC)
+- `@VahidOnline`: #79759 (2027-01-02 15:55:07 UTC)
 - `@iliaen`: #4820 (2027-01-02 12:19:51 UTC)
 - `@netblocks`: #1597 (2027-01-02 04:53:23 UTC)
 - `@kianmeli1`: #93820 (2026-10-28 21:57:02 UTC)
 
 ### ⏱️ وضعیت بازه ۱۵ دقیقه‌ای هشدار فوری (Anti-Spam 15m Cooldown):
-- `@DidebanJang`: Last loud alert 18m ago
-- `@DidehbanEghtesad`: Last loud alert 9013m ago
-- `@DidebanEterazat`: Last loud alert 642m ago
+- `@DidebanJang`: Last loud alert 44m ago
+- `@DidehbanEghtesad`: Last loud alert 9039m ago
+- `@DidebanEterazat`: Last loud alert 669m ago
 
 ### 🔄 پیام‌های تحت پایش برای ویرایش و حذف (Active 60m Edit/Delete Watchers):
-- `VahidOnline_79753` -> @DidebanJang (#1944) (📝, 58m ago)
-- `Ali_bk_8_12127` -> @DidebanJang (#1945) (📝, 57m ago)
-- `VahidOnline_79754` -> @DidebanJang (#1946) (📝, 52m ago)
-- `Ali_bk_8_12146` -> @DidebanJang (#1947) (📷, 18m ago)
+- `Ali_bk_8_12146` -> @DidebanJang (#1947) (📷, 44m ago)
+- `Ali_bk_8_12161` -> @DidebanJang (#1948) (🎥, 17m ago)
+- `Ali_bk_8_12170` -> @DidebanJang (#1949) (🎥, 9m ago)
