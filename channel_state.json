@@ -1,16 +1,16 @@
 {
   "channels": {
     "withyashar": {
-      "last_read_id": 31759,
-      "last_read_time": "2027-01-02 13:50:13 UTC"
+      "last_read_id": 31761,
+      "last_read_time": "2027-01-02 13:53:59 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 12085,
-      "last_read_time": "2027-01-02 13:49:27 UTC"
+      "last_read_id": 12108,
+      "last_read_time": "2027-01-02 14:15:25 UTC"
     },
     "VahidOnline": {
-      "last_read_id": 79742,
-      "last_read_time": "2027-01-02 12:42:37 UTC"
+      "last_read_id": 79746,
+      "last_read_time": "2027-01-02 14:14:19 UTC"
     },
     "iliaen": {
       "last_read_id": 4820,
@@ -26,256 +26,11 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1798897132.915897,
+    "@DidebanJang": 1798898210.895117,
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798865619.4245985
   },
   "sent_alerts_map": {
-    "withyashar_31750": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1933,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 انفجار در شیشدار ایلام , کشته دیده میشود\n\n📝 <a href=\"https://t.me/withyashar/31750\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1933,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 انفجار در شیشدار ایلام , کشته دیده میشود\n\n📝 <a href=\"https://t.me/withyashar/31750\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 31750,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "انفجار در شیشدار ایلام , کشته دیده میشود\n@WarRoom",
-          "output_text": "انفجار در شیشدار ایلام , کشته دیده میشود\n@WarRoom",
-          "last_edit_timestamp": 1798894556.6895354
-        }
-      ],
-      "active_text_source": "withyashar_31750",
-      "sent_timestamp": 1798894557.118625,
-      "source_node": "withyashar",
-      "msg_id": 31750,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "انفجار در شیشدار ایلام , کشته دیده میشود\n@WarRoom",
-      "output_text": "انفجار در شیشدار ایلام , کشته دیده میشود\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798894542.0
-    },
-    "Ali_bk_8_12051": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1934,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 تصاویری از فعال شدن پدافند هوایی در نزدیکی سفارت آمریکا در بغداد، پایتخت عراق.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/12051\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1934,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 تصاویری از فعال شدن پدافند هوایی در نزدیکی سفارت آمریکا در بغداد، پایتخت عراق.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/12051\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 12051,
-          "media_icons": "🎥",
-          "grouped_id": null,
-          "raw_text": "تصاویری از فعال شدن پدافند هوایی در نزدیکی سفارت آمریکا در بغداد، پایتخت عراق.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nFootage of air defenses being activated near the US embassy in the Iraqi capital, Baghdad.",
-          "output_text": "تصاویری از فعال شدن پدافند هوایی در نزدیکی سفارت آمریکا در بغداد، پایتخت عراق.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-          "last_edit_timestamp": 1798894924.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_12051",
-      "sent_timestamp": 1798894921.1703992,
-      "source_node": "Ali_bk_8",
-      "msg_id": 12051,
-      "media_icons": "🎥",
-      "grouped_id": null,
-      "raw_text": "تصاویری از فعال شدن پدافند هوایی در نزدیکی سفارت آمریکا در بغداد، پایتخت عراق.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nFootage of air defenses being activated near the US embassy in the Iraqi capital, Baghdad.",
-      "output_text": "تصاویری از فعال شدن پدافند هوایی در نزدیکی سفارت آمریکا در بغداد، پایتخت عراق.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798894924.0
-    },
-    "Ali_bk_8_12053": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1935,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 بهشت جایگاه شهدا و شفای عاجل نصیب مجروحان باد.\n\nما در پاسخ به درخواست‌ها برای قرار گرفتن کامل سلاح در دست دولت، سند حاکمیت را امضا کردیم؛ اقدامی که از پایبندی ما به منافع عالی عراق سرچشمه می‌گیرد. این در حالی است که می‌دانیم آمریکا طرفی است که نه به عهد و پیمان پایبند است و نه حتی به اندازه یک درصد به حاکمیت عراق اعتقاد دارد.\n\nبر این اساس، موارد زیر را تأکید می‌کنیم:\n\nاول: مقاومت عراق در دوره اخیر هدف کارزارهای سازمان‌یافته تخریب و بدنام‌سازی قرار گرفته که با بی‌رحمی و بی‌انصافی همراه بوده و حق فداکاری‌ها و مواضع آن را ادا نکرده است. با این حال، مقاومت خویشتن‌داری پیشه کرد، از توهین‌ها چشم‌پوشی کرد و منافع عالی ملی را در اولویت قرار داد؛ چرا که به وجود دولتی مسئول حفاظت از فرزندان خود و صیانت از حاکمیتش باور دارد.\n\nدوم: از چارچوب هماهنگی، دولت و کمیته چهارجانبه می‌خواهیم مسئولیت‌های ملی و اخلاقی خود را در قبال تجاوزات آشکاری که عراق را هدف قرار داده و به حرم‌های مقدس امامان ما نزدیک شده و مناره‌های آن‌ها را به لرزه درآورده است، بر عهده بگیرند. آمادگی خود را برای مشارکت در هر تلاش ملی که حاکمیت عراق را حفظ کند، کرامت مردم آن را پاس بدارد و حرمت خون فرزندانش را صیانت کند، اعلام می‌کنیم.\n\nسوم: از تصمیم برادرانمان در سازمان حشد شعبی برای به تعویق انداختن مراسم بزرگداشت سالگرد شهادت فرماندهان پیروزی ابراز شگفتی می‌کنیم؛ چرا که این مناسبت را فرصتی مهم برای بیان موضع ملی و مردمی در قبال تجاوزات اخیر می‌دانستیم.\n\nچهارم: همبستگی کامل خود را با جمهوری اسلامی ایران که در معرض حملات وحشیانه قرار دارد، اعلام می‌کنیم و پایداری مردم و رهبری آن را در مقابله با تجاوز، به نمایندگی از همه آزادگان جهان، ارج می‌نهیم.\n\nدبیرکل مقاومت اسلامی کتائب سیدالشهدا ابوآلاء الولائی\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/12053\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1935,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 بهشت جایگاه شهدا و شفای عاجل نصیب مجروحان باد.\n\nما در پاسخ به درخواست‌ها برای قرار گرفتن کامل سلاح در دست دولت، سند حاکمیت را امضا کردیم؛ اقدامی که از پایبندی ما به منافع عالی عراق سرچشمه می‌گیرد. این در حالی است که می‌دانیم آمریکا طرفی است که نه به عهد و پیمان پایبند است و نه حتی به اندازه یک درصد به حاکمیت عراق اعتقاد دارد.\n\nبر این اساس، موارد زیر را تأکید می‌کنیم:\n\nاول: مقاومت عراق در دوره اخیر هدف کارزارهای سازمان‌یافته تخریب و بدنام‌سازی قرار گرفته که با بی‌رحمی و بی‌انصافی همراه بوده و حق فداکاری‌ها و مواضع آن را ادا نکرده است. با این حال، مقاومت خویشتن‌داری پیشه کرد، از توهین‌ها چشم‌پوشی کرد و منافع عالی ملی را در اولویت قرار داد؛ چرا که به وجود دولتی مسئول حفاظت از فرزندان خود و صیانت از حاکمیتش باور دارد.\n\nدوم: از چارچوب هماهنگی، دولت و کمیته چهارجانبه می‌خواهیم مسئولیت‌های ملی و اخلاقی خود را در قبال تجاوزات آشکاری که عراق را هدف قرار داده و به حرم‌های مقدس امامان ما نزدیک شده و مناره‌های آن‌ها را به لرزه درآورده است، بر عهده بگیرند. آمادگی خود را برای مشارکت در هر تلاش ملی که حاکمیت عراق را حفظ کند، کرامت مردم آن را پاس بدارد و حرمت خون فرزندانش را صیانت کند، اعلام می‌کنیم.\n\nسوم: از تصمیم برادرانمان در سازمان حشد شعبی برای به تعویق انداختن مراسم بزرگداشت سالگرد شهادت فرماندهان پیروزی ابراز شگفتی می‌کنیم؛ چرا که این مناسبت را فرصتی مهم برای بیان موضع ملی و مردمی در قبال تجاوزات اخیر می‌دانستیم.\n\nچهارم: همبستگی کامل خود را با جمهوری اسلامی ایران که در معرض حملات وحشیانه قرار دارد، اعلام می‌کنیم و پایداری مردم و رهبری آن را در مقابله با تجاوز، به نمایندگی از همه آزادگان جهان، ارج می‌نهیم.\n\nدبیرکل مقاومت اسلامی کتائب سیدالشهدا ابوآلاء الولائی\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📝 <a href=\"https://t.me/Ali_bk_8/12053\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 12053,
-          "media_icons": "📝",
-          "grouped_id": null,
-          "raw_text": "بهشت جایگاه شهدا و شفای عاجل نصیب مجروحان باد.\n\nما در پاسخ به درخواست‌ها برای قرار گرفتن کامل سلاح در دست دولت، سند حاکمیت را امضا کردیم؛ اقدامی که از پایبندی ما به منافع عالی عراق سرچشمه می‌گیرد. این در حالی است که می‌دانیم آمریکا طرفی است که نه به عهد و پیمان پایبند است و نه حتی به اندازه یک درصد به حاکمیت عراق اعتقاد دارد.\n\nبر این اساس، موارد زیر را تأکید می‌کنیم:\n\nاول: مقاومت عراق در دوره اخیر هدف کارزارهای سازمان‌یافته تخریب و بدنام‌سازی قرار گرفته که با بی‌رحمی و بی‌انصافی همراه بوده و حق فداکاری‌ها و مواضع آن را ادا نکرده است. با این حال، مقاومت خویشتن‌داری پیشه کرد، از توهین‌ها چشم‌پوشی کرد و منافع عالی ملی را در اولویت قرار داد؛ چرا که به وجود دولتی مسئول حفاظت از فرزندان خود و صیانت از حاکمیتش باور دارد.\n\nدوم: از چارچوب هماهنگی، دولت و کمیته چهارجانبه می‌خواهیم مسئولیت‌های ملی و اخلاقی خود را در قبال تجاوزات آشکاری که عراق را هدف قرار داده و به حرم‌های مقدس امامان ما نزدیک شده و مناره‌های آن‌ها را به لرزه درآورده است، بر عهده بگیرند. آمادگی خود را برای مشارکت در هر تلاش ملی که حاکمیت عراق را حفظ کند، کرامت مردم آن را پاس بدارد و حرمت خون فرزندانش را صیانت کند، اعلام می‌کنیم.\n\nسوم: از تصمیم برادرانمان در سازمان حشد شعبی برای به تعویق انداختن مراسم بزرگداشت سالگرد شهادت فرماندهان پیروزی ابراز شگفتی می‌کنیم؛ چرا که این مناسبت را فرصتی مهم برای بیان موضع ملی و مردمی در قبال تجاوزات اخیر می‌دانستیم.\n\nچهارم: همبستگی کامل خود را با جمهوری اسلامی ایران که در معرض حملات وحشیانه قرار دارد، اعلام می‌کنیم و پایداری مردم و رهبری آن را در مقابله با تجاوز، به نمایندگی از همه آزادگان جهان، ارج می‌نهیم.\n\nدبیرکل مقاومت اسلامی\nکتائب سیدالشهدا\nابوآلاء الولائی\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nMay paradise be granted to the martyrs and a speedy recovery to the wounded.\n\nWe have responded to calls demanding that all weapons be placed under the control of the state, and we signed the Sovereignty Document, out of our commitment to Iraq's supreme national interest. This is despite our knowledge that America is a party that honors neither agreements nor obligations and does not believe in Iraq's sovereignty even by one percent.\n\nOn this basis, we affirm the following:\n\nFirst: The Iraqi resistance has recently been subjected to systematic smear and discrediting campaigns marked by cruelty and injustice, which have failed to do justice to its sacrifices and positions. Nevertheless, the resistance chose to exercise restraint, overlook the insults and give priority to the supreme national interest, driven by its belief that there is a state responsible for protecting its people and safeguarding its sovereignty.\n\nSecond: We call on the Coordination Framework, the government and the Quadrilateral Committee to shoulder their national and moral responsibilities in the face of the blatant attacks against Iraq, which came close to the holy shrines of our Imams and caused their minarets to shake. We reaffirm our readiness to contribute to every national effort that safeguards Iraq's sovereignty, preserves the dignity of its people and protects the sanctity of the blood of its sons.\n\nThird: We express our surprise at the decision by our brothers in the Popular Mobilization Forces (PMF) Authority to postpone events commemorating the martyrdom of the Victory Leaders. We had viewed this occasion as an important opportunity to express the national and popular position regarding the recent attacks.\n\nFourth: We declare our full solidarity with the Islamic Republic of Iran, which is being subjected to barbaric attacks, and salute the steadfastness of its people and leadership in confronting the aggression on behalf of all free people around the world.\n\nSecretary-General of the Islamic Resistance\nKataib Sayyid al-Shuhada\nAbu Alaa al-Walaei",
-          "output_text": "بهشت جایگاه شهدا و شفای عاجل نصیب مجروحان باد.\n\nما در پاسخ به درخواست‌ها برای قرار گرفتن کامل سلاح در دست دولت، سند حاکمیت را امضا کردیم؛ اقدامی که از پایبندی ما به منافع عالی عراق سرچشمه می‌گیرد. این در حالی است که می‌دانیم آمریکا طرفی است که نه به عهد و پیمان پایبند است و نه حتی به اندازه یک درصد به حاکمیت عراق اعتقاد دارد.\n\nبر این اساس، موارد زیر را تأکید می‌کنیم:\n\nاول: مقاومت عراق در دوره اخیر هدف کارزارهای سازمان‌یافته تخریب و بدنام‌سازی قرار گرفته که با بی‌رحمی و بی‌انصافی همراه بوده و حق فداکاری‌ها و مواضع آن را ادا نکرده است. با این حال، مقاومت خویشتن‌داری پیشه کرد، از توهین‌ها چشم‌پوشی کرد و منافع عالی ملی را در اولویت قرار داد؛ چرا که به وجود دولتی مسئول حفاظت از فرزندان خود و صیانت از حاکمیتش باور دارد.\n\nدوم: از چارچوب هماهنگی، دولت و کمیته چهارجانبه می‌خواهیم مسئولیت‌های ملی و اخلاقی خود را در قبال تجاوزات آشکاری که عراق را هدف قرار داده و به حرم‌های مقدس امامان ما نزدیک شده و مناره‌های آن‌ها را به لرزه درآورده است، بر عهده بگیرند. آمادگی خود را برای مشارکت در هر تلاش ملی که حاکمیت عراق را حفظ کند، کرامت مردم آن را پاس بدارد و حرمت خون فرزندانش را صیانت کند، اعلام می‌کنیم.\n\nسوم: از تصمیم برادرانمان در سازمان حشد شعبی برای به تعویق انداختن مراسم بزرگداشت سالگرد شهادت فرماندهان پیروزی ابراز شگفتی می‌کنیم؛ چرا که این مناسبت را فرصتی مهم برای بیان موضع ملی و مردمی در قبال تجاوزات اخیر می‌دانستیم.\n\nچهارم: همبستگی کامل خود را با جمهوری اسلامی ایران که در معرض حملات وحشیانه قرار دارد، اعلام می‌کنیم و پایداری مردم و رهبری آن را در مقابله با تجاوز، به نمایندگی از همه آزادگان جهان، ارج می‌نهیم.\n\nدبیرکل مقاومت اسلامی\nکتائب سیدالشهدا\nابوآلاء الولائی\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-          "last_edit_timestamp": 1798895003.3096995
-        }
-      ],
-      "active_text_source": "Ali_bk_8_12053",
-      "sent_timestamp": 1798895003.904248,
-      "source_node": "Ali_bk_8",
-      "msg_id": 12053,
-      "media_icons": "📝",
-      "grouped_id": null,
-      "raw_text": "بهشت جایگاه شهدا و شفای عاجل نصیب مجروحان باد.\n\nما در پاسخ به درخواست‌ها برای قرار گرفتن کامل سلاح در دست دولت، سند حاکمیت را امضا کردیم؛ اقدامی که از پایبندی ما به منافع عالی عراق سرچشمه می‌گیرد. این در حالی است که می‌دانیم آمریکا طرفی است که نه به عهد و پیمان پایبند است و نه حتی به اندازه یک درصد به حاکمیت عراق اعتقاد دارد.\n\nبر این اساس، موارد زیر را تأکید می‌کنیم:\n\nاول: مقاومت عراق در دوره اخیر هدف کارزارهای سازمان‌یافته تخریب و بدنام‌سازی قرار گرفته که با بی‌رحمی و بی‌انصافی همراه بوده و حق فداکاری‌ها و مواضع آن را ادا نکرده است. با این حال، مقاومت خویشتن‌داری پیشه کرد، از توهین‌ها چشم‌پوشی کرد و منافع عالی ملی را در اولویت قرار داد؛ چرا که به وجود دولتی مسئول حفاظت از فرزندان خود و صیانت از حاکمیتش باور دارد.\n\nدوم: از چارچوب هماهنگی، دولت و کمیته چهارجانبه می‌خواهیم مسئولیت‌های ملی و اخلاقی خود را در قبال تجاوزات آشکاری که عراق را هدف قرار داده و به حرم‌های مقدس امامان ما نزدیک شده و مناره‌های آن‌ها را به لرزه درآورده است، بر عهده بگیرند. آمادگی خود را برای مشارکت در هر تلاش ملی که حاکمیت عراق را حفظ کند، کرامت مردم آن را پاس بدارد و حرمت خون فرزندانش را صیانت کند، اعلام می‌کنیم.\n\nسوم: از تصمیم برادرانمان در سازمان حشد شعبی برای به تعویق انداختن مراسم بزرگداشت سالگرد شهادت فرماندهان پیروزی ابراز شگفتی می‌کنیم؛ چرا که این مناسبت را فرصتی مهم برای بیان موضع ملی و مردمی در قبال تجاوزات اخیر می‌دانستیم.\n\nچهارم: همبستگی کامل خود را با جمهوری اسلامی ایران که در معرض حملات وحشیانه قرار دارد، اعلام می‌کنیم و پایداری مردم و رهبری آن را در مقابله با تجاوز، به نمایندگی از همه آزادگان جهان، ارج می‌نهیم.\n\nدبیرکل مقاومت اسلامی\nکتائب سیدالشهدا\nابوآلاء الولائی\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nMay paradise be granted to the martyrs and a speedy recovery to the wounded.\n\nWe have responded to calls demanding that all weapons be placed under the control of the state, and we signed the Sovereignty Document, out of our commitment to Iraq's supreme national interest. This is despite our knowledge that America is a party that honors neither agreements nor obligations and does not believe in Iraq's sovereignty even by one percent.\n\nOn this basis, we affirm the following:\n\nFirst: The Iraqi resistance has recently been subjected to systematic smear and discrediting campaigns marked by cruelty and injustice, which have failed to do justice to its sacrifices and positions. Nevertheless, the resistance chose to exercise restraint, overlook the insults and give priority to the supreme national interest, driven by its belief that there is a state responsible for protecting its people and safeguarding its sovereignty.\n\nSecond: We call on the Coordination Framework, the government and the Quadrilateral Committee to shoulder their national and moral responsibilities in the face of the blatant attacks against Iraq, which came close to the holy shrines of our Imams and caused their minarets to shake. We reaffirm our readiness to contribute to every national effort that safeguards Iraq's sovereignty, preserves the dignity of its people and protects the sanctity of the blood of its sons.\n\nThird: We express our surprise at the decision by our brothers in the Popular Mobilization Forces (PMF) Authority to postpone events commemorating the martyrdom of the Victory Leaders. We had viewed this occasion as an important opportunity to express the national and popular position regarding the recent attacks.\n\nFourth: We declare our full solidarity with the Islamic Republic of Iran, which is being subjected to barbaric attacks, and salute the steadfastness of its people and leadership in confronting the aggression on behalf of all free people around the world.\n\nSecretary-General of the Islamic Resistance\nKataib Sayyid al-Shuhada\nAbu Alaa al-Walaei",
-      "output_text": "بهشت جایگاه شهدا و شفای عاجل نصیب مجروحان باد.\n\nما در پاسخ به درخواست‌ها برای قرار گرفتن کامل سلاح در دست دولت، سند حاکمیت را امضا کردیم؛ اقدامی که از پایبندی ما به منافع عالی عراق سرچشمه می‌گیرد. این در حالی است که می‌دانیم آمریکا طرفی است که نه به عهد و پیمان پایبند است و نه حتی به اندازه یک درصد به حاکمیت عراق اعتقاد دارد.\n\nبر این اساس، موارد زیر را تأکید می‌کنیم:\n\nاول: مقاومت عراق در دوره اخیر هدف کارزارهای سازمان‌یافته تخریب و بدنام‌سازی قرار گرفته که با بی‌رحمی و بی‌انصافی همراه بوده و حق فداکاری‌ها و مواضع آن را ادا نکرده است. با این حال، مقاومت خویشتن‌داری پیشه کرد، از توهین‌ها چشم‌پوشی کرد و منافع عالی ملی را در اولویت قرار داد؛ چرا که به وجود دولتی مسئول حفاظت از فرزندان خود و صیانت از حاکمیتش باور دارد.\n\nدوم: از چارچوب هماهنگی، دولت و کمیته چهارجانبه می‌خواهیم مسئولیت‌های ملی و اخلاقی خود را در قبال تجاوزات آشکاری که عراق را هدف قرار داده و به حرم‌های مقدس امامان ما نزدیک شده و مناره‌های آن‌ها را به لرزه درآورده است، بر عهده بگیرند. آمادگی خود را برای مشارکت در هر تلاش ملی که حاکمیت عراق را حفظ کند، کرامت مردم آن را پاس بدارد و حرمت خون فرزندانش را صیانت کند، اعلام می‌کنیم.\n\nسوم: از تصمیم برادرانمان در سازمان حشد شعبی برای به تعویق انداختن مراسم بزرگداشت سالگرد شهادت فرماندهان پیروزی ابراز شگفتی می‌کنیم؛ چرا که این مناسبت را فرصتی مهم برای بیان موضع ملی و مردمی در قبال تجاوزات اخیر می‌دانستیم.\n\nچهارم: همبستگی کامل خود را با جمهوری اسلامی ایران که در معرض حملات وحشیانه قرار دارد، اعلام می‌کنیم و پایداری مردم و رهبری آن را در مقابله با تجاوز، به نمایندگی از همه آزادگان جهان، ارج می‌نهیم.\n\nدبیرکل مقاومت اسلامی\nکتائب سیدالشهدا\nابوآلاء الولائی\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798895000.0
-    },
-    "Ali_bk_8_12058": {
-      "target_channel": "@DidehbanEghtesad",
-      "bot_msg_id": 209,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 فرماندهی نیروی دریایی سپاه پاسداران:\n\nتمام نفتکش‌ها کمتر از یک ساعت فرصت دارند تا از اسکله‌های بنادر در خلیج فارس و دریای عمان دور شوند. فاصله ایمن 20 مایل دریایی است.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/12058\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidehbanEghtesad",
-          "bot_msg_id": 209,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 فرماندهی نیروی دریایی سپاه پاسداران:\n\nتمام نفتکش‌ها کمتر از یک ساعت فرصت دارند تا از اسکله‌های بنادر در خلیج فارس و دریای عمان دور شوند. فاصله ایمن 20 مایل دریایی است.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/12058\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 12058,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "فرماندهی نیروی دریایی سپاه پاسداران:\n\nتمام نفتکش‌ها کمتر از یک ساعت فرصت دارند تا از اسکله‌های بنادر در خلیج فارس و دریای عمان دور شوند. فاصله ایمن 20 مایل دریایی است.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nIRGC Navy Command:\n\nAll oil tankers have less than one hour to move away from port berths in the Persian Gulf and the Sea of Oman. The safe distance is 20 nautical miles.",
-          "output_text": "فرماندهی نیروی دریایی سپاه پاسداران:\n\nتمام نفتکش‌ها کمتر از یک ساعت فرصت دارند تا از اسکله‌های بنادر در خلیج فارس و دریای عمان دور شوند. فاصله ایمن 20 مایل دریایی است.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-          "last_edit_timestamp": 1798895265.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_12058",
-      "sent_timestamp": 1798895255.7318344,
-      "source_node": "Ali_bk_8",
-      "msg_id": 12058,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "فرماندهی نیروی دریایی سپاه پاسداران:\n\nتمام نفتکش‌ها کمتر از یک ساعت فرصت دارند تا از اسکله‌های بنادر در خلیج فارس و دریای عمان دور شوند. فاصله ایمن 20 مایل دریایی است.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nIRGC Navy Command:\n\nAll oil tankers have less than one hour to move away from port berths in the Persian Gulf and the Sea of Oman. The safe distance is 20 nautical miles.",
-      "output_text": "فرماندهی نیروی دریایی سپاه پاسداران:\n\nتمام نفتکش‌ها کمتر از یک ساعت فرصت دارند تا از اسکله‌های بنادر در خلیج فارس و دریای عمان دور شوند. فاصله ایمن 20 مایل دریایی است.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798895265.0
-    },
-    "Ali_bk_8_12059": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1937,
-      "status_icon": "🚨🔕",
-      "last_formatted_text": "🚨🔕 تجاوز صهیونیستی-آمریکایی اصفهان ایران را هدف قرار داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/12059\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1937,
-          "status_icon": "🚨🔕",
-          "last_formatted_text": "🚨🔕 تجاوز صهیونیستی-آمریکایی اصفهان ایران را هدف قرار داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/12059\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 12059,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "تجاوز صهیونیستی-آمریکایی اصفهان ایران را هدف قرار داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nA US-Israeli aggression targets Iran's Isfahan.",
-          "output_text": "تجاوز صهیونیستی-آمریکایی اصفهان ایران را هدف قرار داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-          "last_edit_timestamp": 1798895588.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_12059",
-      "sent_timestamp": 1798895423.241749,
-      "source_node": "Ali_bk_8",
-      "msg_id": 12059,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "تجاوز صهیونیستی-آمریکایی اصفهان ایران را هدف قرار داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nA US-Israeli aggression targets Iran's Isfahan.",
-      "output_text": "تجاوز صهیونیستی-آمریکایی اصفهان ایران را هدف قرار داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798895588.0
-    },
-    "withyashar_31756": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1938,
-      "status_icon": "🔕",
-      "last_formatted_text": "🔕 دیدبان اتاق جنگ : یاشار داداش تونل امیدیه رو همین الان زدن ازاونجا موشک میپروندن\n\n📷 <a href=\"https://t.me/withyashar/31756\">@withyashar</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1938,
-          "status_icon": "🔕",
-          "last_formatted_text": "🔕 دیدبان اتاق جنگ : یاشار داداش تونل امیدیه رو همین الان زدن ازاونجا موشک میپروندن\n\n📷 <a href=\"https://t.me/withyashar/31756\">@withyashar</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "withyashar",
-          "msg_id": 31756,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "دیدبان اتاق جنگ : یاشار داداش تونل امیدیه رو همین الان زدن ازاونجا موشک میپروندن\n@WarRoom",
-          "output_text": "دیدبان اتاق جنگ : یاشار داداش تونل امیدیه رو همین الان زدن ازاونجا موشک میپروندن\n@WarRoom",
-          "last_edit_timestamp": 1798895528.5652397
-        }
-      ],
-      "active_text_source": "withyashar_31756",
-      "sent_timestamp": 1798895528.951064,
-      "source_node": "withyashar",
-      "msg_id": 31756,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "دیدبان اتاق جنگ : یاشار داداش تونل امیدیه رو همین الان زدن ازاونجا موشک میپروندن\n@WarRoom",
-      "output_text": "دیدبان اتاق جنگ : یاشار داداش تونل امیدیه رو همین الان زدن ازاونجا موشک میپروندن\n@WarRoom",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798895527.0
-    },
-    "Ali_bk_8_12062": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1939,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 مجید ابن‌الرضا، سرپرست پیشین وزارت دفاع ایران، و همسرش در حمله آمریکا و اسرائیل به شهادت رسیدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/12062\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1939,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 مجید ابن‌الرضا، سرپرست پیشین وزارت دفاع ایران، و همسرش در حمله آمریکا و اسرائیل به شهادت رسیدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/12062\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 12062,
-          "media_icons": "📷",
-          "grouped_id": null,
-          "raw_text": "مجید ابن‌الرضا، سرپرست پیشین وزارت دفاع ایران، و همسرش در حمله آمریکا و اسرائیل به شهادت رسیدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nFormer Iranian Acting Defense Minister Majid Ibn al-Reza and his wife were martyred in a US-Israeli attack.",
-          "output_text": "مجید ابن‌الرضا، سرپرست پیشین وزارت دفاع ایران، و همسرش در حمله آمریکا و اسرائیل به شهادت رسیدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-          "last_edit_timestamp": 1798895779.3140826
-        }
-      ],
-      "active_text_source": "Ali_bk_8_12062",
-      "sent_timestamp": 1798895779.6895828,
-      "source_node": "Ali_bk_8",
-      "msg_id": 12062,
-      "media_icons": "📷",
-      "grouped_id": null,
-      "raw_text": "مجید ابن‌الرضا، سرپرست پیشین وزارت دفاع ایران، و همسرش در حمله آمریکا و اسرائیل به شهادت رسیدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nFormer Iranian Acting Defense Minister Majid Ibn al-Reza and his wife were martyred in a US-Israeli attack.",
-      "output_text": "مجید ابن‌الرضا، سرپرست پیشین وزارت دفاع ایران، و همسرش در حمله آمریکا و اسرائیل به شهادت رسیدند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798895779.0
-    },
     "Ali_bk_8_12064": {
       "target_channel": "@DidehbanEghtesad",
       "bot_msg_id": 210,
@@ -310,8 +65,113 @@
       "output_text": "وال‌استریت ژورنال:\n\nعراق انتقال نفت را ممنوع کرده و بنادر عمان و امارات از نفتکش‌ها خواسته‌اند منطقه تنگه هرمز را ترک کنند.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
       "is_seismic": false,
       "last_edit_timestamp": 1798896025.0
+    },
+    "Ali_bk_8_12093": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1941,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 آثار اصابت موشک‌ها در ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/12093\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1941,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 آثار اصابت موشک‌ها در ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/12093\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 12093,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "آثار اصابت موشک‌ها در ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nMissile impact sites in Iran",
+          "output_text": "آثار اصابت موشک‌ها در ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798898245.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_12093",
+      "sent_timestamp": 1798898211.423259,
+      "source_node": "Ali_bk_8",
+      "msg_id": 12093,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "آثار اصابت موشک‌ها در ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nMissile impact sites in Iran",
+      "output_text": "آثار اصابت موشک‌ها در ایران\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798898245.0
+    },
+    "Ali_bk_8_12099": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1942,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 از چندین شهر ایران موشک‌هایی به سمت اهداف دشمن شلیک شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/12099\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1942,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 از چندین شهر ایران موشک‌هایی به سمت اهداف دشمن شلیک شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/12099\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 12099,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "از چندین شهر ایران موشک‌هایی به سمت اهداف دشمن شلیک شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nMissiles launched from several Iranian cities toward enemy targets.",
+          "output_text": "از چندین شهر ایران موشک‌هایی به سمت اهداف دشمن شلیک شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798898697.404864
+        }
+      ],
+      "active_text_source": "Ali_bk_8_12099",
+      "sent_timestamp": 1798898697.8840406,
+      "source_node": "Ali_bk_8",
+      "msg_id": 12099,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "از چندین شهر ایران موشک‌هایی به سمت اهداف دشمن شلیک شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nMissiles launched from several Iranian cities toward enemy targets.",
+      "output_text": "از چندین شهر ایران موشک‌هایی به سمت اهداف دشمن شلیک شد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798898694.0
+    },
+    "Ali_bk_8_12105": {
+      "target_channel": "@DidebanEterazat",
+      "bot_msg_id": 179,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 لحظه سقوط ترکش‌های یک پرتابه در نزدیکی شهروندان در خیابان فلسطین بغداد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/12105\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanEterazat",
+          "bot_msg_id": 179,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 لحظه سقوط ترکش‌های یک پرتابه در نزدیکی شهروندان در خیابان فلسطین بغداد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/12105\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 12105,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "لحظه سقوط ترکش‌های یک پرتابه در نزدیکی شهروندان در خیابان فلسطین بغداد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nThe moment projectile fragments fell near civilians on Palestine Street in Baghdad.",
+          "output_text": "لحظه سقوط ترکش‌های یک پرتابه در نزدیکی شهروندان در خیابان فلسطین بغداد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798899108.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_12105",
+      "sent_timestamp": 1798899093.393949,
+      "source_node": "Ali_bk_8",
+      "msg_id": 12105,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "لحظه سقوط ترکش‌های یک پرتابه در نزدیکی شهروندان در خیابان فلسطین بغداد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nThe moment projectile fragments fell near civilians on Palestine Street in Baghdad.",
+      "output_text": "لحظه سقوط ترکش‌های یک پرتابه در نزدیکی شهروندان در خیابان فلسطین بغداد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798899108.0
     }
   },
   "pending_translations": {},
-  "updated_at": "2027-01-02T13:50:52.685553+00:00"
+  "updated_at": "2027-01-02T14:17:14.293220+00:00"
 }
