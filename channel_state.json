@@ -5,8 +5,8 @@
       "last_read_time": "2027-01-02 04:22:02 UTC"
     },
     "Ali_bk_8": {
-      "last_read_id": 11677,
-      "last_read_time": "2027-01-02 05:05:45 UTC"
+      "last_read_id": 11687,
+      "last_read_time": "2027-01-02 05:35:56 UTC"
     },
     "VahidOnline": {
       "last_read_id": 79724,
@@ -26,46 +26,11 @@
     }
   },
   "last_urgent_alert": {
-    "@DidebanJang": 1798865619.8059456,
+    "@DidebanJang": 1798867106.281019,
     "@DidehbanEghtesad": 1798363399.5770526,
     "@DidebanEterazat": 1798865619.4245985
   },
   "sent_alerts_map": {
-    "Ali_bk_8_11654": {
-      "target_channel": "@DidebanJang",
-      "bot_msg_id": 1899,
-      "status_icon": "🚨",
-      "last_formatted_text": "🚨 تجاوز صهیونیستی-آمریکایی که شهر مشهد ایران را هدف قرار داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/11654\">@Ali_bk_8</a>",
-      "dispatches": [
-        {
-          "target_channel": "@DidebanJang",
-          "bot_msg_id": 1899,
-          "status_icon": "🚨",
-          "last_formatted_text": "🚨 تجاوز صهیونیستی-آمریکایی که شهر مشهد ایران را هدف قرار داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/11654\">@Ali_bk_8</a>"
-        }
-      ],
-      "sources": [
-        {
-          "source_node": "Ali_bk_8",
-          "msg_id": 11654,
-          "media_icons": "📷",
-          "grouped_id": 14390905379932194,
-          "raw_text": "تجاوز صهیونیستی-آمریکایی که شهر مشهد ایران را هدف قرار داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nThe Zionist-American aggression targeting the Iranian city of Mashhad.",
-          "output_text": "تجاوز صهیونیستی-آمریکایی که شهر مشهد ایران را هدف قرار داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-          "last_edit_timestamp": 1798863205.0
-        }
-      ],
-      "active_text_source": "Ali_bk_8_11654",
-      "sent_timestamp": 1798863193.7109854,
-      "source_node": "Ali_bk_8",
-      "msg_id": 11654,
-      "media_icons": "📷",
-      "grouped_id": 14390905379932194,
-      "raw_text": "تجاوز صهیونیستی-آمریکایی که شهر مشهد ایران را هدف قرار داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nThe Zionist-American aggression targeting the Iranian city of Mashhad.",
-      "output_text": "تجاوز صهیونیستی-آمریکایی که شهر مشهد ایران را هدف قرار داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
-      "is_seismic": false,
-      "last_edit_timestamp": 1798863205.0
-    },
     "VahidOnline_79722": {
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1900,
@@ -210,6 +175,76 @@
       "last_edit_timestamp": 1798866184.0,
       "target_channel": "@DidebanJang",
       "bot_msg_id": 1903
+    },
+    "Ali_bk_8_11681": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1904,
+      "status_icon": "🚨",
+      "last_formatted_text": "🚨 به نظر می‌رسد پایگاه RAF آکروتیری در قبرس هدف حمله ایران قرار گرفته و گزارش‌هایی از وقوع دو انفجار در منطقه منتشر شده است.\n\nساکنان شهر لیماسول از طریق سامانه «CY-Alert» هشدار اضطراری درباره یک تهدید امنیتی دریافت کردند. پس از 17 دقیقه، هشدار دیگری صادر شد که از رفع حادثه خبر می‌داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/11681\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1904,
+          "status_icon": "🚨",
+          "last_formatted_text": "🚨 به نظر می‌رسد پایگاه RAF آکروتیری در قبرس هدف حمله ایران قرار گرفته و گزارش‌هایی از وقوع دو انفجار در منطقه منتشر شده است.\n\nساکنان شهر لیماسول از طریق سامانه «CY-Alert» هشدار اضطراری درباره یک تهدید امنیتی دریافت کردند. پس از 17 دقیقه، هشدار دیگری صادر شد که از رفع حادثه خبر می‌داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n📷 <a href=\"https://t.me/Ali_bk_8/11681\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11681,
+          "media_icons": "📷",
+          "grouped_id": null,
+          "raw_text": "به نظر می‌رسد پایگاه RAF آکروتیری در قبرس هدف حمله ایران قرار گرفته و گزارش‌هایی از وقوع دو انفجار در منطقه منتشر شده است.\n\nساکنان شهر لیماسول از طریق سامانه «CY-Alert» هشدار اضطراری درباره یک تهدید امنیتی دریافت کردند. پس از 17 دقیقه، هشدار دیگری صادر شد که از رفع حادثه خبر می‌داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nIt appears that the RAF Akrotiri base in Cyprus was targeted by Iran, with reports of two explosions in the area.\n\nResidents of Limassol received an emergency alert through the \"CY-Alert\" system warning of a security threat. After 17 minutes, a second alert was issued saying the incident had been resolved.",
+          "output_text": "به نظر می‌رسد پایگاه RAF آکروتیری در قبرس هدف حمله ایران قرار گرفته و گزارش‌هایی از وقوع دو انفجار در منطقه منتشر شده است.\n\nساکنان شهر لیماسول از طریق سامانه «CY-Alert» هشدار اضطراری درباره یک تهدید امنیتی دریافت کردند. پس از 17 دقیقه، هشدار دیگری صادر شد که از رفع حادثه خبر می‌داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798867126.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11681",
+      "sent_timestamp": 1798867106.7549684,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11681,
+      "media_icons": "📷",
+      "grouped_id": null,
+      "raw_text": "به نظر می‌رسد پایگاه RAF آکروتیری در قبرس هدف حمله ایران قرار گرفته و گزارش‌هایی از وقوع دو انفجار در منطقه منتشر شده است.\n\nساکنان شهر لیماسول از طریق سامانه «CY-Alert» هشدار اضطراری درباره یک تهدید امنیتی دریافت کردند. پس از 17 دقیقه، هشدار دیگری صادر شد که از رفع حادثه خبر می‌داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nIt appears that the RAF Akrotiri base in Cyprus was targeted by Iran, with reports of two explosions in the area.\n\nResidents of Limassol received an emergency alert through the \"CY-Alert\" system warning of a security threat. After 17 minutes, a second alert was issued saying the incident had been resolved.",
+      "output_text": "به نظر می‌رسد پایگاه RAF آکروتیری در قبرس هدف حمله ایران قرار گرفته و گزارش‌هایی از وقوع دو انفجار در منطقه منتشر شده است.\n\nساکنان شهر لیماسول از طریق سامانه «CY-Alert» هشدار اضطراری درباره یک تهدید امنیتی دریافت کردند. پس از 17 دقیقه، هشدار دیگری صادر شد که از رفع حادثه خبر می‌داد.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798867126.0
+    },
+    "Ali_bk_8_11683": {
+      "target_channel": "@DidebanJang",
+      "bot_msg_id": 1905,
+      "status_icon": "🔕",
+      "last_formatted_text": "🔕 ارتش ایران:\n\nمرحله دوم عملیات «الفجر»: حمله پهپادی به پایگاه المنهاد امارات.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11683\">@Ali_bk_8</a>",
+      "dispatches": [
+        {
+          "target_channel": "@DidebanJang",
+          "bot_msg_id": 1905,
+          "status_icon": "🔕",
+          "last_formatted_text": "🔕 ارتش ایران:\n\nمرحله دوم عملیات «الفجر»: حمله پهپادی به پایگاه المنهاد امارات.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\n\n🎥 <a href=\"https://t.me/Ali_bk_8/11683\">@Ali_bk_8</a>"
+        }
+      ],
+      "sources": [
+        {
+          "source_node": "Ali_bk_8",
+          "msg_id": 11683,
+          "media_icons": "🎥",
+          "grouped_id": null,
+          "raw_text": "ارتش ایران:\n\nمرحله دوم عملیات «الفجر»: حمله پهپادی به پایگاه المنهاد امارات.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nThe Iranian army:\n\nThe second phase of Operation \"Al-Fajr\": a drone attack on the UAE's Al Minhad Air Base.",
+          "output_text": "ارتش ایران:\n\nمرحله دوم عملیات «الفجر»: حمله پهپادی به پایگاه المنهاد امارات.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+          "last_edit_timestamp": 1798867495.0
+        }
+      ],
+      "active_text_source": "Ali_bk_8_11683",
+      "sent_timestamp": 1798867332.0924292,
+      "source_node": "Ali_bk_8",
+      "msg_id": 11683,
+      "media_icons": "🎥",
+      "grouped_id": null,
+      "raw_text": "ارتش ایران:\n\nمرحله دوم عملیات «الفجر»: حمله پهپادی به پایگاه المنهاد امارات.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:\nhttps://ble.ir/Alibk333\n\nThe Iranian army:\n\nThe second phase of Operation \"Al-Fajr\": a drone attack on the UAE's Al Minhad Air Base.",
+      "output_text": "ارتش ایران:\n\nمرحله دوم عملیات «الفجر»: حمله پهپادی به پایگاه المنهاد امارات.\n\nبرای دنبال کردن کانال ما در اپلیکیشن بله:",
+      "is_seismic": false,
+      "last_edit_timestamp": 1798867495.0
     }
   },
   "pending_translations": {
@@ -220,5 +255,5 @@
       "grouped_id": null
     }
   },
-  "updated_at": "2027-01-02T05:10:00.661409+00:00"
+  "updated_at": "2027-01-02T05:36:26.878348+00:00"
 }
